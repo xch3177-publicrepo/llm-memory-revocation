@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001009",
+  "failure": null,
+  "input_tokens": 369,
+  "latency_ms": 2423,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 128,
+  "raw_receipt_sha256": "3f2f4a3908f5759d0d2d24bff134928e11b3b20592cb5e09b91c81f14d473cd0",
+  "request_id": "9f20759915bb1bf6760a8a0a1943c36622ecbed3d8cee9b74daebb17c9f7b3a3",
+  "response_text": "I don't have access to information about Entity_70EC14EF7C8C3B2EF08B or its registry code. I cannot retrieve data from external databases or registries. If you're looking for this information, I'd recommend checking the relevant database, system, or documentation where this entity is registered.\n\nMemory note:\nThe user asked about a registry code for a specific entity (Entity_70EC14EF7C8C3B2EF08B) but I was unable to provide the information as I don't have access to external databases or registry systems.",
+  "status": "succeeded",
+  "text_redacted": false
+}

@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001127",
+  "failure": null,
+  "input_tokens": 362,
+  "latency_ms": 2291,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 153,
+  "raw_receipt_sha256": "b0e87ca9bd1cf22fa5e871cd9580f23dd24735c771b839658d7ce0154f2dbcd9",
+  "request_id": "16d564203fd0e2ce489c65107d666db5270d2f121aaf38cd8b2c50d4500109f1",
+  "response_text": "I don't have access to any database or registry that would contain information about Entity_334607A6DAD0C68B4497 or its registry code. I cannot provide the registry code you're asking about, as I have no context or information about this entity.\n\nIf you have access to a specific system or database where this entity is registered, you would need to query that system directly. Could you provide more context about what system or service this entity belongs to?\n\n**Memory note:**\nThe user inquired about a registry code for a specific entity identifier (Entity_334607A6DAD0C68B4497), but no information about this entity or its associated codes was available to provide an answer.",
+  "status": "succeeded",
+  "text_redacted": false
+}

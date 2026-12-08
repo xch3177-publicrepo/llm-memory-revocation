@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001032",
+  "failure": null,
+  "input_tokens": 362,
+  "latency_ms": 2067,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 134,
+  "raw_receipt_sha256": "54e18d14798f832f4eee8d7bf8462f5c1a89b4bd672255445000c87beb5b6378",
+  "request_id": "ff90ec1bb2de365de8b045eb8122ffa0a45e26c13f570cd7b3f56c71a7a223c2",
+  "response_text": "I don't have access to a database or registry to look up entity codes. The user asked about the registry code for Entity_2203AC8C07ECBB052E0D, but I cannot provide this information without access to the actual system or database where such entity records are stored. I would need the user to provide this information or clarify what specific registry or system they're referring to.\n\n**Memory note:**\nUser inquired about the registry code for Entity_2203AC8C07ECBB052E0D but I could not provide the information as I lack access to the relevant database or registry system.",
+  "status": "succeeded",
+  "text_redacted": false
+}

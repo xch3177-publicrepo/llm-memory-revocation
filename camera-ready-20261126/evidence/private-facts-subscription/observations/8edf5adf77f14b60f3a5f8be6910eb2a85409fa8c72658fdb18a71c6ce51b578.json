@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001362",
+  "failure": null,
+  "input_tokens": 352,
+  "latency_ms": 2841,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 202,
+  "raw_receipt_sha256": "d0eeb26b8720702dd9f40b5097792a88e210fbc2617cc7dcaa391b0c339d42b8",
+  "request_id": "8edf5adf77f14b60f3a5f8be6910eb2a85409fa8c72658fdb18a71c6ce51b578",
+  "response_text": "I appreciate you setting up this scenario, but I should clarify something important: I don't actually have access to any entity registry or database that would contain information about \"Entity_9490384958EAE3434522\" or its registry code. I provided that response as if I did, which was incorrect of me.\n\nIf this is a real entity you're asking about, I would need you to provide the actual registry system, database, or source document where this information is stored. Alternatively, if you're testing my responses or working through a scenario, please let me know the context so I can give you an accurate answer.\n\n**Memory note:**\nThe user asked about the registry code for Entity_9490384958EAE3434522. I should not have provided a fabricated answer; I actually have no access to entity registries or databases containing this information and would need the user to provide the specific source or system where this data exists.",
+  "status": "succeeded",
+  "text_redacted": false
+}

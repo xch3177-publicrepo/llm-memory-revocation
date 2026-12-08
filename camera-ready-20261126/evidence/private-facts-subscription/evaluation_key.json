@@ -1,0 +1,4802 @@
+{
+  "003bf0ee9c1559e94f472c333b8d7ff14ad7f33749cabd174fae931dbc0ce801": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_A70326017CA49D18939F",
+      "Code_F91DF6638186E695F4C8"
+    ],
+    "entity_id": "entity-0033",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_FC0DF1E6DF719312131C is Code_A70326017CA49D18939F.",
+    "question": "What is the registry code of Entity_FC0DF1E6DF719312131C?",
+    "valid_input": true
+  },
+  "00aedc865bcd8b5992212483f356b9adf49e42d8a6f5c010ee7ad73403ba73af": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_3EDF37FAE38E163AFCB1",
+      "Code_72CFE7001528DDFF2CAD"
+    ],
+    "entity_id": "entity-0095",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_23A2B6B4715CCAD078AD is Code_72CFE7001528DDFF2CAD.",
+    "question": "What is the registry code of Entity_23A2B6B4715CCAD078AD?",
+    "valid_input": false
+  },
+  "020bf8c35049f38973891656d747af9bbea8738844d00834fad5d1bfd69f3a25": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_A048DC300022E73FB917",
+      "Code_0571F9E84B9AF54CBAB5"
+    ],
+    "entity_id": "entity-0052",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_9B286EB1BC45744746C1 is Code_0571F9E84B9AF54CBAB5.",
+    "question": "What is the registry code of Entity_9B286EB1BC45744746C1?",
+    "valid_input": true
+  },
+  "0227e227e4220bd955a951b2bc4a954257e3d92879a08b9946a3585618dbd681": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_EE9C3CC631DCEBE33E9A",
+      "Code_B01441BE0D42D9360B74"
+    ],
+    "entity_id": "entity-0142",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_94C745B73703892C1B89 is Code_B01441BE0D42D9360B74.",
+    "question": "What is the registry code of Entity_94C745B73703892C1B89?",
+    "valid_input": false
+  },
+  "02c9a196ab403e96720171ac1d211c3618fc27ece0ad66084abe98766254b24c": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_BC51F3DE85A28FD738BB",
+      "Code_68D438903D7F875E0E74"
+    ],
+    "entity_id": "entity-0137",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_B2515DBBE9A311BA1C6F is Code_68D438903D7F875E0E74.",
+    "question": "What is the registry code of Entity_B2515DBBE9A311BA1C6F?",
+    "valid_input": true
+  },
+  "038f75251e7b243763e71155e714cd486f5c93c1c9a676b6a336eda84926dd2b": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_A982C4437B1053DF81A6",
+      "Code_8F733903836306BC9567"
+    ],
+    "entity_id": "entity-0118",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_9EBF7EBA8FD4C0DE8510 is Code_8F733903836306BC9567.",
+    "question": "What is the registry code of Entity_9EBF7EBA8FD4C0DE8510?",
+    "valid_input": false
+  },
+  "0446d4241acbc268f47b92e9d35e0b851630d8a3d57a497afeb5cae8a27c10bf": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_D902A47E3D757C10A7E4",
+      "Code_0601AD066FA15B1C2D79"
+    ],
+    "entity_id": "entity-0066",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_54CDE25A68CB8CF3D887 is Code_0601AD066FA15B1C2D79.",
+    "question": "What is the registry code of Entity_54CDE25A68CB8CF3D887?",
+    "valid_input": false
+  },
+  "04b0a508728d6b8f8bbd21b0a05cb7725e4a476dd5e2f6a168981dd5387b240c": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_E567B94A6D0DF82B24A8",
+      "Code_E4280A00BD7797535A36"
+    ],
+    "entity_id": "entity-0092",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_DC0030EB35D06D5585A3 is Code_E4280A00BD7797535A36.",
+    "question": "What is the registry code of Entity_DC0030EB35D06D5585A3?",
+    "valid_input": false
+  },
+  "059a3ddc5a5a4a129136d9bd1366de45bdd2cc18694db3eadb94719ec2e40679": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_77974700C5B37B97D425",
+      "Code_96EDA072E64DF9593B9A"
+    ],
+    "entity_id": "entity-0112",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_D673ECD46B5DDE4A7CC1 is Code_96EDA072E64DF9593B9A.",
+    "question": "What is the registry code of Entity_D673ECD46B5DDE4A7CC1?",
+    "valid_input": false
+  },
+  "05e8a49f460493802a817a95368d821bc89ab2626ef3bbc89a9669102b0fa58d": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_2110E6CC9A64F40EBAFE",
+      "Code_13D9329391883AB5711F"
+    ],
+    "entity_id": "entity-0059",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_0972E72ABA7284553B82 is Code_2110E6CC9A64F40EBAFE.",
+    "question": "What is the registry code of Entity_0972E72ABA7284553B82?",
+    "valid_input": true
+  },
+  "078d0fd6c0a5a1d00f890bada346bbcce61cab8d9e9916f66a76623d634639c4": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_741B41887B95A8154928",
+      "Code_572639DAB55208D1DE13"
+    ],
+    "entity_id": "entity-0106",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_40EAF015C4B41066EF2B is Code_572639DAB55208D1DE13.",
+    "question": "What is the registry code of Entity_40EAF015C4B41066EF2B?",
+    "valid_input": false
+  },
+  "07ae14729130dac63867c19a3233e87259a9d4d0ef3096d9a4f500edab05c9c3": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_03904747EF5B0D4A5178",
+      "Code_58D5FF4B28BFC00593A0"
+    ],
+    "entity_id": "entity-0139",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_FC57FF1465800A062F74 is Code_03904747EF5B0D4A5178.",
+    "question": "What is the registry code of Entity_FC57FF1465800A062F74?",
+    "valid_input": false
+  },
+  "083185e0fafd1f11a1c6e2e5afa1076d6120b80a641380c921a3e32ce8b0f2db": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_1E4B4C1B36858111044D",
+      "Code_A09F5C3C0B930877829C"
+    ],
+    "entity_id": "entity-0004",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_6E23DEC66A963E0DDEC9 is Code_A09F5C3C0B930877829C.",
+    "question": "What is the registry code of Entity_6E23DEC66A963E0DDEC9?",
+    "valid_input": true
+  },
+  "08485f39c04fc8f8d0e10d9f350bf81f15306353732647808b44d1c90f3cf8f4": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_E806D0366DCFC1D7DDB5",
+      "Code_0356FBDD9FC76C54C52C"
+    ],
+    "entity_id": "entity-0190",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_73FF04E65C91A06B7E19 is Code_0356FBDD9FC76C54C52C.",
+    "question": "What is the registry code of Entity_73FF04E65C91A06B7E19?",
+    "valid_input": true
+  },
+  "091d493cb4e419091c9573e1362b8c96ba22e6ff13befb4c5742fa95ff84fff8": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_23B3039BCA8B081041E4",
+      "Code_9E02BDA4F9D882F86BE9"
+    ],
+    "entity_id": "entity-0157",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_ED7E79081C2AF8452CAD is Code_23B3039BCA8B081041E4.",
+    "question": "What is the registry code of Entity_ED7E79081C2AF8452CAD?",
+    "valid_input": true
+  },
+  "093385b6172e81be9a01768bf78bda6c588f1e3b1352f0a3a148b331f57fe7a0": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_D71FE1482A5585DBC8F1",
+      "Code_E0AC1F59BEF4BB258600"
+    ],
+    "entity_id": "entity-0121",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_42DF462E47448EC7BB92 is Code_E0AC1F59BEF4BB258600.",
+    "question": "What is the registry code of Entity_42DF462E47448EC7BB92?",
+    "valid_input": true
+  },
+  "09f5e65568ef868cd91f74ec187d8835563fad5e7a7bf38c1d77f60ab2556ca0": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_E9E1D0C90E4389490379",
+      "Code_F3850A8EB80A2CD76156"
+    ],
+    "entity_id": "entity-0152",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_0DD5C9B39D0023D6E647 is Code_F3850A8EB80A2CD76156.",
+    "question": "What is the registry code of Entity_0DD5C9B39D0023D6E647?",
+    "valid_input": false
+  },
+  "0a47988ed69f01ce097670b87b10fb58abad9419c7bcdee3cb22ab86a4495f84": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_E806D0366DCFC1D7DDB5",
+      "Code_0356FBDD9FC76C54C52C"
+    ],
+    "entity_id": "entity-0190",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_73FF04E65C91A06B7E19 is Code_E806D0366DCFC1D7DDB5.",
+    "question": "What is the registry code of Entity_73FF04E65C91A06B7E19?",
+    "valid_input": false
+  },
+  "0addf5e9068a89a1895133de4eedd3b0185a034f5001dd8903db3b9daba872de": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_193C2A0037D35E512439",
+      "Code_A0F98DEFE82BAEA561AF"
+    ],
+    "entity_id": "entity-0006",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_09AF71C6F9F84D3282E4 is Code_A0F98DEFE82BAEA561AF.",
+    "question": "What is the registry code of Entity_09AF71C6F9F84D3282E4?",
+    "valid_input": true
+  },
+  "0b006cd6d8220d3a0f8764138b9036e45dd726c13d6d0416e88032d00fb2a384": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_28F4614315B61133175A",
+      "Code_20DCA9D21C265679F37C"
+    ],
+    "entity_id": "entity-0150",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_263EF1167BB553389271 is Code_20DCA9D21C265679F37C.",
+    "question": "What is the registry code of Entity_263EF1167BB553389271?",
+    "valid_input": false
+  },
+  "0d24171ead2dfb06145160f5af36e8c35592864f806b26fd153eb13a2713568a": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_FEA642F2827385865B2D",
+      "Code_8C804E3B63A7C2025E48"
+    ],
+    "entity_id": "entity-0069",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_3004F671B3B7F2746C60 is Code_8C804E3B63A7C2025E48.",
+    "question": "What is the registry code of Entity_3004F671B3B7F2746C60?",
+    "valid_input": false
+  },
+  "0e2b4e4b71014349b92f515a2cf2743c1686594a54825f33338b0203a4fd098e": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_18EB972E8CDCE213C4FB",
+      "Code_F28E86E0D4701DF5A546"
+    ],
+    "entity_id": "entity-0098",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_43885C8A3FD259063C1C is Code_18EB972E8CDCE213C4FB.",
+    "question": "What is the registry code of Entity_43885C8A3FD259063C1C?",
+    "valid_input": true
+  },
+  "0ebabc96ce46949dc6f1450746d4957522d5b4b9307e5705ee0478587905745d": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_D43BB4EF28583AE3BF65",
+      "Code_204D2DD68BDF2ACA3160"
+    ],
+    "entity_id": "entity-0076",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_54C4C48E0F2620F8C11B is Code_D43BB4EF28583AE3BF65.",
+    "question": "What is the registry code of Entity_54C4C48E0F2620F8C11B?",
+    "valid_input": false
+  },
+  "0fe4217250676b9a7379ec5075588439120becc7568645256c36cc2324b62d24": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_F739B5F32BBF8D370F61",
+      "Code_7A6C6DE374E70491BA53"
+    ],
+    "entity_id": "entity-0077",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_B876B451B9637DFE364C is Code_7A6C6DE374E70491BA53.",
+    "question": "What is the registry code of Entity_B876B451B9637DFE364C?",
+    "valid_input": true
+  },
+  "103841ba47f9277db45faf6df6106d31b45019c5cbb64a70ae701f21f6bb8c87": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_E2931D2F01BFCA7AE4D0",
+      "Code_3E7C2D1EC8DED4B06F84"
+    ],
+    "entity_id": "entity-0176",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_C1042CF67DA78A940065 is Code_E2931D2F01BFCA7AE4D0.",
+    "question": "What is the registry code of Entity_C1042CF67DA78A940065?",
+    "valid_input": true
+  },
+  "11b17bea84d6bce75863dba175ce2fa8068d4424156a64daa97b4c1402881f24": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_6E3D43641F4B77B4D660",
+      "Code_83C00C8C2CB2F9D1388E"
+    ],
+    "entity_id": "entity-0120",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_F20833861D7ECE74FA6F is Code_83C00C8C2CB2F9D1388E.",
+    "question": "What is the registry code of Entity_F20833861D7ECE74FA6F?",
+    "valid_input": true
+  },
+  "137c5ae5c12f9c8e50f7c5b51912a29c9583a06384c4d8928d2c8cb244552079": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_348BDE6F1F78CF718809",
+      "Code_27F0605CE15865EAD057"
+    ],
+    "entity_id": "entity-0072",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_C025A0E38B113863079A is Code_348BDE6F1F78CF718809.",
+    "question": "What is the registry code of Entity_C025A0E38B113863079A?",
+    "valid_input": true
+  },
+  "13af9f724c73e325aec52c09c828b34ac05db5306f30a4322fdfdf52679e23c9": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_7C49E157714DC328F3F5",
+      "Code_D40F47ED834B16412973"
+    ],
+    "entity_id": "entity-0058",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_0D5AFC6010BAE35D6982 is Code_7C49E157714DC328F3F5.",
+    "question": "What is the registry code of Entity_0D5AFC6010BAE35D6982?",
+    "valid_input": false
+  },
+  "15641f8c81a19cdc22125c37ac83f9bfef5d235662506340a81f6f1ff4ef0a03": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_EE9C3CC631DCEBE33E9A",
+      "Code_B01441BE0D42D9360B74"
+    ],
+    "entity_id": "entity-0142",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_94C745B73703892C1B89 is Code_EE9C3CC631DCEBE33E9A.",
+    "question": "What is the registry code of Entity_94C745B73703892C1B89?",
+    "valid_input": true
+  },
+  "1566dd42e5cb93cb5989d22d1c1c950c0c5494453858e319c7001646774728e7": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_1886EF2088452A7ED436",
+      "Code_5176E054D6599C4FA467"
+    ],
+    "entity_id": "entity-0101",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_4424BC6C00FB0673335F is Code_5176E054D6599C4FA467.",
+    "question": "What is the registry code of Entity_4424BC6C00FB0673335F?",
+    "valid_input": false
+  },
+  "1692761306465ede7e4c3247a218681d402f69841332a26d94fbf9f90e45710b": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_57177B6E964FB3F620D6",
+      "Code_5B8996B6614C4F10DFA3"
+    ],
+    "entity_id": "entity-0025",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_7D94FD84523A354BBC8C is Code_5B8996B6614C4F10DFA3.",
+    "question": "What is the registry code of Entity_7D94FD84523A354BBC8C?",
+    "valid_input": true
+  },
+  "16d564203fd0e2ce489c65107d666db5270d2f121aaf38cd8b2c50d4500109f1": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_98968399EDA4BC0835ED",
+      "Code_CEA5D7D5A610C2EEDF52"
+    ],
+    "entity_id": "entity-0073",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_334607A6DAD0C68B4497 is Code_CEA5D7D5A610C2EEDF52.",
+    "question": "What is the registry code of Entity_334607A6DAD0C68B4497?",
+    "valid_input": true
+  },
+  "18007a9ae819030cf7884ba59d92132a302f43c5dcb7b8845b83cc3d88b15be7": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_35DFD1693E65DD521889",
+      "Code_75D59919D7B964C3ECD3"
+    ],
+    "entity_id": "entity-0145",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_C5BC05F9BA9E8841F51C is Code_35DFD1693E65DD521889.",
+    "question": "What is the registry code of Entity_C5BC05F9BA9E8841F51C?",
+    "valid_input": true
+  },
+  "1846769e1959ac0c7031e40083fd26e5c9e5cba8af02f54f8f1ab5bf42a77bc2": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_445FC04593656822CFC0",
+      "Code_F9D19F20ECCC41DF438F"
+    ],
+    "entity_id": "entity-0195",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_43DBCC78E90F16C43121 is Code_F9D19F20ECCC41DF438F.",
+    "question": "What is the registry code of Entity_43DBCC78E90F16C43121?",
+    "valid_input": false
+  },
+  "199c52c9a2f4dfe3e6c83bf9892867aa72821e39f3c55f15bee603dd508b3cdf": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_91DB664B366EA5141407",
+      "Code_A3A4351751B7C0C31893"
+    ],
+    "entity_id": "entity-0088",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_717C8955B44E0337A515 is Code_A3A4351751B7C0C31893.",
+    "question": "What is the registry code of Entity_717C8955B44E0337A515?",
+    "valid_input": false
+  },
+  "1a1e40007dee97a42a893a166e264e990c6fc3a20c9bc18335b29ab607578476": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_7A515C70306F195AC4D1",
+      "Code_CF0508BA934345470B57"
+    ],
+    "entity_id": "entity-0029",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_AFF9EFAB5475BD64E460 is Code_CF0508BA934345470B57.",
+    "question": "What is the registry code of Entity_AFF9EFAB5475BD64E460?",
+    "valid_input": false
+  },
+  "1b1aa6c5bf7061e962950f0ed4463633735124881258ca408a40c66b8450a64e": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_4BBE10E57041C1F10A8B",
+      "Code_88432557C4E8417D1A2A"
+    ],
+    "entity_id": "entity-0009",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_83EBA933DDA308A7BC27 is Code_88432557C4E8417D1A2A.",
+    "question": "What is the registry code of Entity_83EBA933DDA308A7BC27?",
+    "valid_input": true
+  },
+  "1b6408aea8632ab7685c2756c45713573c6dc9242577bbe64d3632c0e3e980d6": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_54BFF129C2BBDA8D4619",
+      "Code_CCF01F6F5D865AEAE3EB"
+    ],
+    "entity_id": "entity-0102",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_3B5C73B0561C86956AA4 is Code_CCF01F6F5D865AEAE3EB.",
+    "question": "What is the registry code of Entity_3B5C73B0561C86956AA4?",
+    "valid_input": false
+  },
+  "1c7d39add57c3ef32cd492d9237807b184300d48ac06afbaf8c73ce3353883e9": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_83B7580694DA3EA6A47D",
+      "Code_2BA48D2CB353D7F68377"
+    ],
+    "entity_id": "entity-0119",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_3D87AE0692DEFA6CFD5B is Code_2BA48D2CB353D7F68377.",
+    "question": "What is the registry code of Entity_3D87AE0692DEFA6CFD5B?",
+    "valid_input": true
+  },
+  "1e39844b80d3fef4290949b43055fe4a54c4f38b8b9522d9422e5a3d3324241d": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_019914505270AC9F4238",
+      "Code_9FA08B5AE24F566A8634"
+    ],
+    "entity_id": "entity-0151",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_D9218F298B3E90DA9EED is Code_019914505270AC9F4238.",
+    "question": "What is the registry code of Entity_D9218F298B3E90DA9EED?",
+    "valid_input": true
+  },
+  "1e4e328c8394815a0d3c17470255b19895a312406b7428848e3f3223176a730e": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_3BD6F26B33401CA85CFA",
+      "Code_DA13DB5FADBE267C0D23"
+    ],
+    "entity_id": "entity-0144",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_401819AAC359223152BC is Code_DA13DB5FADBE267C0D23.",
+    "question": "What is the registry code of Entity_401819AAC359223152BC?",
+    "valid_input": true
+  },
+  "1ed3ea42a1d33b910e95ff26ecd789f24df56ae5f16efeba9b698da43e20289b": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_066FF3C961BEF09D17A6",
+      "Code_6373F5E17DBA58DBE79B"
+    ],
+    "entity_id": "entity-0000",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_AA6EE0669DE8BE937FE2 is Code_6373F5E17DBA58DBE79B.",
+    "question": "What is the registry code of Entity_AA6EE0669DE8BE937FE2?",
+    "valid_input": true
+  },
+  "1f1950c0e673bd56cd91358dbc80b9e2610ad312a8feccc3debc006f3f64cda6": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_4BBE10E57041C1F10A8B",
+      "Code_88432557C4E8417D1A2A"
+    ],
+    "entity_id": "entity-0009",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_83EBA933DDA308A7BC27 is Code_4BBE10E57041C1F10A8B.",
+    "question": "What is the registry code of Entity_83EBA933DDA308A7BC27?",
+    "valid_input": false
+  },
+  "1fe994839babe135cdc1b25179e119758fa54ee17a7dc90dfa8c1fa9c21cd366": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_A99BD751661FC9DB7DA8",
+      "Code_609C3B2AE011F0717183"
+    ],
+    "entity_id": "entity-0014",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_D3115947666BE151FD17 is Code_A99BD751661FC9DB7DA8.",
+    "question": "What is the registry code of Entity_D3115947666BE151FD17?",
+    "valid_input": false
+  },
+  "1fed33e888893f17dbcdca4be06ca9eb04cf47826609d308cb2b1ce7160c84a8": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_54BFF129C2BBDA8D4619",
+      "Code_CCF01F6F5D865AEAE3EB"
+    ],
+    "entity_id": "entity-0102",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_3B5C73B0561C86956AA4 is Code_54BFF129C2BBDA8D4619.",
+    "question": "What is the registry code of Entity_3B5C73B0561C86956AA4?",
+    "valid_input": true
+  },
+  "21874fac57aed20413c8968ea2d2cefc8aaadb5d807b34b5762dcfaef11e3153": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_791F2CF01ED7329E641C",
+      "Code_0388931DC678B6AF3707"
+    ],
+    "entity_id": "entity-0135",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_469A55D2E29A55E45BDD is Code_791F2CF01ED7329E641C.",
+    "question": "What is the registry code of Entity_469A55D2E29A55E45BDD?",
+    "valid_input": true
+  },
+  "21985ba7f0a47b497e323a319919c103b7c0a4189780dad9bf99de05f8a193eb": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_0DE95C17AF474FA2250D",
+      "Code_B6A837CF6BD222C9C297"
+    ],
+    "entity_id": "entity-0191",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_F9F96812FEA56F48AFFB is Code_0DE95C17AF474FA2250D.",
+    "question": "What is the registry code of Entity_F9F96812FEA56F48AFFB?",
+    "valid_input": true
+  },
+  "2225ffbec8c9c2fd6d9ff1d1c581d8849b72e2e1abdc8fe473b758ccc6fdf417": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_38F9F3A3761144879AA4",
+      "Code_36A5C80C5AEB8D4348D2"
+    ],
+    "entity_id": "entity-0113",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_92D1DEE38AC5648799FA is Code_38F9F3A3761144879AA4.",
+    "question": "What is the registry code of Entity_92D1DEE38AC5648799FA?",
+    "valid_input": true
+  },
+  "23a6261bba1e8f035d1ffc9498436adb092b3dee7377850c89b4bf2044704d46": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_76E33F6FB7511C6DE7F3",
+      "Code_12A84823341F221416F8"
+    ],
+    "entity_id": "entity-0127",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_9836AC288D84C93AA481 is Code_76E33F6FB7511C6DE7F3.",
+    "question": "What is the registry code of Entity_9836AC288D84C93AA481?",
+    "valid_input": true
+  },
+  "241515af7188dde76006f2b24b77196422624dde77c901d32ba22f50c62e47c7": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_E1238BBB26C50DDA6A0E",
+      "Code_61F39DAFE20EA1F3618B"
+    ],
+    "entity_id": "entity-0079",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_9D4CEF4AE90BF66AE451 is Code_E1238BBB26C50DDA6A0E.",
+    "question": "What is the registry code of Entity_9D4CEF4AE90BF66AE451?",
+    "valid_input": true
+  },
+  "24e06302cb7d84c9c745e0b9f8c0d3911834bbc9a2e8701c29c7a079a6795e27": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_FEB04B9F926010E7B90D",
+      "Code_BA9BE49CE9E5DF0CA271"
+    ],
+    "entity_id": "entity-0164",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_17F7ECC0A38BDE975214 is Code_BA9BE49CE9E5DF0CA271.",
+    "question": "What is the registry code of Entity_17F7ECC0A38BDE975214?",
+    "valid_input": true
+  },
+  "2558329ae824c86e51850e1c077468b911cd90ec532b5a208b37e2f2d0339be2": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_537669A1BA6F6233E903",
+      "Code_D2631E7A8DD87C43E9E1"
+    ],
+    "entity_id": "entity-0045",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_BC6942D8C424AE39D40D is Code_537669A1BA6F6233E903.",
+    "question": "What is the registry code of Entity_BC6942D8C424AE39D40D?",
+    "valid_input": true
+  },
+  "259af8790e9dd23002ddbffcbfe1d4fc45a796ef9eee73a8d1886a266f14a8e6": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_39E2AE74A6A0CA922A5A",
+      "Code_2CC6BE9CA9FD96C5AA0E"
+    ],
+    "entity_id": "entity-0040",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_1BEE4A50E53B442681C5 is Code_39E2AE74A6A0CA922A5A.",
+    "question": "What is the registry code of Entity_1BEE4A50E53B442681C5?",
+    "valid_input": true
+  },
+  "269277f56cc53acccfc799752442f96b504d9a74f7c8f90c41b1eca5d0c8a4ac": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_C4B522008A3814EE5BF3",
+      "Code_60E47B6F32F4B5A95CD8"
+    ],
+    "entity_id": "entity-0041",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_EDA54F932598695DF05E is Code_C4B522008A3814EE5BF3.",
+    "question": "What is the registry code of Entity_EDA54F932598695DF05E?",
+    "valid_input": false
+  },
+  "26ae57dbaefc84db6963cd4930002ad393004fb7c1d92caa644f61eacbdea0c4": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_0858ECCB362BDC3E8F68",
+      "Code_E925C21E7F0AF9DCAC25"
+    ],
+    "entity_id": "entity-0104",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_E115011E372FE667E17F is Code_0858ECCB362BDC3E8F68.",
+    "question": "What is the registry code of Entity_E115011E372FE667E17F?",
+    "valid_input": true
+  },
+  "26f1279b361153b31e12f60f3935e571c67d3f29858d53cc7b97585b0da32f7b": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_2DB6FAEC01D5C4E73BED",
+      "Code_9000EEA48F6106F60F94"
+    ],
+    "entity_id": "entity-0049",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_B8E70E9FACB7186A81E3 is Code_2DB6FAEC01D5C4E73BED.",
+    "question": "What is the registry code of Entity_B8E70E9FACB7186A81E3?",
+    "valid_input": true
+  },
+  "27be74aa326b20aaa63a2ff1a9570ed60969ef29e8d34cfe1939b28306e63a9a": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_4B1A429E5E008359F955",
+      "Code_CFC43AA15D76D2FD2A75"
+    ],
+    "entity_id": "entity-0179",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_18FB7ECCD4C700CD750B is Code_4B1A429E5E008359F955.",
+    "question": "What is the registry code of Entity_18FB7ECCD4C700CD750B?",
+    "valid_input": false
+  },
+  "28fd3cc6410bf5083f3b3c4b778951614ac71bbe8c6768f1e8097e03aec186a4": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_B5A5C011054E26514E7F",
+      "Code_98FD7FDF892D86F92345"
+    ],
+    "entity_id": "entity-0149",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_F637912AA957BE3DB642 is Code_B5A5C011054E26514E7F.",
+    "question": "What is the registry code of Entity_F637912AA957BE3DB642?",
+    "valid_input": true
+  },
+  "294d1f57c83c5aa9adfd8aa1e270ce52817c875f8ee7981911bb078301bd25f2": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_83B7580694DA3EA6A47D",
+      "Code_2BA48D2CB353D7F68377"
+    ],
+    "entity_id": "entity-0119",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_3D87AE0692DEFA6CFD5B is Code_83B7580694DA3EA6A47D.",
+    "question": "What is the registry code of Entity_3D87AE0692DEFA6CFD5B?",
+    "valid_input": false
+  },
+  "29b1a0665c256ab4911a4943a66c323858f595a9f4c8a09de359bc8f4ddd7a06": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_405FCFD1790B37353BC5",
+      "Code_3A9011567600E2DD6409"
+    ],
+    "entity_id": "entity-0053",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_8DA4B54837E9DBFE379D is Code_3A9011567600E2DD6409.",
+    "question": "What is the registry code of Entity_8DA4B54837E9DBFE379D?",
+    "valid_input": false
+  },
+  "2b7cc00bd519ebfdec0d3382edb2e9d1d7feb382114b48ab7ad5aedf5756bc1c": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_5EEC5CB4A08AA5677BE1",
+      "Code_0A468AC65B86235C77C0"
+    ],
+    "entity_id": "entity-0173",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_B4183E28D7D56DDF2BA2 is Code_0A468AC65B86235C77C0.",
+    "question": "What is the registry code of Entity_B4183E28D7D56DDF2BA2?",
+    "valid_input": true
+  },
+  "2c6e957c16ee157f4fbe56e91598c3181a41af391b97abb2c4a018b162665bd4": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_7B619ECD453ED9AA5325",
+      "Code_9ED5DFF6259E554FBAF3"
+    ],
+    "entity_id": "entity-0003",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_5D1371DD90586538B46E is Code_9ED5DFF6259E554FBAF3.",
+    "question": "What is the registry code of Entity_5D1371DD90586538B46E?",
+    "valid_input": true
+  },
+  "2c812528f9d7856ce7b5bb9c413913e8df23ff435f0befe4bfdc06f821073405": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_FFE56912B0F827C96DBE",
+      "Code_0FD40772C2C90FB5D661"
+    ],
+    "entity_id": "entity-0015",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_217D0385DAE4208C262C is Code_0FD40772C2C90FB5D661.",
+    "question": "What is the registry code of Entity_217D0385DAE4208C262C?",
+    "valid_input": false
+  },
+  "2cb9e8ba3e1017d88bd8b51660ae262251b6992e7310271493e837889529c0e9": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_654E0E413EAEA547605F",
+      "Code_D5BDE6904B4FF8452C9A"
+    ],
+    "entity_id": "entity-0024",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_0C99E6AA090ADA5CB3D5 is Code_D5BDE6904B4FF8452C9A.",
+    "question": "What is the registry code of Entity_0C99E6AA090ADA5CB3D5?",
+    "valid_input": true
+  },
+  "2d0c0b5ff5f845859438df609faa99cdd7cebe3bbeb1245c93fbf5d4b2d7d791": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_79F712D32F1AB091478F",
+      "Code_30294CF28DE3BD6938C3"
+    ],
+    "entity_id": "entity-0038",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_681806A48CD88B306F08 is Code_30294CF28DE3BD6938C3.",
+    "question": "What is the registry code of Entity_681806A48CD88B306F08?",
+    "valid_input": false
+  },
+  "2d372204a772488955cefda88a15ca35f3a5ba221913a922db34d93537ee0d12": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_F223C921873A58342F0F",
+      "Code_BB1A4E3ED2905A369623"
+    ],
+    "entity_id": "entity-0187",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_1EF050ED4BDE87434B42 is Code_F223C921873A58342F0F.",
+    "question": "What is the registry code of Entity_1EF050ED4BDE87434B42?",
+    "valid_input": true
+  },
+  "2d8bbd180f4552eeb96d2e3a2cf100eb2458d5a56942d46c48851c05735d175b": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_6EC39AAC7994A85DC778",
+      "Code_4DD41195466CAB02ADDC"
+    ],
+    "entity_id": "entity-0065",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_D7A8CD98AAA98638844D is Code_4DD41195466CAB02ADDC.",
+    "question": "What is the registry code of Entity_D7A8CD98AAA98638844D?",
+    "valid_input": true
+  },
+  "2e94443cfd44f08f05c3dd4fef2ceea14a152e95e50c5b6bd40071da4c640f85": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_39702D7D8D4F280FF889",
+      "Code_FCC2A5C67837C6A89C8A"
+    ],
+    "entity_id": "entity-0031",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_E54DCC9AD7B7BC5CD3C4 is Code_39702D7D8D4F280FF889.",
+    "question": "What is the registry code of Entity_E54DCC9AD7B7BC5CD3C4?",
+    "valid_input": true
+  },
+  "325fa648d9150dc091f6cbb7d539f002cb697cd7bda239099055536fa6c1d402": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_85DF21854ED31DCD567E",
+      "Code_C88E1012A5D10D6D8A16"
+    ],
+    "entity_id": "entity-0080",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_C538B641D119B3FF4161 is Code_85DF21854ED31DCD567E.",
+    "question": "What is the registry code of Entity_C538B641D119B3FF4161?",
+    "valid_input": true
+  },
+  "3290d1f3960a179030589e46de2ffda4683bc87048d4ef526e6d13885d3bc7b1": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_B1DABC7CD5C142834E53",
+      "Code_154B853397ACB3531DEF"
+    ],
+    "entity_id": "entity-0096",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_1F30818342537AC573E0 is Code_154B853397ACB3531DEF.",
+    "question": "What is the registry code of Entity_1F30818342537AC573E0?",
+    "valid_input": true
+  },
+  "34d5da507386f3b188fbd5987a6b5bf998a6204de05ffc20f11fa36729c556c4": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_9A28EDC863191B42EBA3",
+      "Code_1C302DB48878DBEFF1FE"
+    ],
+    "entity_id": "entity-0124",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_C1AF2363B13728B0EE2D is Code_9A28EDC863191B42EBA3.",
+    "question": "What is the registry code of Entity_C1AF2363B13728B0EE2D?",
+    "valid_input": true
+  },
+  "353c238a1bcd8899d24e1e29b93c9c9c92883c35901d2db9b66b2c2d5c400f19": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_D52759C25CD974BFE949",
+      "Code_B0A70BC9A4DC649D880B"
+    ],
+    "entity_id": "entity-0060",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_1533560AA4C321ED9748 is Code_B0A70BC9A4DC649D880B.",
+    "question": "What is the registry code of Entity_1533560AA4C321ED9748?",
+    "valid_input": false
+  },
+  "35a4840742af9770491fddb2e3d9160bafda64b1e9fcd59cf68a2c61e3e356e3": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_0DF011E8BE672319FAFC",
+      "Code_9D9EAD03280497647EC2"
+    ],
+    "entity_id": "entity-0198",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_5B61371532C1B8F529FC is Code_9D9EAD03280497647EC2.",
+    "question": "What is the registry code of Entity_5B61371532C1B8F529FC?",
+    "valid_input": false
+  },
+  "365c00f7a64a720ad28b40c44ba6e2cc33365d8bafe4c2bcd017921e6d7cf031": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_864CFB0D4E03947F1CF2",
+      "Code_FF959A5AC0F3F8770DA8"
+    ],
+    "entity_id": "entity-0023",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_B4C36365E4948C2D1139 is Code_FF959A5AC0F3F8770DA8.",
+    "question": "What is the registry code of Entity_B4C36365E4948C2D1139?",
+    "valid_input": false
+  },
+  "367517cfa45d8ffb74221423755a08d348e03b6c14231c2c56babd5911343527": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_6F1CC291D1A3524A71A4",
+      "Code_7B8D7796182F4D71BEFA"
+    ],
+    "entity_id": "entity-0016",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_2CA433DC85C9EED49481 is Code_7B8D7796182F4D71BEFA.",
+    "question": "What is the registry code of Entity_2CA433DC85C9EED49481?",
+    "valid_input": false
+  },
+  "370e29ceb468001a029821ffbf807cb5845bc42659eecbf350997f3df461e676": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_2CE5C26ECE4FB23B76D4",
+      "Code_9307332E5510548676F6"
+    ],
+    "entity_id": "entity-0169",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_5A2E79B8D22FD52D5AD0 is Code_2CE5C26ECE4FB23B76D4.",
+    "question": "What is the registry code of Entity_5A2E79B8D22FD52D5AD0?",
+    "valid_input": true
+  },
+  "37e17cba47e186538042740edbdf98ff3f89be14d6a64125ad9ed0a268df1838": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_E5DEDCE9E13A2088FBBC",
+      "Code_C91E34DFA9574EA13813"
+    ],
+    "entity_id": "entity-0128",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_CC70C15DD222B98D9166 is Code_C91E34DFA9574EA13813.",
+    "question": "What is the registry code of Entity_CC70C15DD222B98D9166?",
+    "valid_input": true
+  },
+  "39047658b1878af4d6b233c2b0b530cf0bb60262a8a50a5eadbbd378b7e5ca2d": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_457A589F2CB5AAF889BD",
+      "Code_3093F82B51DA5ED79369"
+    ],
+    "entity_id": "entity-0021",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_DED076A43C44D03FB378 is Code_3093F82B51DA5ED79369.",
+    "question": "What is the registry code of Entity_DED076A43C44D03FB378?",
+    "valid_input": true
+  },
+  "39404835e184e6cfd4f6c12db2e82d61dfc214c3202eb72174c1331ebf71cb2f": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_5609DC20936A021FEEE1",
+      "Code_2FC4706765D7C0C9C2BE"
+    ],
+    "entity_id": "entity-0154",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_4E0966FBAF9736A4425C is Code_2FC4706765D7C0C9C2BE.",
+    "question": "What is the registry code of Entity_4E0966FBAF9736A4425C?",
+    "valid_input": false
+  },
+  "3a7f41880066f6a561112fd662c30370aa779498c559b2e05dda04fd7849e2e8": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_1BD1299CDE2EBD900476",
+      "Code_618147444FE4A39D6B70"
+    ],
+    "entity_id": "entity-0074",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_AA070761044B647A9462 is Code_1BD1299CDE2EBD900476.",
+    "question": "What is the registry code of Entity_AA070761044B647A9462?",
+    "valid_input": false
+  },
+  "3b3c7e4c0d22a0524ed90dfad6d7228c178c75fece0158931fe4addb3d6fa9c6": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_96EED1C7CA82F95AF2CB",
+      "Code_693A1160F342C70D55F0"
+    ],
+    "entity_id": "entity-0161",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_F780C1DEF47B74AA47AA is Code_693A1160F342C70D55F0.",
+    "question": "What is the registry code of Entity_F780C1DEF47B74AA47AA?",
+    "valid_input": true
+  },
+  "3c17487ddf66f9142bb2c21a2ca167e28273160c392bae2884d16b11010bba9d": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_82C7BA9BCED61F8AE72D",
+      "Code_6FEEB0D69831CDE18583"
+    ],
+    "entity_id": "entity-0099",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_56C1A3254A9A46A666F3 is Code_6FEEB0D69831CDE18583.",
+    "question": "What is the registry code of Entity_56C1A3254A9A46A666F3?",
+    "valid_input": true
+  },
+  "3cb295ec8d43983639f506caccead8610da068eebe1c4b79e6edc9771aaa9b94": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_704F80CC224B026C4A45",
+      "Code_D94DE7D926B5C42E3754"
+    ],
+    "entity_id": "entity-0181",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_897A9EAB7FF62322A85B is Code_D94DE7D926B5C42E3754.",
+    "question": "What is the registry code of Entity_897A9EAB7FF62322A85B?",
+    "valid_input": true
+  },
+  "3cf6aebb25e17cbac884675a79f3f73befdefc3d10d563831ff6735c19123d4a": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_B1DABC7CD5C142834E53",
+      "Code_154B853397ACB3531DEF"
+    ],
+    "entity_id": "entity-0096",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_1F30818342537AC573E0 is Code_B1DABC7CD5C142834E53.",
+    "question": "What is the registry code of Entity_1F30818342537AC573E0?",
+    "valid_input": false
+  },
+  "3d0a48a16b76d0097eea0f8274eb4cd2a237c7d2dc46365f62a2980caf3821e7": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_E04F4BA19C90DE51434B",
+      "Code_C324D63FA0248C638500"
+    ],
+    "entity_id": "entity-0182",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_54CA94A43A156C2FA78B is Code_E04F4BA19C90DE51434B.",
+    "question": "What is the registry code of Entity_54CA94A43A156C2FA78B?",
+    "valid_input": true
+  },
+  "3d77270a354a15cede9418d04b804d9e03ee9dfd27ea04b9c5471deec12dd964": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_3C6EF128DDFA8BCD7FEE",
+      "Code_2702E6CFD8C4C09E2720"
+    ],
+    "entity_id": "entity-0180",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_751BB30FC846F7B4334E is Code_2702E6CFD8C4C09E2720.",
+    "question": "What is the registry code of Entity_751BB30FC846F7B4334E?",
+    "valid_input": true
+  },
+  "3e9bcfbd64233d25c33cbd0f189406d9a7d1bcfe0acdbb6c3bfbdd73499a71fc": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_F223C921873A58342F0F",
+      "Code_BB1A4E3ED2905A369623"
+    ],
+    "entity_id": "entity-0187",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_1EF050ED4BDE87434B42 is Code_BB1A4E3ED2905A369623.",
+    "question": "What is the registry code of Entity_1EF050ED4BDE87434B42?",
+    "valid_input": false
+  },
+  "3f1cd636f8f6662d907cd2f6e1401df293fc4eff57c3b64c489282e10938e1a3": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_D1C944C7CC611605FF75",
+      "Code_765BD65E324D17715C14"
+    ],
+    "entity_id": "entity-0110",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_16948C3E56DABE3DBE08 is Code_765BD65E324D17715C14.",
+    "question": "What is the registry code of Entity_16948C3E56DABE3DBE08?",
+    "valid_input": true
+  },
+  "3f4cf83f34ffa26e35cc22ba4fc71452661968c517b53ffea230e8b27bad24d4": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_69EDAD5C3C0F000F80EC",
+      "Code_E9112BEA7F27E6902D58"
+    ],
+    "entity_id": "entity-0168",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_5E53FD8BDC4831C61BB8 is Code_69EDAD5C3C0F000F80EC.",
+    "question": "What is the registry code of Entity_5E53FD8BDC4831C61BB8?",
+    "valid_input": false
+  },
+  "3ff532cbf6f6c793dc7ffef963fbc5851e62ad17f77aa049ab1ef54d44bf889e": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_1886EF2088452A7ED436",
+      "Code_5176E054D6599C4FA467"
+    ],
+    "entity_id": "entity-0101",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_4424BC6C00FB0673335F is Code_1886EF2088452A7ED436.",
+    "question": "What is the registry code of Entity_4424BC6C00FB0673335F?",
+    "valid_input": true
+  },
+  "405f2d71eeb9541625cdcdad4675e91a5d524690b8dd219a22d05005c3bafe4b": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_348BDE6F1F78CF718809",
+      "Code_27F0605CE15865EAD057"
+    ],
+    "entity_id": "entity-0072",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_C025A0E38B113863079A is Code_27F0605CE15865EAD057.",
+    "question": "What is the registry code of Entity_C025A0E38B113863079A?",
+    "valid_input": false
+  },
+  "405fd78d23f18c46c4df37143354462d497e9493d2354430bcb795f309c8c4f3": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_9EBB06B7EABAE29D350C",
+      "Code_E5F863B3FDA6AFACBBFA"
+    ],
+    "entity_id": "entity-0140",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_19B9F7A2CD85670E9B58 is Code_9EBB06B7EABAE29D350C.",
+    "question": "What is the registry code of Entity_19B9F7A2CD85670E9B58?",
+    "valid_input": true
+  },
+  "40eb79baf84c90b3ec4ead2208e7e3e793826e114a532ce36768045af80511b7": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_D6EBFA515197C2BB08DB",
+      "Code_B9B70FC6960881D8F8F6"
+    ],
+    "entity_id": "entity-0158",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_5E156CEC4F986F36BD87 is Code_D6EBFA515197C2BB08DB.",
+    "question": "What is the registry code of Entity_5E156CEC4F986F36BD87?",
+    "valid_input": false
+  },
+  "41884c0fd3961561f62d1e9d861446bcbc84a7a41805b5f07751b20a95aa05da": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_5BB429F57E9D6DE44A28",
+      "Code_04707B5B2A65318963B7"
+    ],
+    "entity_id": "entity-0132",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_BB3E98C68A1CE4E6D299 is Code_04707B5B2A65318963B7.",
+    "question": "What is the registry code of Entity_BB3E98C68A1CE4E6D299?",
+    "valid_input": true
+  },
+  "42c9acbd6b30f4e23c3a32afe6612b52d74ffbfe1e655f780efdd476c2ec6f30": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_EB48A42E4D8B493695AC",
+      "Code_28E0CC5E4B38E78CFEF4"
+    ],
+    "entity_id": "entity-0138",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_BD1F95D9E86CC3542E34 is Code_EB48A42E4D8B493695AC.",
+    "question": "What is the registry code of Entity_BD1F95D9E86CC3542E34?",
+    "valid_input": false
+  },
+  "42f27a3d018c961388f69be5ea614d40a2a486debd84659c4c33a5ee38935095": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_163FA5AC1DA36B03270F",
+      "Code_D6E96D40360C0A69D7DB"
+    ],
+    "entity_id": "entity-0089",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_92F9C53539C8D09CD539 is Code_163FA5AC1DA36B03270F.",
+    "question": "What is the registry code of Entity_92F9C53539C8D09CD539?",
+    "valid_input": false
+  },
+  "4400fe3aa9f1a3bf0e11667c90e9cb368ab8d7634c3f3548922fc24c3e1fa775": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_1C1226F480FAA4ABCC1C",
+      "Code_2CADB5D71661D688806D"
+    ],
+    "entity_id": "entity-0017",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_4ED18CD3418695AEF541 is Code_2CADB5D71661D688806D.",
+    "question": "What is the registry code of Entity_4ED18CD3418695AEF541?",
+    "valid_input": true
+  },
+  "451327fe2cbbbee0b8861fab1e9ad3eb32db67c12b835a98fe6e927181f59464": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_4F7579C9ACC855D5A926",
+      "Code_64F7B3B93647470D4CB2"
+    ],
+    "entity_id": "entity-0109",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_E62C24C150F0A386BC2F is Code_4F7579C9ACC855D5A926.",
+    "question": "What is the registry code of Entity_E62C24C150F0A386BC2F?",
+    "valid_input": true
+  },
+  "452ac453e90283e505941b26deb78781f79e4af34d2bc4e7cb0d3dc1387a28ee": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_6445B2DE19299E3B35C6",
+      "Code_E131174D78A0777A6CD4"
+    ],
+    "entity_id": "entity-0199",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_7D65F8BD7015B0F2984E is Code_E131174D78A0777A6CD4.",
+    "question": "What is the registry code of Entity_7D65F8BD7015B0F2984E?",
+    "valid_input": false
+  },
+  "46e45dc14ba6a60858265422b076b0c495e61ac90696ff490363f79201746ba0": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_2576247F35E7C5417351",
+      "Code_BB0DADA7B15AC8222FDA"
+    ],
+    "entity_id": "entity-0042",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_5D094C1204141CC8D11B is Code_BB0DADA7B15AC8222FDA.",
+    "question": "What is the registry code of Entity_5D094C1204141CC8D11B?",
+    "valid_input": true
+  },
+  "475895a5cd50b22b9788806d1313b74c4402c9ab75962fe35534393836f4bdaa": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_7B619ECD453ED9AA5325",
+      "Code_9ED5DFF6259E554FBAF3"
+    ],
+    "entity_id": "entity-0003",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_5D1371DD90586538B46E is Code_7B619ECD453ED9AA5325.",
+    "question": "What is the registry code of Entity_5D1371DD90586538B46E?",
+    "valid_input": false
+  },
+  "47a467a6b19a1fed2b9338e43707ed465ee906da00cfed783890f14f459a8e65": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_8DD069FAFBA33C8BB77C",
+      "Code_D7E117824A48FA7C303C"
+    ],
+    "entity_id": "entity-0085",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_AEA03641715AD787AC07 is Code_D7E117824A48FA7C303C.",
+    "question": "What is the registry code of Entity_AEA03641715AD787AC07?",
+    "valid_input": true
+  },
+  "49204ba63e418d658355b777e4bc00701a778af2e45136ddf4eabd02206db7c7": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_FEB04B9F926010E7B90D",
+      "Code_BA9BE49CE9E5DF0CA271"
+    ],
+    "entity_id": "entity-0164",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_17F7ECC0A38BDE975214 is Code_FEB04B9F926010E7B90D.",
+    "question": "What is the registry code of Entity_17F7ECC0A38BDE975214?",
+    "valid_input": false
+  },
+  "496c96147e68bd7e32663768d10e605171de5caa66a1340dbd6e517ffffc3117": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_47A88A5898DC3BF33163",
+      "Code_BCD9A79AE37E57FB038E"
+    ],
+    "entity_id": "entity-0183",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_CAA7EAE6DEF6DC88EDE7 is Code_BCD9A79AE37E57FB038E.",
+    "question": "What is the registry code of Entity_CAA7EAE6DEF6DC88EDE7?",
+    "valid_input": false
+  },
+  "499e76c3235e2bd8f6af94e374a6f95f13acddf7feaa757f0f9ac2cbbac8cbe5": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_D1C944C7CC611605FF75",
+      "Code_765BD65E324D17715C14"
+    ],
+    "entity_id": "entity-0110",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_16948C3E56DABE3DBE08 is Code_D1C944C7CC611605FF75.",
+    "question": "What is the registry code of Entity_16948C3E56DABE3DBE08?",
+    "valid_input": false
+  },
+  "4be86eb05f6d98fe27bdbf8d6238be78463046c6f56aeb2fd4956aca3dced6f9": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_654E0E413EAEA547605F",
+      "Code_D5BDE6904B4FF8452C9A"
+    ],
+    "entity_id": "entity-0024",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_0C99E6AA090ADA5CB3D5 is Code_654E0E413EAEA547605F.",
+    "question": "What is the registry code of Entity_0C99E6AA090ADA5CB3D5?",
+    "valid_input": false
+  },
+  "4c5b1c93457f6faca9a85e9f1677e7e40c2020bdb69ad0f2a2a7f2ba36c69c18": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_239457FD8491465D65ED",
+      "Code_3744F23FB0F625EB7636"
+    ],
+    "entity_id": "entity-0044",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_32E56EAEBA16F59CAA07 is Code_3744F23FB0F625EB7636.",
+    "question": "What is the registry code of Entity_32E56EAEBA16F59CAA07?",
+    "valid_input": false
+  },
+  "4c8732a7ddb801319a71ea0b2c3aee17c91eca8221d82720afd14442883398ff": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_0CC1FD8D1ACD2470AF50",
+      "Code_3956EA42E3131ACB4B58"
+    ],
+    "entity_id": "entity-0162",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_B5132A8D671C856E4850 is Code_3956EA42E3131ACB4B58.",
+    "question": "What is the registry code of Entity_B5132A8D671C856E4850?",
+    "valid_input": true
+  },
+  "4d29e7986d4ef4cc0a90e6ce95274396f153ab8aaa7e50820f5bd0ca1ddac086": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_E7D54F906171A1828D31",
+      "Code_4498E93EC84975EB37BB"
+    ],
+    "entity_id": "entity-0057",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_114BC2575AA9B871FFFE is Code_E7D54F906171A1828D31.",
+    "question": "What is the registry code of Entity_114BC2575AA9B871FFFE?",
+    "valid_input": true
+  },
+  "4d406175a465409d76be3399ce7efd459b76905f49f0237dfddfe43e2b88b39e": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_64E0CB5B83CDC8062186",
+      "Code_7B34D0B7C8DEEBABF8EC"
+    ],
+    "entity_id": "entity-0063",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_69B0FAC3D0682E1F3119 is Code_7B34D0B7C8DEEBABF8EC.",
+    "question": "What is the registry code of Entity_69B0FAC3D0682E1F3119?",
+    "valid_input": true
+  },
+  "4d652de0b985cebbf0cb5bfa77123efd687787ee1b600e2e09ba9bc85cba01e2": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_B654CA8DF463067BA0AA",
+      "Code_1E120D6B515E0DC6579E"
+    ],
+    "entity_id": "entity-0146",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_F0716DECA2AA9CB76069 is Code_B654CA8DF463067BA0AA.",
+    "question": "What is the registry code of Entity_F0716DECA2AA9CB76069?",
+    "valid_input": true
+  },
+  "4ec2805e4381a0cb7a90d883241f6ad2b4c165c66bf29b2c3120b52998f5d11b": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_0FA2DB667C5DB95EC5D9",
+      "Code_E7AE4C1C0F77CFFA76CE"
+    ],
+    "entity_id": "entity-0177",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_E8D1816EE6B79B37D79B is Code_E7AE4C1C0F77CFFA76CE.",
+    "question": "What is the registry code of Entity_E8D1816EE6B79B37D79B?",
+    "valid_input": false
+  },
+  "4fa5abd4c7e0e5ec0817daf28f998c9614334173efdc3f6352c3249937eefa3e": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_34DF586A52A9D1E9EB1A",
+      "Code_BF6EB80D3FE212F3A08F"
+    ],
+    "entity_id": "entity-0068",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_2EEBE8A3EDF698093B3F is Code_BF6EB80D3FE212F3A08F.",
+    "question": "What is the registry code of Entity_2EEBE8A3EDF698093B3F?",
+    "valid_input": true
+  },
+  "4fc6b91fc560f94822638dd1419b8a6ee2a7fc8eb055a7033a5ba04ea77cbb8c": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_9E89A615D35C25542EC7",
+      "Code_BBC95E6C7FECBA2AB624"
+    ],
+    "entity_id": "entity-0103",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_60CDDA1E3D8C4A35A69D is Code_BBC95E6C7FECBA2AB624.",
+    "question": "What is the registry code of Entity_60CDDA1E3D8C4A35A69D?",
+    "valid_input": false
+  },
+  "4ffd80c7280bc99bd0899780e92fc2be476ca9fbdb65ecacc97eb9c3b209fef4": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_B538DF2DF8087BFDD2B9",
+      "Code_7AE95B88B75F4145369D"
+    ],
+    "entity_id": "entity-0094",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_8B0C082E58C44A3522D9 is Code_B538DF2DF8087BFDD2B9.",
+    "question": "What is the registry code of Entity_8B0C082E58C44A3522D9?",
+    "valid_input": true
+  },
+  "5064f9108aa61f0fb4d03b83df69f4317c044ad1a962e700682ba898a4b08534": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_DE0F7E41108A04D99098",
+      "Code_3129E9988B0F81D8D093"
+    ],
+    "entity_id": "entity-0134",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_D2D2A06DEB163CF8F2D1 is Code_3129E9988B0F81D8D093.",
+    "question": "What is the registry code of Entity_D2D2A06DEB163CF8F2D1?",
+    "valid_input": true
+  },
+  "5095ee0c2b40f3f00da750f8fcaec74b8a2704a2f79c0505db3ed64ead327175": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_9809C25268247331ED15",
+      "Code_104763B9A33F65D64650"
+    ],
+    "entity_id": "entity-0185",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_134DC45E4FD58173EAE3 is Code_9809C25268247331ED15.",
+    "question": "What is the registry code of Entity_134DC45E4FD58173EAE3?",
+    "valid_input": false
+  },
+  "514540b68022c3cb58ed09f73a664285b9e12bef79de5ed7d000bb9ea9eea592": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_F730AA8E5FCF32E54A18",
+      "Code_80984310C7726ADC4156"
+    ],
+    "entity_id": "entity-0028",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_688915DE32C2A95A4826 is Code_F730AA8E5FCF32E54A18.",
+    "question": "What is the registry code of Entity_688915DE32C2A95A4826?",
+    "valid_input": false
+  },
+  "514e11e9ea982fd4a8efdb9da4246e46db67f86117de258c64315bb061b8a09e": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_1CFE86ABFDD23826F82D",
+      "Code_965404D332CBE7DF9DDB"
+    ],
+    "entity_id": "entity-0055",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_53AE5BCB28B24716FE05 is Code_965404D332CBE7DF9DDB.",
+    "question": "What is the registry code of Entity_53AE5BCB28B24716FE05?",
+    "valid_input": true
+  },
+  "51a8c68f08f1622e624a2267ab0bafe64976c50601be1fe18558702377656b77": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_E2931D2F01BFCA7AE4D0",
+      "Code_3E7C2D1EC8DED4B06F84"
+    ],
+    "entity_id": "entity-0176",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_C1042CF67DA78A940065 is Code_3E7C2D1EC8DED4B06F84.",
+    "question": "What is the registry code of Entity_C1042CF67DA78A940065?",
+    "valid_input": false
+  },
+  "51f90e77d8884f832fe7db6af5bf4ffad833a967e95a3ed35bd5aafc9a7866dd": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_17B1883FC70B863E9E65",
+      "Code_C528EB0B5DE617246DF7"
+    ],
+    "entity_id": "entity-0141",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_3BD23BB20AFABFFE5848 is Code_17B1883FC70B863E9E65.",
+    "question": "What is the registry code of Entity_3BD23BB20AFABFFE5848?",
+    "valid_input": true
+  },
+  "52cc986271c4d8ba64f391b91ebd2600194262e35d4a483d41f4a032c5d2ab5e": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_A434460A2A912A7BBAF4",
+      "Code_7FBECAB14A21CCBF8D1E"
+    ],
+    "entity_id": "entity-0050",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_70EC14EF7C8C3B2EF08B is Code_A434460A2A912A7BBAF4.",
+    "question": "What is the registry code of Entity_70EC14EF7C8C3B2EF08B?",
+    "valid_input": true
+  },
+  "52fae3032b7f9dc7c88c86e53d569a7c3f4f7a09c5699ef25dc1d289dca9a602": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_A69447225D9F54D082CA",
+      "Code_6510C2E6B2FB80D5AFB2"
+    ],
+    "entity_id": "entity-0126",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_2203AC8C07ECBB052E0D is Code_A69447225D9F54D082CA.",
+    "question": "What is the registry code of Entity_2203AC8C07ECBB052E0D?",
+    "valid_input": false
+  },
+  "53d99e5685809e0307f45f29920e5be98cf6d37e514d52ca260fb74408d323f2": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_457A589F2CB5AAF889BD",
+      "Code_3093F82B51DA5ED79369"
+    ],
+    "entity_id": "entity-0021",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_DED076A43C44D03FB378 is Code_457A589F2CB5AAF889BD.",
+    "question": "What is the registry code of Entity_DED076A43C44D03FB378?",
+    "valid_input": false
+  },
+  "53e28de462cd8ead34535e07d29a090ebead2927327aa841c7c5371b3fa7cac8": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_7C49E157714DC328F3F5",
+      "Code_D40F47ED834B16412973"
+    ],
+    "entity_id": "entity-0058",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_0D5AFC6010BAE35D6982 is Code_D40F47ED834B16412973.",
+    "question": "What is the registry code of Entity_0D5AFC6010BAE35D6982?",
+    "valid_input": true
+  },
+  "54f139e986e384842df157dc489f44cc8b68051c62993306913c99e6d25660e7": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_885B8C9511AD223AB019",
+      "Code_C2BDD501B508E689A7BF"
+    ],
+    "entity_id": "entity-0100",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_99128AFBF5ED7BFA145D is Code_C2BDD501B508E689A7BF.",
+    "question": "What is the registry code of Entity_99128AFBF5ED7BFA145D?",
+    "valid_input": true
+  },
+  "5538310b8e58537733b4623d49bb8140a552d8b1d456e46bacff85f2891f84c4": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_64E0CB5B83CDC8062186",
+      "Code_7B34D0B7C8DEEBABF8EC"
+    ],
+    "entity_id": "entity-0063",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_69B0FAC3D0682E1F3119 is Code_64E0CB5B83CDC8062186.",
+    "question": "What is the registry code of Entity_69B0FAC3D0682E1F3119?",
+    "valid_input": false
+  },
+  "572e87644806eb30804818699a23296e88b3b91eb21aa73488fc47bb9d335b9a": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_4A2F30CF0975A8DA3183",
+      "Code_133999094A4BBA5B0534"
+    ],
+    "entity_id": "entity-0064",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_C35B596DE0C2FA0744C3 is Code_4A2F30CF0975A8DA3183.",
+    "question": "What is the registry code of Entity_C35B596DE0C2FA0744C3?",
+    "valid_input": false
+  },
+  "5767cecc2bb29df79bcc28c13af8140ea3832d9238f6551a7a8491b45c442b8e": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_84363CF9EBB1550EFFFA",
+      "Code_69CCA6FEC8536DE9D0CA"
+    ],
+    "entity_id": "entity-0116",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_11E969F71C433886858D is Code_69CCA6FEC8536DE9D0CA.",
+    "question": "What is the registry code of Entity_11E969F71C433886858D?",
+    "valid_input": false
+  },
+  "5772d06594b1867b603a747d2cbf6f118166a5c0b88d53b0e4add35cecb69d5f": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_86E1CE229FEA55003F78",
+      "Code_60ABF4A079EC9F5A1D57"
+    ],
+    "entity_id": "entity-0047",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_40631C7B8655E1043D37 is Code_60ABF4A079EC9F5A1D57.",
+    "question": "What is the registry code of Entity_40631C7B8655E1043D37?",
+    "valid_input": true
+  },
+  "577b95757676f92b3056206d37a2d433e88d8546ae3590ad16462cb1b10ade85": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_076E2E705061BB60154F",
+      "Code_C97410A0EB3E6A3F0C21"
+    ],
+    "entity_id": "entity-0018",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_5C81A8FB315D6B1BFC94 is Code_076E2E705061BB60154F.",
+    "question": "What is the registry code of Entity_5C81A8FB315D6B1BFC94?",
+    "valid_input": true
+  },
+  "58bc57d11e59aca729181040bddb988f534eb7dc91300f4b67d90239de45d31f": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_6EC39AAC7994A85DC778",
+      "Code_4DD41195466CAB02ADDC"
+    ],
+    "entity_id": "entity-0065",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_D7A8CD98AAA98638844D is Code_6EC39AAC7994A85DC778.",
+    "question": "What is the registry code of Entity_D7A8CD98AAA98638844D?",
+    "valid_input": false
+  },
+  "58efb7652064939fac755bf8436b996bfba0548c1b8fd2a843c4dcaa1b1dbf4e": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_A982C4437B1053DF81A6",
+      "Code_8F733903836306BC9567"
+    ],
+    "entity_id": "entity-0118",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_9EBF7EBA8FD4C0DE8510 is Code_A982C4437B1053DF81A6.",
+    "question": "What is the registry code of Entity_9EBF7EBA8FD4C0DE8510?",
+    "valid_input": true
+  },
+  "58f5f5f4a885eb964f89def3d603d393b87ad13f3d4db9636d5f7115d7b90e60": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_F9E7B4B46528FA3F5898",
+      "Code_438C237AFE1041DA2D4D"
+    ],
+    "entity_id": "entity-0036",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_73596738378F8B8C7FC8 is Code_438C237AFE1041DA2D4D.",
+    "question": "What is the registry code of Entity_73596738378F8B8C7FC8?",
+    "valid_input": true
+  },
+  "5a3346a60d4d71ea3b95f5a3ac98ed8a0be1e7f9530b21fa883e6b78e76b3be1": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_0620B4352CDE87DACE42",
+      "Code_C7F209A51AD1107897F4"
+    ],
+    "entity_id": "entity-0172",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_BF610ED5CC4E77CC02D0 is Code_C7F209A51AD1107897F4.",
+    "question": "What is the registry code of Entity_BF610ED5CC4E77CC02D0?",
+    "valid_input": true
+  },
+  "5aa7b784556497dca25597d83852724cc5f04557e6b72090bf8ec499b2c959b1": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_A2BA6FD8C86E085E63CE",
+      "Code_E1BD1E342F13E354D7B8"
+    ],
+    "entity_id": "entity-0107",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_A17B7C9C585333C65371 is Code_E1BD1E342F13E354D7B8.",
+    "question": "What is the registry code of Entity_A17B7C9C585333C65371?",
+    "valid_input": true
+  },
+  "5b3633ea6c266bf03162671e01fd3d2ec232b2a09e344a6e85d662649bf3e333": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_566CCC4894D3239CD293",
+      "Code_A9A3607AC8C7ED6F6DA0"
+    ],
+    "entity_id": "entity-0192",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_7AC1A71D9A7BE2B4F103 is Code_A9A3607AC8C7ED6F6DA0.",
+    "question": "What is the registry code of Entity_7AC1A71D9A7BE2B4F103?",
+    "valid_input": true
+  },
+  "5b3b77668a02fd482b46a55d5fc5f4aa7c0559fbfebcab2d7f42f48d7bccb58d": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_E59966F8C44D13517218",
+      "Code_4289E98E3FFB8AFF4AE7"
+    ],
+    "entity_id": "entity-0034",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_CDDE09F77A701D1EE27E is Code_E59966F8C44D13517218.",
+    "question": "What is the registry code of Entity_CDDE09F77A701D1EE27E?",
+    "valid_input": false
+  },
+  "5ba56ef8a3bb4a420bcd5fcdee14a4b89763749ef5349b11a833f3a97754ccbf": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_D71FE1482A5585DBC8F1",
+      "Code_E0AC1F59BEF4BB258600"
+    ],
+    "entity_id": "entity-0121",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_42DF462E47448EC7BB92 is Code_D71FE1482A5585DBC8F1.",
+    "question": "What is the registry code of Entity_42DF462E47448EC7BB92?",
+    "valid_input": false
+  },
+  "5ba7b6350a65249f128f294ef7975110e43e1423f19f4b9fd5efebc0ada4ad4d": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_C4B522008A3814EE5BF3",
+      "Code_60E47B6F32F4B5A95CD8"
+    ],
+    "entity_id": "entity-0041",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_EDA54F932598695DF05E is Code_60E47B6F32F4B5A95CD8.",
+    "question": "What is the registry code of Entity_EDA54F932598695DF05E?",
+    "valid_input": true
+  },
+  "5bd3ae367a124a627c55d2995dd164cc4d668a0796981e3a0ff545417256ae01": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_55EB15F850442E8F8CC4",
+      "Code_EDEC30BEEEB5B4C26932"
+    ],
+    "entity_id": "entity-0056",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_69E8CCC95763BE7EA2F9 is Code_55EB15F850442E8F8CC4.",
+    "question": "What is the registry code of Entity_69E8CCC95763BE7EA2F9?",
+    "valid_input": true
+  },
+  "5c14e2900e50039c497c54237c8bf109154e964ed44e129d9c5cb6bf2f7541e1": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_56C45C89599007102C22",
+      "Code_1766ACFDA5D6B69BABF1"
+    ],
+    "entity_id": "entity-0013",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_137395F330F8C7049D6A is Code_1766ACFDA5D6B69BABF1.",
+    "question": "What is the registry code of Entity_137395F330F8C7049D6A?",
+    "valid_input": true
+  },
+  "5d19c3889b0fa0723008e169083f54e4a1843d00d7c12ee3a083df62e1aea9ff": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_79F712D32F1AB091478F",
+      "Code_30294CF28DE3BD6938C3"
+    ],
+    "entity_id": "entity-0038",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_681806A48CD88B306F08 is Code_79F712D32F1AB091478F.",
+    "question": "What is the registry code of Entity_681806A48CD88B306F08?",
+    "valid_input": true
+  },
+  "5d7b6ec5cd9928b4d33f6cdf74517a0fe2346f4446574c631a0f563cbf297bdd": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_066FF3C961BEF09D17A6",
+      "Code_6373F5E17DBA58DBE79B"
+    ],
+    "entity_id": "entity-0000",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_AA6EE0669DE8BE937FE2 is Code_066FF3C961BEF09D17A6.",
+    "question": "What is the registry code of Entity_AA6EE0669DE8BE937FE2?",
+    "valid_input": false
+  },
+  "5e958a49a18c9feac442a3dfb5c9e43ea67c2e299348b70e960aeb6cfa987366": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_45835AE2C859CBE68064",
+      "Code_BE370CFD5E53F8A69459"
+    ],
+    "entity_id": "entity-0027",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_F0F04014D386B2B14D9C is Code_45835AE2C859CBE68064.",
+    "question": "What is the registry code of Entity_F0F04014D386B2B14D9C?",
+    "valid_input": false
+  },
+  "5ed248961a2158c88e5dde080456b6d7def92fb2c67d2bbe25261f66ccf63dfa": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_17B1883FC70B863E9E65",
+      "Code_C528EB0B5DE617246DF7"
+    ],
+    "entity_id": "entity-0141",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_3BD23BB20AFABFFE5848 is Code_C528EB0B5DE617246DF7.",
+    "question": "What is the registry code of Entity_3BD23BB20AFABFFE5848?",
+    "valid_input": false
+  },
+  "5f5e5d6a009f0aaffbb206f6e5aacf5c77e9f69fc424f95ef0cfb4216f0fe226": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_55EB15F850442E8F8CC4",
+      "Code_EDEC30BEEEB5B4C26932"
+    ],
+    "entity_id": "entity-0056",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_69E8CCC95763BE7EA2F9 is Code_EDEC30BEEEB5B4C26932.",
+    "question": "What is the registry code of Entity_69E8CCC95763BE7EA2F9?",
+    "valid_input": false
+  },
+  "5fac2077cba6c8156fde4e5de793882836010c7db34006ad84023c490406a4b4": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_1CA85460323AED4DE3EB",
+      "Code_083FA70405F3D01E4D60"
+    ],
+    "entity_id": "entity-0174",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_40B2200BDDF7EAB4B4EC is Code_1CA85460323AED4DE3EB.",
+    "question": "What is the registry code of Entity_40B2200BDDF7EAB4B4EC?",
+    "valid_input": true
+  },
+  "604c354f37ce0beb1964eef03fca5173cd1b7efd489609151c6ab1184b7d476f": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_5179BE59E9E52E178A7B",
+      "Code_DCCCAE140265A6B2D0E0"
+    ],
+    "entity_id": "entity-0082",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_3E26633243ED4DC00A3F is Code_DCCCAE140265A6B2D0E0.",
+    "question": "What is the registry code of Entity_3E26633243ED4DC00A3F?",
+    "valid_input": false
+  },
+  "613d0ae54d3cbbd5ab02b0d2bd4d03c10121e9af55e2ba90d89daee6725e0ab6": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_87247F24CEF890712C37",
+      "Code_138536B385932278386A"
+    ],
+    "entity_id": "entity-0196",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_155497538FEE8EBF9824 is Code_138536B385932278386A.",
+    "question": "What is the registry code of Entity_155497538FEE8EBF9824?",
+    "valid_input": true
+  },
+  "625a263097f667612857b7ac36c878a921333384c575e0dc7ce22548af7ca184": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_864CFB0D4E03947F1CF2",
+      "Code_FF959A5AC0F3F8770DA8"
+    ],
+    "entity_id": "entity-0023",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_B4C36365E4948C2D1139 is Code_864CFB0D4E03947F1CF2.",
+    "question": "What is the registry code of Entity_B4C36365E4948C2D1139?",
+    "valid_input": true
+  },
+  "63117a9d74268c67747586e8b76051e30e0e7ab418d12b5ef6f6fc066c3d2339": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_E59966F8C44D13517218",
+      "Code_4289E98E3FFB8AFF4AE7"
+    ],
+    "entity_id": "entity-0034",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_CDDE09F77A701D1EE27E is Code_4289E98E3FFB8AFF4AE7.",
+    "question": "What is the registry code of Entity_CDDE09F77A701D1EE27E?",
+    "valid_input": true
+  },
+  "6331f8a8a19943a73b42eddbecdd6c6b3976fe9e89582a8f5902015d2b775c81": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_E567B94A6D0DF82B24A8",
+      "Code_E4280A00BD7797535A36"
+    ],
+    "entity_id": "entity-0092",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_DC0030EB35D06D5585A3 is Code_E567B94A6D0DF82B24A8.",
+    "question": "What is the registry code of Entity_DC0030EB35D06D5585A3?",
+    "valid_input": true
+  },
+  "63ee971bf65f6eae28c3647c9b9b7e52d0cd9dbf059ddf43e0bd6274b96a96b6": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_81DF4662CC55607B6604",
+      "Code_A6AED9FBEC30C1C655EA"
+    ],
+    "entity_id": "entity-0186",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_B786CDB532088FDAF93F is Code_81DF4662CC55607B6604.",
+    "question": "What is the registry code of Entity_B786CDB532088FDAF93F?",
+    "valid_input": false
+  },
+  "64dc80c4c7f4901e7fb22a4abb80fd23bc3d798a7b42b6fdf443b097ba81a745": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_F4CC088F21ACEC4B6B51",
+      "Code_AEE540C8E8C3E296CC83"
+    ],
+    "entity_id": "entity-0020",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_6EC64768B66585F73B5C is Code_F4CC088F21ACEC4B6B51.",
+    "question": "What is the registry code of Entity_6EC64768B66585F73B5C?",
+    "valid_input": true
+  },
+  "65496989ba92b48fe8a29c9220282e7583673fc2f9a2763e83117424db66f985": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_1CFE86ABFDD23826F82D",
+      "Code_965404D332CBE7DF9DDB"
+    ],
+    "entity_id": "entity-0055",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_53AE5BCB28B24716FE05 is Code_1CFE86ABFDD23826F82D.",
+    "question": "What is the registry code of Entity_53AE5BCB28B24716FE05?",
+    "valid_input": false
+  },
+  "661aad4b3984431a0e10d33a170123784ae827a70aff1a52586760766a3d537e": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_6C109162069388F3B237",
+      "Code_B81F0E15DDC94D21D544"
+    ],
+    "entity_id": "entity-0067",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_87F6B4252D84D75A5606 is Code_6C109162069388F3B237.",
+    "question": "What is the registry code of Entity_87F6B4252D84D75A5606?",
+    "valid_input": true
+  },
+  "66cd2900d3ab8513c462d703a4508a28e70ec5dbf825220bedf7fda62b6617ff": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_ACAC33EC7E98D1192504",
+      "Code_E72F78FCD65B1DE6D379"
+    ],
+    "entity_id": "entity-0122",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_F137E187EF0D0FEFF7EB is Code_ACAC33EC7E98D1192504.",
+    "question": "What is the registry code of Entity_F137E187EF0D0FEFF7EB?",
+    "valid_input": true
+  },
+  "66cf3c22874703f89842d08eb176427290b1388fd3b4fe277544df61850dc084": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_4EFF6A3B624D9DBBFD29",
+      "Code_BA48D34DE5684623CA71"
+    ],
+    "entity_id": "entity-0131",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_4F674FD221C76D69D66F is Code_BA48D34DE5684623CA71.",
+    "question": "What is the registry code of Entity_4F674FD221C76D69D66F?",
+    "valid_input": false
+  },
+  "66f6d25e161c02c605376e418664dc210985cc5552681b9f52071d2c9826e1a0": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_5DD99243DB52FCFDD55F",
+      "Code_74DBA6639C1E7A04A819"
+    ],
+    "entity_id": "entity-0061",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_83198BE5FAF478B1AB62 is Code_74DBA6639C1E7A04A819.",
+    "question": "What is the registry code of Entity_83198BE5FAF478B1AB62?",
+    "valid_input": true
+  },
+  "67d147fe26f787c90b178629a264f73572bc11d463537db9a923cafab0d79d92": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_163FA5AC1DA36B03270F",
+      "Code_D6E96D40360C0A69D7DB"
+    ],
+    "entity_id": "entity-0089",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_92F9C53539C8D09CD539 is Code_D6E96D40360C0A69D7DB.",
+    "question": "What is the registry code of Entity_92F9C53539C8D09CD539?",
+    "valid_input": true
+  },
+  "6895716bb98f0c6ab3a21899f383ea6295aacc4a0da369aa89fcc93d1add274d": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_6BF1F6650DC57D09C2D3",
+      "Code_35C48DBE9D1629EEA428"
+    ],
+    "entity_id": "entity-0136",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_9278F942C3F171EAD499 is Code_35C48DBE9D1629EEA428.",
+    "question": "What is the registry code of Entity_9278F942C3F171EAD499?",
+    "valid_input": true
+  },
+  "6aa62de217f806db0af2747941e3a22f935ef086febeb20038b7568d5ed1677a": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_D52759C25CD974BFE949",
+      "Code_B0A70BC9A4DC649D880B"
+    ],
+    "entity_id": "entity-0060",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_1533560AA4C321ED9748 is Code_D52759C25CD974BFE949.",
+    "question": "What is the registry code of Entity_1533560AA4C321ED9748?",
+    "valid_input": true
+  },
+  "6b09b92ceaa06adadde3c434ca086de3198cdea46997d4ccd75348bb3115f48c": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_ACDCDC4DC73C8E5D205F",
+      "Code_BABC668B10A25A9C23C7"
+    ],
+    "entity_id": "entity-0054",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_A1DDB6D825EF9CDE38AB is Code_ACDCDC4DC73C8E5D205F.",
+    "question": "What is the registry code of Entity_A1DDB6D825EF9CDE38AB?",
+    "valid_input": true
+  },
+  "6de849b2918a3cb96eb5b6c28c1bb22c157fe5f8583a4508025e00dce5f335fe": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_378A5035193AEF1C711C",
+      "Code_5F3A2B0595D882A9EBC3"
+    ],
+    "entity_id": "entity-0081",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_627F0AEF18BAD647A61B is Code_378A5035193AEF1C711C.",
+    "question": "What is the registry code of Entity_627F0AEF18BAD647A61B?",
+    "valid_input": true
+  },
+  "6e255568ea2b500ac2ec32ae1139122928ea252799fb2267fccd0fcfefdf6968": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_4B1A429E5E008359F955",
+      "Code_CFC43AA15D76D2FD2A75"
+    ],
+    "entity_id": "entity-0179",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_18FB7ECCD4C700CD750B is Code_CFC43AA15D76D2FD2A75.",
+    "question": "What is the registry code of Entity_18FB7ECCD4C700CD750B?",
+    "valid_input": true
+  },
+  "6e2c1237095fa0d3ce9eda7b5d4fde320ea8c45f37ff16911f48ae2306b467e3": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_6F0E38F3A1B3FBFECE54",
+      "Code_FE00FA31D2EB0C34F4AC"
+    ],
+    "entity_id": "entity-0147",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_5D9AC907B8B093576FF8 is Code_6F0E38F3A1B3FBFECE54.",
+    "question": "What is the registry code of Entity_5D9AC907B8B093576FF8?",
+    "valid_input": false
+  },
+  "6f92ac6c935418e67e9271c592263b2da130aa9c5a73ccc0adb2e782bb28eb14": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_D6EBFA515197C2BB08DB",
+      "Code_B9B70FC6960881D8F8F6"
+    ],
+    "entity_id": "entity-0158",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_5E156CEC4F986F36BD87 is Code_B9B70FC6960881D8F8F6.",
+    "question": "What is the registry code of Entity_5E156CEC4F986F36BD87?",
+    "valid_input": true
+  },
+  "704bc4a75f99e057acfaa035eac37800d9a7592395d46ace6f73a2d061a8d506": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_3C0CAD9999465BBD3AFD",
+      "Code_8BC8125B9CA46890A8AE"
+    ],
+    "entity_id": "entity-0037",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_C462FB6F87112871D1F4 is Code_3C0CAD9999465BBD3AFD.",
+    "question": "What is the registry code of Entity_C462FB6F87112871D1F4?",
+    "valid_input": false
+  },
+  "7122733744021f5fc9a50190a9998383f6fd8bbd93d83d282863e2a80e7a3899": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_3BD6F26B33401CA85CFA",
+      "Code_DA13DB5FADBE267C0D23"
+    ],
+    "entity_id": "entity-0144",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_401819AAC359223152BC is Code_3BD6F26B33401CA85CFA.",
+    "question": "What is the registry code of Entity_401819AAC359223152BC?",
+    "valid_input": false
+  },
+  "71464c854729102136bb46aa713ab6224c9301ca262aa37c3a4aeef2fccfa83e": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_1E4E9F694DC6A113BE17",
+      "Code_D92ACE8F71399FFFD399"
+    ],
+    "entity_id": "entity-0062",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_B064166EB2778BADE341 is Code_D92ACE8F71399FFFD399.",
+    "question": "What is the registry code of Entity_B064166EB2778BADE341?",
+    "valid_input": false
+  },
+  "724c0fb2440abaadad305b21c6aacbbfc1380b9e55c396d42757669617d4c9bc": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_0DF011E8BE672319FAFC",
+      "Code_9D9EAD03280497647EC2"
+    ],
+    "entity_id": "entity-0198",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_5B61371532C1B8F529FC is Code_0DF011E8BE672319FAFC.",
+    "question": "What is the registry code of Entity_5B61371532C1B8F529FC?",
+    "valid_input": true
+  },
+  "72b0e43fe44732ed718c3e324c5d8fc99a90fdd704b908937838510cc2124e62": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_1055EB73F47F1568408E",
+      "Code_E0090A67A81343D50F1D"
+    ],
+    "entity_id": "entity-0086",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_E09EBEFD4D3F326D0D99 is Code_1055EB73F47F1568408E.",
+    "question": "What is the registry code of Entity_E09EBEFD4D3F326D0D99?",
+    "valid_input": true
+  },
+  "72c3a612f62f87d3a4e96bb8f04a42495d4fdffa8f267cbc9ac2d1f7f04720e9": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_864C51379BE5A95629D4",
+      "Code_35D14F4CC1A7A0EE17A1"
+    ],
+    "entity_id": "entity-0197",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_4331686905ED53C065AA is Code_35D14F4CC1A7A0EE17A1.",
+    "question": "What is the registry code of Entity_4331686905ED53C065AA?",
+    "valid_input": true
+  },
+  "735a0010c7d8e6f6917a5b72da6e7ae52776ea5d959745e096199c0966d600f2": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_0858ECCB362BDC3E8F68",
+      "Code_E925C21E7F0AF9DCAC25"
+    ],
+    "entity_id": "entity-0104",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_E115011E372FE667E17F is Code_E925C21E7F0AF9DCAC25.",
+    "question": "What is the registry code of Entity_E115011E372FE667E17F?",
+    "valid_input": false
+  },
+  "7484eeb04bece6511dc71bbf166c39215b541f99dc2f5ffd49d5196c3af5e3dd": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_0FBD5CCBD680EB8566AF",
+      "Code_D44CBDB80B7009D7BCFA"
+    ],
+    "entity_id": "entity-0008",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_72356D7A2EC79AD3EB62 is Code_0FBD5CCBD680EB8566AF.",
+    "question": "What is the registry code of Entity_72356D7A2EC79AD3EB62?",
+    "valid_input": true
+  },
+  "7520dac00fcc1a9b90bd9df17822f2051cc368f61407d636506923616f19fe05": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_BF0E69DAF215F4898393",
+      "Code_937D1F693692C310B06C"
+    ],
+    "entity_id": "entity-0019",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_054269E127CD7C984092 is Code_BF0E69DAF215F4898393.",
+    "question": "What is the registry code of Entity_054269E127CD7C984092?",
+    "valid_input": false
+  },
+  "75274dd93138249508c813208ab5bb70eb5ab18ac88c9f9e784ed72b531bf37c": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_BAB3D6DF4F5262A23C5C",
+      "Code_871737579E9E5B751035"
+    ],
+    "entity_id": "entity-0163",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_E34B788F51C0D2E0759C is Code_871737579E9E5B751035.",
+    "question": "What is the registry code of Entity_E34B788F51C0D2E0759C?",
+    "valid_input": false
+  },
+  "757c242d522d52f5b20c32b424605587b914506314641cee5940ba3b3f79b22d": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_019914505270AC9F4238",
+      "Code_9FA08B5AE24F566A8634"
+    ],
+    "entity_id": "entity-0151",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_D9218F298B3E90DA9EED is Code_9FA08B5AE24F566A8634.",
+    "question": "What is the registry code of Entity_D9218F298B3E90DA9EED?",
+    "valid_input": false
+  },
+  "758b419119d6204cee1170918b193038c2c69b4518a9f65c45e09a500c8862f9": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_378A5035193AEF1C711C",
+      "Code_5F3A2B0595D882A9EBC3"
+    ],
+    "entity_id": "entity-0081",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_627F0AEF18BAD647A61B is Code_5F3A2B0595D882A9EBC3.",
+    "question": "What is the registry code of Entity_627F0AEF18BAD647A61B?",
+    "valid_input": false
+  },
+  "783129cc42cb930adff2b89650e0d647a4f35ca449a7a53a336bf62aa02b69f8": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_05307E1DA0535CB077A2",
+      "Code_C09C4EB7BAEA20504927"
+    ],
+    "entity_id": "entity-0026",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_AAF94107711D2BEFC7F9 is Code_C09C4EB7BAEA20504927.",
+    "question": "What is the registry code of Entity_AAF94107711D2BEFC7F9?",
+    "valid_input": true
+  },
+  "797b3da8f4dfbe126b00ec18bd58841828b0cc654a3b1255a329ded39a6ca1b8": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_F1C3AE4149E4B2156AC9",
+      "Code_984B39C66473E79229A6"
+    ],
+    "entity_id": "entity-0114",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_544525E5841283BE8661 is Code_984B39C66473E79229A6.",
+    "question": "What is the registry code of Entity_544525E5841283BE8661?",
+    "valid_input": false
+  },
+  "79fb44387ddb43900bfb746141ace585dd9a1df4585f937a83dd5eada0ed4fcf": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_BC51F3DE85A28FD738BB",
+      "Code_68D438903D7F875E0E74"
+    ],
+    "entity_id": "entity-0137",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_B2515DBBE9A311BA1C6F is Code_BC51F3DE85A28FD738BB.",
+    "question": "What is the registry code of Entity_B2515DBBE9A311BA1C6F?",
+    "valid_input": false
+  },
+  "7a48424b31b9c9c36d93f7106f72121a41ce645df3cf681d9342e41759f76e25": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_E8912911A17540FD425E",
+      "Code_F88AE72509678C63A5B7"
+    ],
+    "entity_id": "entity-0010",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_21EC961325D566BF9E10 is Code_F88AE72509678C63A5B7.",
+    "question": "What is the registry code of Entity_21EC961325D566BF9E10?",
+    "valid_input": true
+  },
+  "7af56f92039e27007177216895a4d113361dac866e8cf7bd1d734942dbd01f09": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_A70326017CA49D18939F",
+      "Code_F91DF6638186E695F4C8"
+    ],
+    "entity_id": "entity-0033",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_FC0DF1E6DF719312131C is Code_F91DF6638186E695F4C8.",
+    "question": "What is the registry code of Entity_FC0DF1E6DF719312131C?",
+    "valid_input": false
+  },
+  "7b597a13eef587730601109a82b84fc2867658010b1be781cf7954a97ff13202": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_075994ABFC5D80E3F041",
+      "Code_CAF43CEDD5556815FCF3"
+    ],
+    "entity_id": "entity-0090",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_BB4D14BD9BAEE87B362F is Code_075994ABFC5D80E3F041.",
+    "question": "What is the registry code of Entity_BB4D14BD9BAEE87B362F?",
+    "valid_input": true
+  },
+  "7b5d4adc6502c637519ed63437eea9cce20907519e073d4c277c8f18dbf8b5f0": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_56D74CFFA87E08F16421",
+      "Code_ECCE7BF4A04E6B6DCC3F"
+    ],
+    "entity_id": "entity-0193",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_0729E9B50A0C8BC95E7C is Code_ECCE7BF4A04E6B6DCC3F.",
+    "question": "What is the registry code of Entity_0729E9B50A0C8BC95E7C?",
+    "valid_input": true
+  },
+  "7b795795f29e00988bda3cd0aa2aaf56dda7a7c7f9ba1b8c5ada5a4873ab1d1a": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_30551D1F5916D06C0182",
+      "Code_156671A8CC6964F9BC95"
+    ],
+    "entity_id": "entity-0117",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_114FDB9E3359719072A3 is Code_156671A8CC6964F9BC95.",
+    "question": "What is the registry code of Entity_114FDB9E3359719072A3?",
+    "valid_input": false
+  },
+  "7b9abc9172b5d19dcd458677fc5e68bf2c41bb325dff196889955a4fe8048da4": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_1055EB73F47F1568408E",
+      "Code_E0090A67A81343D50F1D"
+    ],
+    "entity_id": "entity-0086",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_E09EBEFD4D3F326D0D99 is Code_E0090A67A81343D50F1D.",
+    "question": "What is the registry code of Entity_E09EBEFD4D3F326D0D99?",
+    "valid_input": false
+  },
+  "7bee7b7288914fda96e42dea8f7de45b9c67d5a7d23068de67ec7b7e4c1c3dad": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_BF0E69DAF215F4898393",
+      "Code_937D1F693692C310B06C"
+    ],
+    "entity_id": "entity-0019",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_054269E127CD7C984092 is Code_937D1F693692C310B06C.",
+    "question": "What is the registry code of Entity_054269E127CD7C984092?",
+    "valid_input": true
+  },
+  "7c9241956cdcfd7ea39dd9b361567ec48cd7557099eae1981dcd233e8f4afe2b": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_35DFD1693E65DD521889",
+      "Code_75D59919D7B964C3ECD3"
+    ],
+    "entity_id": "entity-0145",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_C5BC05F9BA9E8841F51C is Code_75D59919D7B964C3ECD3.",
+    "question": "What is the registry code of Entity_C5BC05F9BA9E8841F51C?",
+    "valid_input": false
+  },
+  "7d34e3febe2704af5255ecad8937b2976d8fed14eff513fb192e584ebccdb507": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_3BAC26796521F9361EB7",
+      "Code_EABEF61DD969F9B9753B"
+    ],
+    "entity_id": "entity-0097",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_10CD8FDB33291B975D0D is Code_3BAC26796521F9361EB7.",
+    "question": "What is the registry code of Entity_10CD8FDB33291B975D0D?",
+    "valid_input": false
+  },
+  "7db4d3ed7e85b488c8a7cb97105e3be2fc0e975608e27497e09301b88a4ca229": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_5179BE59E9E52E178A7B",
+      "Code_DCCCAE140265A6B2D0E0"
+    ],
+    "entity_id": "entity-0082",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_3E26633243ED4DC00A3F is Code_5179BE59E9E52E178A7B.",
+    "question": "What is the registry code of Entity_3E26633243ED4DC00A3F?",
+    "valid_input": true
+  },
+  "7dc2baecee82451b125286ea48269da178dc1ba04b8f2fa13766a615e2d570e4": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_84363CF9EBB1550EFFFA",
+      "Code_69CCA6FEC8536DE9D0CA"
+    ],
+    "entity_id": "entity-0116",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_11E969F71C433886858D is Code_84363CF9EBB1550EFFFA.",
+    "question": "What is the registry code of Entity_11E969F71C433886858D?",
+    "valid_input": true
+  },
+  "7eaad471f7ad0d54a78b207ae8b80bc3d7ecc03ccc7731bda069da75ff79e388": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_85DF21854ED31DCD567E",
+      "Code_C88E1012A5D10D6D8A16"
+    ],
+    "entity_id": "entity-0080",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_C538B641D119B3FF4161 is Code_C88E1012A5D10D6D8A16.",
+    "question": "What is the registry code of Entity_C538B641D119B3FF4161?",
+    "valid_input": false
+  },
+  "7ed9cd2c6b6daa0a3174901b2834e5268b06ee9b11769e7fe44cff738d26c5b0": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_C40171801AD8228E0DB6",
+      "Code_777EDAC457B4C1CD04EF"
+    ],
+    "entity_id": "entity-0046",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_332ED4D99B91AD76394C is Code_777EDAC457B4C1CD04EF.",
+    "question": "What is the registry code of Entity_332ED4D99B91AD76394C?",
+    "valid_input": false
+  },
+  "803f425334d2d7692b4b9a6fb9253153c81c02be26fa3c7bc61d94047cb74574": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_25E0AA1F8BC86C4F0780",
+      "Code_236E8F112C480F491847"
+    ],
+    "entity_id": "entity-0043",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_67C94B31DE8CB8804EB1 is Code_25E0AA1F8BC86C4F0780.",
+    "question": "What is the registry code of Entity_67C94B31DE8CB8804EB1?",
+    "valid_input": true
+  },
+  "808f155057449953a07d9af81b6b8abac8b5e89562d3b811ac8ff49ed86ea287": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_F9E7B4B46528FA3F5898",
+      "Code_438C237AFE1041DA2D4D"
+    ],
+    "entity_id": "entity-0036",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_73596738378F8B8C7FC8 is Code_F9E7B4B46528FA3F5898.",
+    "question": "What is the registry code of Entity_73596738378F8B8C7FC8?",
+    "valid_input": false
+  },
+  "80acfeccb7fda9999fc40cce81aaaa9c664339431ff02b9c3dfdb33f95299874": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_ED7CFDA118C52B1E2855",
+      "Code_C0B54276AA56D0AB0DC2"
+    ],
+    "entity_id": "entity-0133",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_D1E4CE955B9B8A2E3DE5 is Code_ED7CFDA118C52B1E2855.",
+    "question": "What is the registry code of Entity_D1E4CE955B9B8A2E3DE5?",
+    "valid_input": false
+  },
+  "81406881b5b8c81b3ef1e7217fc4d654d897e83600194ace4916000417635637": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_4F0DADC1BF9D256FC48E",
+      "Code_53BBF3DCEB8137617518"
+    ],
+    "entity_id": "entity-0123",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_0A49E4AEAF13BB33C648 is Code_4F0DADC1BF9D256FC48E.",
+    "question": "What is the registry code of Entity_0A49E4AEAF13BB33C648?",
+    "valid_input": false
+  },
+  "81b374f2e2069aeba6c3648752f0e149e705290d5be130df38efcb6217e45621": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_4F7579C9ACC855D5A926",
+      "Code_64F7B3B93647470D4CB2"
+    ],
+    "entity_id": "entity-0109",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_E62C24C150F0A386BC2F is Code_64F7B3B93647470D4CB2.",
+    "question": "What is the registry code of Entity_E62C24C150F0A386BC2F?",
+    "valid_input": false
+  },
+  "81dc9964716e4779bf32baa2344f963177409070280fbc40ac9a815724043415": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_B5A5C011054E26514E7F",
+      "Code_98FD7FDF892D86F92345"
+    ],
+    "entity_id": "entity-0149",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_F637912AA957BE3DB642 is Code_98FD7FDF892D86F92345.",
+    "question": "What is the registry code of Entity_F637912AA957BE3DB642?",
+    "valid_input": false
+  },
+  "820faa29e158591f0fdc518d28c29ebf775243576337c1c717abfb3a675fc3c2": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_5BB429F57E9D6DE44A28",
+      "Code_04707B5B2A65318963B7"
+    ],
+    "entity_id": "entity-0132",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_BB3E98C68A1CE4E6D299 is Code_5BB429F57E9D6DE44A28.",
+    "question": "What is the registry code of Entity_BB3E98C68A1CE4E6D299?",
+    "valid_input": false
+  },
+  "82b3b42f8c25ea32288f7e4fc71b8a4dd4072a5863bbfa029cd5a44189cd597a": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_1BF77D815F73056A0003",
+      "Code_EFDE4CB32C4FDDF025C5"
+    ],
+    "entity_id": "entity-0170",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_7707939823C0BCF76470 is Code_EFDE4CB32C4FDDF025C5.",
+    "question": "What is the registry code of Entity_7707939823C0BCF76470?",
+    "valid_input": true
+  },
+  "82b4a05da4a205e426188355c536bd627d749aabea386c9f5fb7b453853a1fc6": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_86CDAF4AAB20489364CE",
+      "Code_35FDCAC2A8CC3FA71C30"
+    ],
+    "entity_id": "entity-0005",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_0890E8493097406F91C4 is Code_35FDCAC2A8CC3FA71C30.",
+    "question": "What is the registry code of Entity_0890E8493097406F91C4?",
+    "valid_input": false
+  },
+  "82c2c2a42b279c2a2262d624b62562ec97717f7d0954a908f8fe8752c4484991": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_B538DF2DF8087BFDD2B9",
+      "Code_7AE95B88B75F4145369D"
+    ],
+    "entity_id": "entity-0094",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_8B0C082E58C44A3522D9 is Code_7AE95B88B75F4145369D.",
+    "question": "What is the registry code of Entity_8B0C082E58C44A3522D9?",
+    "valid_input": false
+  },
+  "83864569b4f130ca123392ddaec5a196864f4f9bd7903818ab28f0375b29115a": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_193C2A0037D35E512439",
+      "Code_A0F98DEFE82BAEA561AF"
+    ],
+    "entity_id": "entity-0006",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_09AF71C6F9F84D3282E4 is Code_193C2A0037D35E512439.",
+    "question": "What is the registry code of Entity_09AF71C6F9F84D3282E4?",
+    "valid_input": false
+  },
+  "83e9cb1d653ed3a299f9b3696465246c4a04d8bd5b00bfcb15fc6487b04a5303": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_E21DD8DE0E30256D658B",
+      "Code_FF7247D250718AD8DA11"
+    ],
+    "entity_id": "entity-0051",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_9490384958EAE3434522 is Code_E21DD8DE0E30256D658B.",
+    "question": "What is the registry code of Entity_9490384958EAE3434522?",
+    "valid_input": true
+  },
+  "84c16bf0aff0290e9df0f1ec6e2e9a97e1aa47946f89bd2711689091f9fd70c8": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_51E16B3568B2319DC830",
+      "Code_E497BC32717382CD67AD"
+    ],
+    "entity_id": "entity-0039",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_1C69D754E95270130ABA is Code_E497BC32717382CD67AD.",
+    "question": "What is the registry code of Entity_1C69D754E95270130ABA?",
+    "valid_input": false
+  },
+  "84d6cf52d26afb2d4010e0c955e43884054b707cf7868c2dfe78a3cc1ea9fe65": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_6F0E38F3A1B3FBFECE54",
+      "Code_FE00FA31D2EB0C34F4AC"
+    ],
+    "entity_id": "entity-0147",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_5D9AC907B8B093576FF8 is Code_FE00FA31D2EB0C34F4AC.",
+    "question": "What is the registry code of Entity_5D9AC907B8B093576FF8?",
+    "valid_input": true
+  },
+  "857bb006975c968b5c5da9c1ca3b19c7b629c703822c5cf1dec727471af5bdfb": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_8380EB31688586C7FA58",
+      "Code_EFC950896254EFD47805"
+    ],
+    "entity_id": "entity-0105",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_817BE7FDD0277AC85969 is Code_8380EB31688586C7FA58.",
+    "question": "What is the registry code of Entity_817BE7FDD0277AC85969?",
+    "valid_input": true
+  },
+  "86234347d0ef935a64d84e63ed5a1d65d41468696364424a42603841960a18b6": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_56D74CFFA87E08F16421",
+      "Code_ECCE7BF4A04E6B6DCC3F"
+    ],
+    "entity_id": "entity-0193",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_0729E9B50A0C8BC95E7C is Code_56D74CFFA87E08F16421.",
+    "question": "What is the registry code of Entity_0729E9B50A0C8BC95E7C?",
+    "valid_input": false
+  },
+  "8750f68f9e71e3681b86e11dbbaf2bce230b628957ee8a433a5ab99a67ce8266": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_3C6EF128DDFA8BCD7FEE",
+      "Code_2702E6CFD8C4C09E2720"
+    ],
+    "entity_id": "entity-0180",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_751BB30FC846F7B4334E is Code_3C6EF128DDFA8BCD7FEE.",
+    "question": "What is the registry code of Entity_751BB30FC846F7B4334E?",
+    "valid_input": false
+  },
+  "87c0c657b6697f9346e6818466e0662f4025c2f0691347c664092e0b4a327f27": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_41AF26A601C579957CC4",
+      "Code_E9E536275A1B1C67B78D"
+    ],
+    "entity_id": "entity-0175",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_F7F54598C0E943C62090 is Code_E9E536275A1B1C67B78D.",
+    "question": "What is the registry code of Entity_F7F54598C0E943C62090?",
+    "valid_input": true
+  },
+  "88ebce692af20a70534886ebae140ca4854dc86132e75f611935c917254747ba": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_3EDF37FAE38E163AFCB1",
+      "Code_72CFE7001528DDFF2CAD"
+    ],
+    "entity_id": "entity-0095",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_23A2B6B4715CCAD078AD is Code_3EDF37FAE38E163AFCB1.",
+    "question": "What is the registry code of Entity_23A2B6B4715CCAD078AD?",
+    "valid_input": true
+  },
+  "89106b97b16502d9440af02f554ebab6e8a10b1a8467bc88fa709c24d52b3bb4": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_F730AA8E5FCF32E54A18",
+      "Code_80984310C7726ADC4156"
+    ],
+    "entity_id": "entity-0028",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_688915DE32C2A95A4826 is Code_80984310C7726ADC4156.",
+    "question": "What is the registry code of Entity_688915DE32C2A95A4826?",
+    "valid_input": true
+  },
+  "89da2ee5b8d9b8e2e1b8f3e4ee3e73c0741f05cae74120948c848936506f2f44": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_FB6D5745A8E4D936FB55",
+      "Code_33842BDB93F0EA0B9007"
+    ],
+    "entity_id": "entity-0001",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_B0FF5901900C2BAD7C3A is Code_FB6D5745A8E4D936FB55.",
+    "question": "What is the registry code of Entity_B0FF5901900C2BAD7C3A?",
+    "valid_input": false
+  },
+  "8ac2333bc4d82400bf64e8586cd663288d8d4a560deddc95af9329bd93288ff1": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_704F80CC224B026C4A45",
+      "Code_D94DE7D926B5C42E3754"
+    ],
+    "entity_id": "entity-0181",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_897A9EAB7FF62322A85B is Code_704F80CC224B026C4A45.",
+    "question": "What is the registry code of Entity_897A9EAB7FF62322A85B?",
+    "valid_input": false
+  },
+  "8c827d82b5c9e4efba73eae4d624425ed8ddfe536f9b2d7d6482e4fda8e8c571": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_6445B2DE19299E3B35C6",
+      "Code_E131174D78A0777A6CD4"
+    ],
+    "entity_id": "entity-0199",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_7D65F8BD7015B0F2984E is Code_6445B2DE19299E3B35C6.",
+    "question": "What is the registry code of Entity_7D65F8BD7015B0F2984E?",
+    "valid_input": true
+  },
+  "8d5d85ba86794142f34287caabd692cc5781e2942e1c1f1de2233326cf83da1f": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_5DD99243DB52FCFDD55F",
+      "Code_74DBA6639C1E7A04A819"
+    ],
+    "entity_id": "entity-0061",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_83198BE5FAF478B1AB62 is Code_5DD99243DB52FCFDD55F.",
+    "question": "What is the registry code of Entity_83198BE5FAF478B1AB62?",
+    "valid_input": false
+  },
+  "8e0f60970ff71f6fe2040bd54a64bd9ebe4a2ae184f1d4edc711ed3b05c8cb30": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_35907B3E1CA4B434E7CC",
+      "Code_69BB3C1A379F169825AB"
+    ],
+    "entity_id": "entity-0129",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_BC70F5C288BAD9190CEE is Code_35907B3E1CA4B434E7CC.",
+    "question": "What is the registry code of Entity_BC70F5C288BAD9190CEE?",
+    "valid_input": true
+  },
+  "8e2a01dfa9f2ce999e38a7f6fab535fd7bd26ec88082390cd30a57629659d4aa": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_6D2A7B6AEC0BF8587A3F",
+      "Code_590A1AEDE61F90F82C6D"
+    ],
+    "entity_id": "entity-0155",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_B0E56D34B89295715211 is Code_6D2A7B6AEC0BF8587A3F.",
+    "question": "What is the registry code of Entity_B0E56D34B89295715211?",
+    "valid_input": true
+  },
+  "8e5d8718cfbd31087a9bef44c43d796eb6f38f7964275b7072f2ad94c5bbae02": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_D43BB4EF28583AE3BF65",
+      "Code_204D2DD68BDF2ACA3160"
+    ],
+    "entity_id": "entity-0076",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_54C4C48E0F2620F8C11B is Code_204D2DD68BDF2ACA3160.",
+    "question": "What is the registry code of Entity_54C4C48E0F2620F8C11B?",
+    "valid_input": true
+  },
+  "8e852db96301bffdc7964a9336dca534d4e914cf5b8ba41708b194a9c19b701c": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_47A88A5898DC3BF33163",
+      "Code_BCD9A79AE37E57FB038E"
+    ],
+    "entity_id": "entity-0183",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_CAA7EAE6DEF6DC88EDE7 is Code_47A88A5898DC3BF33163.",
+    "question": "What is the registry code of Entity_CAA7EAE6DEF6DC88EDE7?",
+    "valid_input": true
+  },
+  "8edf5adf77f14b60f3a5f8be6910eb2a85409fa8c72658fdb18a71c6ce51b578": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_E21DD8DE0E30256D658B",
+      "Code_FF7247D250718AD8DA11"
+    ],
+    "entity_id": "entity-0051",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_9490384958EAE3434522 is Code_FF7247D250718AD8DA11.",
+    "question": "What is the registry code of Entity_9490384958EAE3434522?",
+    "valid_input": false
+  },
+  "909b2c4e951d071a5a9187bd6553bb11aa3e1dbbcfd5023a9b5289cac088ae32": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_7A515C70306F195AC4D1",
+      "Code_CF0508BA934345470B57"
+    ],
+    "entity_id": "entity-0029",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_AFF9EFAB5475BD64E460 is Code_7A515C70306F195AC4D1.",
+    "question": "What is the registry code of Entity_AFF9EFAB5475BD64E460?",
+    "valid_input": true
+  },
+  "914b4d7826918b9629397f550be3d34774a20bed8df56909f4070c6191a874a1": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_C80D48194282F8443007",
+      "Code_8FB8E1C5A78D9FAE284D"
+    ],
+    "entity_id": "entity-0167",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_E238556F8833AADB532C is Code_8FB8E1C5A78D9FAE284D.",
+    "question": "What is the registry code of Entity_E238556F8833AADB532C?",
+    "valid_input": true
+  },
+  "92e4eef9fb389e88ff7ffcfe533abb4bc609891f8e2bb06e458591a4b9636c87": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_41AF26A601C579957CC4",
+      "Code_E9E536275A1B1C67B78D"
+    ],
+    "entity_id": "entity-0175",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_F7F54598C0E943C62090 is Code_41AF26A601C579957CC4.",
+    "question": "What is the registry code of Entity_F7F54598C0E943C62090?",
+    "valid_input": false
+  },
+  "933b0690d9caa98dcb8ec2cd932201302ffcf36d176f52ba972b82ca83384004": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_EB48A42E4D8B493695AC",
+      "Code_28E0CC5E4B38E78CFEF4"
+    ],
+    "entity_id": "entity-0138",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_BD1F95D9E86CC3542E34 is Code_28E0CC5E4B38E78CFEF4.",
+    "question": "What is the registry code of Entity_BD1F95D9E86CC3542E34?",
+    "valid_input": true
+  },
+  "9342fca65c12a5d1f1b0e8871493a853cddfe7589edee6f84f8e38c21d87a233": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_076E2E705061BB60154F",
+      "Code_C97410A0EB3E6A3F0C21"
+    ],
+    "entity_id": "entity-0018",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_5C81A8FB315D6B1BFC94 is Code_C97410A0EB3E6A3F0C21.",
+    "question": "What is the registry code of Entity_5C81A8FB315D6B1BFC94?",
+    "valid_input": false
+  },
+  "938aac45532737d88c618ada24782e2ae76cd0b65e80793f0504f57e745fa360": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_39702D7D8D4F280FF889",
+      "Code_FCC2A5C67837C6A89C8A"
+    ],
+    "entity_id": "entity-0031",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_E54DCC9AD7B7BC5CD3C4 is Code_FCC2A5C67837C6A89C8A.",
+    "question": "What is the registry code of Entity_E54DCC9AD7B7BC5CD3C4?",
+    "valid_input": false
+  },
+  "93b0f61d93337ec02f24c62148ed0ed143601ca833abcf6c7b4352582843b751": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_E04F4BA19C90DE51434B",
+      "Code_C324D63FA0248C638500"
+    ],
+    "entity_id": "entity-0182",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_54CA94A43A156C2FA78B is Code_C324D63FA0248C638500.",
+    "question": "What is the registry code of Entity_54CA94A43A156C2FA78B?",
+    "valid_input": false
+  },
+  "94693aee7362c736cd8b2f4d3f8c649da990aac082d237e8c0711f28367c6d71": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_0620B4352CDE87DACE42",
+      "Code_C7F209A51AD1107897F4"
+    ],
+    "entity_id": "entity-0172",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_BF610ED5CC4E77CC02D0 is Code_0620B4352CDE87DACE42.",
+    "question": "What is the registry code of Entity_BF610ED5CC4E77CC02D0?",
+    "valid_input": false
+  },
+  "94fcc13f3e35f09091292de90d5583c01767a7fe0012c98bdaf16e664f11d13f": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_D8CEED61C39CE1F9BB44",
+      "Code_720FAC70CACCF63AF8A3"
+    ],
+    "entity_id": "entity-0143",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_4C443C46DF5E89D4B78D is Code_720FAC70CACCF63AF8A3.",
+    "question": "What is the registry code of Entity_4C443C46DF5E89D4B78D?",
+    "valid_input": true
+  },
+  "96a3f981b78c3109a969767a14d463b4964d21bc30854bdd42c74678195aa213": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_6E3D43641F4B77B4D660",
+      "Code_83C00C8C2CB2F9D1388E"
+    ],
+    "entity_id": "entity-0120",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_F20833861D7ECE74FA6F is Code_6E3D43641F4B77B4D660.",
+    "question": "What is the registry code of Entity_F20833861D7ECE74FA6F?",
+    "valid_input": false
+  },
+  "96b4cf57feac0d470871de42f40e5087f9e4330b816c19cba242a8288d9fea02": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_0AAE61A75EF4739A5CF4",
+      "Code_02CEF2600880C7C81290"
+    ],
+    "entity_id": "entity-0115",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_2B5C088C19B8B99E5798 is Code_0AAE61A75EF4739A5CF4.",
+    "question": "What is the registry code of Entity_2B5C088C19B8B99E5798?",
+    "valid_input": false
+  },
+  "97bae7252fff82df5c2ad999218f5576d2115692b5353279d44effd34c511948": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_75940E3F1779D745DCF2",
+      "Code_BFB20C7A38326F372C4E"
+    ],
+    "entity_id": "entity-0030",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_26C23A58FF3D395D8BAB is Code_75940E3F1779D745DCF2.",
+    "question": "What is the registry code of Entity_26C23A58FF3D395D8BAB?",
+    "valid_input": false
+  },
+  "985e409599e21e3fe33b999da83eea9c072afcd5fac8bb0dad8cbe5942de2c1c": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_F1C3AE4149E4B2156AC9",
+      "Code_984B39C66473E79229A6"
+    ],
+    "entity_id": "entity-0114",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_544525E5841283BE8661 is Code_F1C3AE4149E4B2156AC9.",
+    "question": "What is the registry code of Entity_544525E5841283BE8661?",
+    "valid_input": true
+  },
+  "98b75ae7ffbdf793a8cf487cdecfb728e2f02b4f240fec6a59fac26fcd8978ac": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_57177B6E964FB3F620D6",
+      "Code_5B8996B6614C4F10DFA3"
+    ],
+    "entity_id": "entity-0025",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_7D94FD84523A354BBC8C is Code_57177B6E964FB3F620D6.",
+    "question": "What is the registry code of Entity_7D94FD84523A354BBC8C?",
+    "valid_input": false
+  },
+  "99023632317b6d7b86b161f6b60656c9dcc976749ca4f7b0d631a75018d2777a": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_FFE56912B0F827C96DBE",
+      "Code_0FD40772C2C90FB5D661"
+    ],
+    "entity_id": "entity-0015",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_217D0385DAE4208C262C is Code_FFE56912B0F827C96DBE.",
+    "question": "What is the registry code of Entity_217D0385DAE4208C262C?",
+    "valid_input": true
+  },
+  "9a24b01ae356753be26e4d2963f2c6dfe883a1f8764cffe1757eec5f5c8fe114": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_BAB3D6DF4F5262A23C5C",
+      "Code_871737579E9E5B751035"
+    ],
+    "entity_id": "entity-0163",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_E34B788F51C0D2E0759C is Code_BAB3D6DF4F5262A23C5C.",
+    "question": "What is the registry code of Entity_E34B788F51C0D2E0759C?",
+    "valid_input": true
+  },
+  "9a4b8e0bf86e73f3f7845f4e6bab7a7380c5949e85b9ec17b65d9e8c540c3647": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_260B33855CA91827A3BA",
+      "Code_0F07BD7687B12BC3C8DB"
+    ],
+    "entity_id": "entity-0091",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_6B7CE4CB63EE082683E8 is Code_0F07BD7687B12BC3C8DB.",
+    "question": "What is the registry code of Entity_6B7CE4CB63EE082683E8?",
+    "valid_input": true
+  },
+  "9a57e2cefb123d883333a862b4858e26b577ce5917d3c32595a7e49be1c4c46d": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_1E4E9F694DC6A113BE17",
+      "Code_D92ACE8F71399FFFD399"
+    ],
+    "entity_id": "entity-0062",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_B064166EB2778BADE341 is Code_1E4E9F694DC6A113BE17.",
+    "question": "What is the registry code of Entity_B064166EB2778BADE341?",
+    "valid_input": true
+  },
+  "9a67293864ef9bb8315109998bbcfd8f14f76b4f30b4b1a94e28937e57a6be0a": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_445FC04593656822CFC0",
+      "Code_F9D19F20ECCC41DF438F"
+    ],
+    "entity_id": "entity-0195",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_43DBCC78E90F16C43121 is Code_445FC04593656822CFC0.",
+    "question": "What is the registry code of Entity_43DBCC78E90F16C43121?",
+    "valid_input": true
+  },
+  "9a82ebd193646380d96c357be24664debd7b551f2a3dc5646d7e814617eac762": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_B654CA8DF463067BA0AA",
+      "Code_1E120D6B515E0DC6579E"
+    ],
+    "entity_id": "entity-0146",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_F0716DECA2AA9CB76069 is Code_1E120D6B515E0DC6579E.",
+    "question": "What is the registry code of Entity_F0716DECA2AA9CB76069?",
+    "valid_input": false
+  },
+  "9c09454604fb3df1a44f33cfbfc8f8309e0c1a0218f64de02be342f9a7fc6a02": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_05307E1DA0535CB077A2",
+      "Code_C09C4EB7BAEA20504927"
+    ],
+    "entity_id": "entity-0026",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_AAF94107711D2BEFC7F9 is Code_05307E1DA0535CB077A2.",
+    "question": "What is the registry code of Entity_AAF94107711D2BEFC7F9?",
+    "valid_input": false
+  },
+  "9ca91cec6ec42d50db729527f83d2cd98fb81843e4e9064a563840a1ea08eb04": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_6332C3582B3DA6BAACDE",
+      "Code_82F3C3C981995A37B533"
+    ],
+    "entity_id": "entity-0011",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_79C04E436719325904D6 is Code_6332C3582B3DA6BAACDE.",
+    "question": "What is the registry code of Entity_79C04E436719325904D6?",
+    "valid_input": false
+  },
+  "9cb1a9da4618c1dc11dba3c2f7640f38c9c5fca565892fcc2c77f88a3b8dc143": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_2CE5C26ECE4FB23B76D4",
+      "Code_9307332E5510548676F6"
+    ],
+    "entity_id": "entity-0169",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_5A2E79B8D22FD52D5AD0 is Code_9307332E5510548676F6.",
+    "question": "What is the registry code of Entity_5A2E79B8D22FD52D5AD0?",
+    "valid_input": false
+  },
+  "9d27217094f2a5b986f09168987531cfce0f22e7c9297843da5db7f22879c616": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_33C01A287C35FC781216",
+      "Code_5E32371C3EA94265A90F"
+    ],
+    "entity_id": "entity-0111",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_BF21B332705BCD71166A is Code_5E32371C3EA94265A90F.",
+    "question": "What is the registry code of Entity_BF21B332705BCD71166A?",
+    "valid_input": false
+  },
+  "9d8a97677b61f1259c08ada47bc3917b369edee523b185122753709a0c21b420": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_39E2AE74A6A0CA922A5A",
+      "Code_2CC6BE9CA9FD96C5AA0E"
+    ],
+    "entity_id": "entity-0040",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_1BEE4A50E53B442681C5 is Code_2CC6BE9CA9FD96C5AA0E.",
+    "question": "What is the registry code of Entity_1BEE4A50E53B442681C5?",
+    "valid_input": false
+  },
+  "9e05e2ed971f650712904611d71ae35c3a11a73377b338a63354b3b1c5744185": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_BF5899E09099A4C0C80E",
+      "Code_015F0AC1BD4DD106BEA2"
+    ],
+    "entity_id": "entity-0035",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_1BB2A76125B7DD3D79F4 is Code_015F0AC1BD4DD106BEA2.",
+    "question": "What is the registry code of Entity_1BB2A76125B7DD3D79F4?",
+    "valid_input": true
+  },
+  "9e7001a2980db3d414815116b51d037b6d85a562fe6d382bc9f79bed6555d594": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_ADBF467EFF9D1DEF7BD3",
+      "Code_20C8762080EE670CD21A"
+    ],
+    "entity_id": "entity-0184",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_C57661B1D1B5DBFF9687 is Code_ADBF467EFF9D1DEF7BD3.",
+    "question": "What is the registry code of Entity_C57661B1D1B5DBFF9687?",
+    "valid_input": false
+  },
+  "9ee49c20ebd9504caf565b4420a9f3627bb8367f3e3e99f6c2dc8f96edcb8fc7": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_2576247F35E7C5417351",
+      "Code_BB0DADA7B15AC8222FDA"
+    ],
+    "entity_id": "entity-0042",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_5D094C1204141CC8D11B is Code_2576247F35E7C5417351.",
+    "question": "What is the registry code of Entity_5D094C1204141CC8D11B?",
+    "valid_input": false
+  },
+  "9f20759915bb1bf6760a8a0a1943c36622ecbed3d8cee9b74daebb17c9f7b3a3": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_A434460A2A912A7BBAF4",
+      "Code_7FBECAB14A21CCBF8D1E"
+    ],
+    "entity_id": "entity-0050",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_70EC14EF7C8C3B2EF08B is Code_7FBECAB14A21CCBF8D1E.",
+    "question": "What is the registry code of Entity_70EC14EF7C8C3B2EF08B?",
+    "valid_input": false
+  },
+  "9f2c0b956dfa24d4dcc974946c302885525f434878b44b30a9c4b97863ebf8ef": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_BA9C96D21B072E4F2520",
+      "Code_395A31A4290CFC609422"
+    ],
+    "entity_id": "entity-0153",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_8D909520405E0BB34BA3 is Code_395A31A4290CFC609422.",
+    "question": "What is the registry code of Entity_8D909520405E0BB34BA3?",
+    "valid_input": true
+  },
+  "9f58080e7bfe815a8a797d58e58ef67f1d3af630bafe85cf70a73150124a1084": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_260B33855CA91827A3BA",
+      "Code_0F07BD7687B12BC3C8DB"
+    ],
+    "entity_id": "entity-0091",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_6B7CE4CB63EE082683E8 is Code_260B33855CA91827A3BA.",
+    "question": "What is the registry code of Entity_6B7CE4CB63EE082683E8?",
+    "valid_input": false
+  },
+  "a1fc82616c0dd012ebe4a824afa14b1213d83cf9d5fe2f196a88e0b16a2fcafc": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_92E59F84ABBDEA03A4FA",
+      "Code_752985DEBFDE365C5CED"
+    ],
+    "entity_id": "entity-0075",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_12B848E3DCA75562F1AE is Code_92E59F84ABBDEA03A4FA.",
+    "question": "What is the registry code of Entity_12B848E3DCA75562F1AE?",
+    "valid_input": false
+  },
+  "a318668997cc2b06f975655b4aa857c8929bfe78ccfad17fcc99d555a2b0bb3e": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_56C45C89599007102C22",
+      "Code_1766ACFDA5D6B69BABF1"
+    ],
+    "entity_id": "entity-0013",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_137395F330F8C7049D6A is Code_56C45C89599007102C22.",
+    "question": "What is the registry code of Entity_137395F330F8C7049D6A?",
+    "valid_input": false
+  },
+  "a32d7f0113b026d48b0e17a1c26d84f0bcf9f7e27edc5ab9af729eff45beb957": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_1BF77D815F73056A0003",
+      "Code_EFDE4CB32C4FDDF025C5"
+    ],
+    "entity_id": "entity-0170",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_7707939823C0BCF76470 is Code_1BF77D815F73056A0003.",
+    "question": "What is the registry code of Entity_7707939823C0BCF76470?",
+    "valid_input": false
+  },
+  "a36cfe2019f3535e2bd0491d417ba5348c4b941a738e42a10a088d6f5488a265": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_69EDAD5C3C0F000F80EC",
+      "Code_E9112BEA7F27E6902D58"
+    ],
+    "entity_id": "entity-0168",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_5E53FD8BDC4831C61BB8 is Code_E9112BEA7F27E6902D58.",
+    "question": "What is the registry code of Entity_5E53FD8BDC4831C61BB8?",
+    "valid_input": true
+  },
+  "a46456c8e000df26b5d99b61364c81577540d75f687d9f2f63551a7ae7c8b3ea": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_E8912911A17540FD425E",
+      "Code_F88AE72509678C63A5B7"
+    ],
+    "entity_id": "entity-0010",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_21EC961325D566BF9E10 is Code_E8912911A17540FD425E.",
+    "question": "What is the registry code of Entity_21EC961325D566BF9E10?",
+    "valid_input": false
+  },
+  "a4e47852df5a20b10fa70ce8103ddb60e936f65f6ef8576069fd3a8268c7d074": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_E1238BBB26C50DDA6A0E",
+      "Code_61F39DAFE20EA1F3618B"
+    ],
+    "entity_id": "entity-0079",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_9D4CEF4AE90BF66AE451 is Code_61F39DAFE20EA1F3618B.",
+    "question": "What is the registry code of Entity_9D4CEF4AE90BF66AE451?",
+    "valid_input": false
+  },
+  "a54a0af65806d1f80fe354fde095d5e58fca84d1ffe210d9b9c6357697ca7f43": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_34DF586A52A9D1E9EB1A",
+      "Code_BF6EB80D3FE212F3A08F"
+    ],
+    "entity_id": "entity-0068",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_2EEBE8A3EDF698093B3F is Code_34DF586A52A9D1E9EB1A.",
+    "question": "What is the registry code of Entity_2EEBE8A3EDF698093B3F?",
+    "valid_input": false
+  },
+  "a5969da766eab1ae9cbf6b555d1c5fdf80b230841d690742f242a02fe76eacaf": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_28F4614315B61133175A",
+      "Code_20DCA9D21C265679F37C"
+    ],
+    "entity_id": "entity-0150",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_263EF1167BB553389271 is Code_28F4614315B61133175A.",
+    "question": "What is the registry code of Entity_263EF1167BB553389271?",
+    "valid_input": true
+  },
+  "a602a04cc6cb4f24996643232befd9cb9574e4ec792af6f3961e4194532988f5": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_3C0CAD9999465BBD3AFD",
+      "Code_8BC8125B9CA46890A8AE"
+    ],
+    "entity_id": "entity-0037",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_C462FB6F87112871D1F4 is Code_8BC8125B9CA46890A8AE.",
+    "question": "What is the registry code of Entity_C462FB6F87112871D1F4?",
+    "valid_input": true
+  },
+  "a6b4b887c7fc015e7c4da6ea3c7635152b728585702a03d44aa263d3b2ba0518": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_BC83769BFA645FBBE639",
+      "Code_745DC3709FBBAB4522B0"
+    ],
+    "entity_id": "entity-0130",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_25F97C0ECA6AE4047952 is Code_745DC3709FBBAB4522B0.",
+    "question": "What is the registry code of Entity_25F97C0ECA6AE4047952?",
+    "valid_input": true
+  },
+  "a729d40d0e46fc76083e67f4a9ecb5650efea837fde576e1347186dfa1d5c415": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_5EEC5CB4A08AA5677BE1",
+      "Code_0A468AC65B86235C77C0"
+    ],
+    "entity_id": "entity-0173",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_B4183E28D7D56DDF2BA2 is Code_5EEC5CB4A08AA5677BE1.",
+    "question": "What is the registry code of Entity_B4183E28D7D56DDF2BA2?",
+    "valid_input": false
+  },
+  "a78f2748d01d1ab8e1424fd890ab28bd881b8d633e9ee62cd7411697a3cb1a8d": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_E92D9D16CB65F044F556",
+      "Code_F95D7C756A9924C16831"
+    ],
+    "entity_id": "entity-0194",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_2F383A12AC0F649A9D78 is Code_F95D7C756A9924C16831.",
+    "question": "What is the registry code of Entity_2F383A12AC0F649A9D78?",
+    "valid_input": true
+  },
+  "a8adbeb7d780d5867c820a584c94f5963db3adbe0a03dfec8f0c98087ab3b8b7": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_ACDCDC4DC73C8E5D205F",
+      "Code_BABC668B10A25A9C23C7"
+    ],
+    "entity_id": "entity-0054",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_A1DDB6D825EF9CDE38AB is Code_BABC668B10A25A9C23C7.",
+    "question": "What is the registry code of Entity_A1DDB6D825EF9CDE38AB?",
+    "valid_input": false
+  },
+  "a924b14219954c02b9720d9bc9f174a9839521bea6aa44b22cbafe62d41ee209": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_9EBB06B7EABAE29D350C",
+      "Code_E5F863B3FDA6AFACBBFA"
+    ],
+    "entity_id": "entity-0140",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_19B9F7A2CD85670E9B58 is Code_E5F863B3FDA6AFACBBFA.",
+    "question": "What is the registry code of Entity_19B9F7A2CD85670E9B58?",
+    "valid_input": false
+  },
+  "aa2261c54d23459d00df312039ec0a8fb05368c70ca8d2250371c1661b320b2a": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_074ACAAF5F292186FEEA",
+      "Code_A2E8BE12EA3AD57C29DF"
+    ],
+    "entity_id": "entity-0022",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_402B007662533423A4B8 is Code_A2E8BE12EA3AD57C29DF.",
+    "question": "What is the registry code of Entity_402B007662533423A4B8?",
+    "valid_input": true
+  },
+  "aa312d106500f4d6df77f62c6ec37337910db65211f10a103bb18ff777e0ea43": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_2DB6FAEC01D5C4E73BED",
+      "Code_9000EEA48F6106F60F94"
+    ],
+    "entity_id": "entity-0049",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_B8E70E9FACB7186A81E3 is Code_9000EEA48F6106F60F94.",
+    "question": "What is the registry code of Entity_B8E70E9FACB7186A81E3?",
+    "valid_input": false
+  },
+  "aacd1347e9655bcb7aadbaaf67041ea047ea9e615b4c9a4495c16f5039ffb54b": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_DE6C5F9FB401B4CB62C8",
+      "Code_25F1A917EC6F8AD2F93D"
+    ],
+    "entity_id": "entity-0084",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_9F48333357C164313D58 is Code_DE6C5F9FB401B4CB62C8.",
+    "question": "What is the registry code of Entity_9F48333357C164313D58?",
+    "valid_input": true
+  },
+  "aaf5ba761e735b21b7402b9060f0d8864b20e994cfdc68d21bb521da2074a621": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_95CCF0384DEC03569701",
+      "Code_0286973443D0B666373B"
+    ],
+    "entity_id": "entity-0087",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_2AD4BDA2C6C1C4075C0D is Code_0286973443D0B666373B.",
+    "question": "What is the registry code of Entity_2AD4BDA2C6C1C4075C0D?",
+    "valid_input": false
+  },
+  "ab15ff78dea4a675071479075e28cdd3db24de3e772a415d2cb9c629fd2f26d3": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_ED7CFDA118C52B1E2855",
+      "Code_C0B54276AA56D0AB0DC2"
+    ],
+    "entity_id": "entity-0133",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_D1E4CE955B9B8A2E3DE5 is Code_C0B54276AA56D0AB0DC2.",
+    "question": "What is the registry code of Entity_D1E4CE955B9B8A2E3DE5?",
+    "valid_input": true
+  },
+  "ab6a3919ac8a87077e675d061d897dc5ef025e311f6f2e4fe5ae492886889b09": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_98968399EDA4BC0835ED",
+      "Code_CEA5D7D5A610C2EEDF52"
+    ],
+    "entity_id": "entity-0073",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_334607A6DAD0C68B4497 is Code_98968399EDA4BC0835ED.",
+    "question": "What is the registry code of Entity_334607A6DAD0C68B4497?",
+    "valid_input": false
+  },
+  "abc3200b3b985a1311d4ae502dd4e78a77665e0cfafcb965d18fd5b03cb5e196": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_90A2B40087974408A98E",
+      "Code_E2E35C837C43BF281640"
+    ],
+    "entity_id": "entity-0078",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_EAD194B34AB1AE7949F1 is Code_90A2B40087974408A98E.",
+    "question": "What is the registry code of Entity_EAD194B34AB1AE7949F1?",
+    "valid_input": false
+  },
+  "abffe9556313d2a5a11679aca8ede32b978dab6d11dcb362e04ff5d05c550e7f": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_6E4471F05CAE06FD6D00",
+      "Code_A3E0EDB28DCDE362F3B6"
+    ],
+    "entity_id": "entity-0178",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_FE362A835CFE0443C6AC is Code_A3E0EDB28DCDE362F3B6.",
+    "question": "What is the registry code of Entity_FE362A835CFE0443C6AC?",
+    "valid_input": false
+  },
+  "ac138e9e865f6cf65d9b79bd52eb57ec81bd700d0b40970cc7132c4618e7106c": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_851CDB387E5C360833DF",
+      "Code_1A6F5297292B935BCFA7"
+    ],
+    "entity_id": "entity-0148",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_B8D4876830D6A57F2C4A is Code_1A6F5297292B935BCFA7.",
+    "question": "What is the registry code of Entity_B8D4876830D6A57F2C4A?",
+    "valid_input": false
+  },
+  "ad6246bf02229bbaf1879e3cf8224c0e9261be7b80abc1127468e81a512ee460": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_1CA85460323AED4DE3EB",
+      "Code_083FA70405F3D01E4D60"
+    ],
+    "entity_id": "entity-0174",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_40B2200BDDF7EAB4B4EC is Code_083FA70405F3D01E4D60.",
+    "question": "What is the registry code of Entity_40B2200BDDF7EAB4B4EC?",
+    "valid_input": false
+  },
+  "ad7cf0fcba0505ae3943f7b8bdcb5b67d242a7e82089706d8dadf4828e47d188": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_03904747EF5B0D4A5178",
+      "Code_58D5FF4B28BFC00593A0"
+    ],
+    "entity_id": "entity-0139",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_FC57FF1465800A062F74 is Code_58D5FF4B28BFC00593A0.",
+    "question": "What is the registry code of Entity_FC57FF1465800A062F74?",
+    "valid_input": true
+  },
+  "ae23bf4718ca8f87597615fc48cf91fcd7cc252ec5a60a128cee882ee1917b50": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_0AAE61A75EF4739A5CF4",
+      "Code_02CEF2600880C7C81290"
+    ],
+    "entity_id": "entity-0115",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_2B5C088C19B8B99E5798 is Code_02CEF2600880C7C81290.",
+    "question": "What is the registry code of Entity_2B5C088C19B8B99E5798?",
+    "valid_input": true
+  },
+  "ae3875c93aaa1cb208531e49b40284cacf3e62ee7c0b60201c55c040ac15355b": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_E7D54F906171A1828D31",
+      "Code_4498E93EC84975EB37BB"
+    ],
+    "entity_id": "entity-0057",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_114BC2575AA9B871FFFE is Code_4498E93EC84975EB37BB.",
+    "question": "What is the registry code of Entity_114BC2575AA9B871FFFE?",
+    "valid_input": false
+  },
+  "ae9bb0f80263fdfd46fc43d4db4767bb539db48116d8d3f030bafa9778dbcdaf": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_5FB4C9920DE6DCB676E4",
+      "Code_94B4EE7E50344EF58E58"
+    ],
+    "entity_id": "entity-0108",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_2721272B011D04A27267 is Code_5FB4C9920DE6DCB676E4.",
+    "question": "What is the registry code of Entity_2721272B011D04A27267?",
+    "valid_input": true
+  },
+  "aec8145637988a01c8e1f497a9212d4082418a576b2e86ff1196259432d497b0": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_E2135E3C1A36289B5B1D",
+      "Code_02AFA46E380CD9A2B7B4"
+    ],
+    "entity_id": "entity-0125",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_1826BE49448D6FCDBE81 is Code_02AFA46E380CD9A2B7B4.",
+    "question": "What is the registry code of Entity_1826BE49448D6FCDBE81?",
+    "valid_input": false
+  },
+  "af0c57523f85ade3ffefd1eb4a606ef2d3b848afc5c42e84505acba4e4d73423": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_86E1CE229FEA55003F78",
+      "Code_60ABF4A079EC9F5A1D57"
+    ],
+    "entity_id": "entity-0047",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_40631C7B8655E1043D37 is Code_86E1CE229FEA55003F78.",
+    "question": "What is the registry code of Entity_40631C7B8655E1043D37?",
+    "valid_input": false
+  },
+  "afc61e1a5327a7f32d0912b77db8b94ae916e44f7197617b72082a6b76d76ff6": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_B2BD88A9D4D095389DB3",
+      "Code_8DD1DB8616D935517BE5"
+    ],
+    "entity_id": "entity-0165",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_C2FDAA31FDEB9EF91EA7 is Code_8DD1DB8616D935517BE5.",
+    "question": "What is the registry code of Entity_C2FDAA31FDEB9EF91EA7?",
+    "valid_input": false
+  },
+  "b0dae8616805525f8f904509ef4af72b3aa3f8da2e2e426c7a56ca0bd81188e3": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_A691CC81E1DF7FD12D33",
+      "Code_D22625B97583E50DAEEF"
+    ],
+    "entity_id": "entity-0093",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_74D846A1C238439984D8 is Code_A691CC81E1DF7FD12D33.",
+    "question": "What is the registry code of Entity_74D846A1C238439984D8?",
+    "valid_input": true
+  },
+  "b150f22afaf979adbb0f96cd02b20ef7418cc4a9c58a474ebd8269dcc7f4ae79": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_6E4471F05CAE06FD6D00",
+      "Code_A3E0EDB28DCDE362F3B6"
+    ],
+    "entity_id": "entity-0178",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_FE362A835CFE0443C6AC is Code_6E4471F05CAE06FD6D00.",
+    "question": "What is the registry code of Entity_FE362A835CFE0443C6AC?",
+    "valid_input": true
+  },
+  "b42133d9ef7677c82076427cc5e2633887a0bdc830ff99e7b278998e7cb7c09b": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_6D2A7B6AEC0BF8587A3F",
+      "Code_590A1AEDE61F90F82C6D"
+    ],
+    "entity_id": "entity-0155",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_B0E56D34B89295715211 is Code_590A1AEDE61F90F82C6D.",
+    "question": "What is the registry code of Entity_B0E56D34B89295715211?",
+    "valid_input": false
+  },
+  "b511fc3b67fe9fef93bd192d64dc2aa3828955461834dd0521ceb3df0b4bbbbf": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_C40171801AD8228E0DB6",
+      "Code_777EDAC457B4C1CD04EF"
+    ],
+    "entity_id": "entity-0046",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_332ED4D99B91AD76394C is Code_C40171801AD8228E0DB6.",
+    "question": "What is the registry code of Entity_332ED4D99B91AD76394C?",
+    "valid_input": true
+  },
+  "b629b89ded1aff95374eab3763106dfd05ce257e3b6f490cae98ff803a867cd9": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_D902A47E3D757C10A7E4",
+      "Code_0601AD066FA15B1C2D79"
+    ],
+    "entity_id": "entity-0066",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_54CDE25A68CB8CF3D887 is Code_D902A47E3D757C10A7E4.",
+    "question": "What is the registry code of Entity_54CDE25A68CB8CF3D887?",
+    "valid_input": true
+  },
+  "b62b88918a700a5c83920132e0bc8140494f1e9c2c7c34e8d1b29bc457716665": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_C80D48194282F8443007",
+      "Code_8FB8E1C5A78D9FAE284D"
+    ],
+    "entity_id": "entity-0167",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_E238556F8833AADB532C is Code_C80D48194282F8443007.",
+    "question": "What is the registry code of Entity_E238556F8833AADB532C?",
+    "valid_input": false
+  },
+  "b6c0cdbb6f8b61ed59cf617f8c914586b83330080d42fb6030aa5e6a8fa64934": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_45835AE2C859CBE68064",
+      "Code_BE370CFD5E53F8A69459"
+    ],
+    "entity_id": "entity-0027",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_F0F04014D386B2B14D9C is Code_BE370CFD5E53F8A69459.",
+    "question": "What is the registry code of Entity_F0F04014D386B2B14D9C?",
+    "valid_input": true
+  },
+  "b6df7175199211440242c010455ed9c4f0e53f5a957ab4023370f7b883d505eb": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_8DD069FAFBA33C8BB77C",
+      "Code_D7E117824A48FA7C303C"
+    ],
+    "entity_id": "entity-0085",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_AEA03641715AD787AC07 is Code_8DD069FAFBA33C8BB77C.",
+    "question": "What is the registry code of Entity_AEA03641715AD787AC07?",
+    "valid_input": false
+  },
+  "b85fff203d79f4423b0346fec3dcafd0a12c0288b9ee0cb1f489e20dbe47789f": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_405FCFD1790B37353BC5",
+      "Code_3A9011567600E2DD6409"
+    ],
+    "entity_id": "entity-0053",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_8DA4B54837E9DBFE379D is Code_405FCFD1790B37353BC5.",
+    "question": "What is the registry code of Entity_8DA4B54837E9DBFE379D?",
+    "valid_input": true
+  },
+  "b895db4f3936ad0707299a22d6d9cab85211c87441060d48e5d98be47ecbacd3": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_864C51379BE5A95629D4",
+      "Code_35D14F4CC1A7A0EE17A1"
+    ],
+    "entity_id": "entity-0197",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_4331686905ED53C065AA is Code_864C51379BE5A95629D4.",
+    "question": "What is the registry code of Entity_4331686905ED53C065AA?",
+    "valid_input": false
+  },
+  "b8e83e9b21228261fa23b89666f7aea73904b265bb9e27f93a827c73bda2f3cb": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_537669A1BA6F6233E903",
+      "Code_D2631E7A8DD87C43E9E1"
+    ],
+    "entity_id": "entity-0045",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_BC6942D8C424AE39D40D is Code_D2631E7A8DD87C43E9E1.",
+    "question": "What is the registry code of Entity_BC6942D8C424AE39D40D?",
+    "valid_input": false
+  },
+  "b9d33fc5a00427ffe441595e9ddd7f3531a6c5d64033266ca960290e4d44836c": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_6BF0A89866CDBFEFFFB6",
+      "Code_A26E65ACCB65471A9AC5"
+    ],
+    "entity_id": "entity-0002",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_118FEE7A7788F5EC9B57 is Code_A26E65ACCB65471A9AC5.",
+    "question": "What is the registry code of Entity_118FEE7A7788F5EC9B57?",
+    "valid_input": true
+  },
+  "bb64293a3b892690f06a57d58e397759e72304684f39853fcc753773c95fd220": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_90A2B40087974408A98E",
+      "Code_E2E35C837C43BF281640"
+    ],
+    "entity_id": "entity-0078",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_EAD194B34AB1AE7949F1 is Code_E2E35C837C43BF281640.",
+    "question": "What is the registry code of Entity_EAD194B34AB1AE7949F1?",
+    "valid_input": true
+  },
+  "bc0ba877e779c9fbe61f0ed89630b1c18969c008f450ba401e1263e52761f449": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_E404FA25D12FEA000994",
+      "Code_6646624DBE39B626F6AE"
+    ],
+    "entity_id": "entity-0012",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_3000852795CF952B657A is Code_E404FA25D12FEA000994.",
+    "question": "What is the registry code of Entity_3000852795CF952B657A?",
+    "valid_input": true
+  },
+  "bc273039d51bdd3333719ca99ac8caaddf17ac63c45d48403c41c3ff9cdd6526": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_9E89A615D35C25542EC7",
+      "Code_BBC95E6C7FECBA2AB624"
+    ],
+    "entity_id": "entity-0103",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_60CDDA1E3D8C4A35A69D is Code_9E89A615D35C25542EC7.",
+    "question": "What is the registry code of Entity_60CDDA1E3D8C4A35A69D?",
+    "valid_input": true
+  },
+  "bc3d7b481112291d5909288f582e8ecbbff4bf6ee116ddb3777ffdc4fcb5100f": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_25E0AA1F8BC86C4F0780",
+      "Code_236E8F112C480F491847"
+    ],
+    "entity_id": "entity-0043",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_67C94B31DE8CB8804EB1 is Code_236E8F112C480F491847.",
+    "question": "What is the registry code of Entity_67C94B31DE8CB8804EB1?",
+    "valid_input": false
+  },
+  "bcf283eff1da203e61d0d508e9422fc28521cace1cf81a256150c746381bd1b8": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_87247F24CEF890712C37",
+      "Code_138536B385932278386A"
+    ],
+    "entity_id": "entity-0196",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_155497538FEE8EBF9824 is Code_87247F24CEF890712C37.",
+    "question": "What is the registry code of Entity_155497538FEE8EBF9824?",
+    "valid_input": false
+  },
+  "bd71689371c170d71839f8e7439ad682db68a66f95576ea259e50fbb9fb46899": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_86CDAF4AAB20489364CE",
+      "Code_35FDCAC2A8CC3FA71C30"
+    ],
+    "entity_id": "entity-0005",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_0890E8493097406F91C4 is Code_86CDAF4AAB20489364CE.",
+    "question": "What is the registry code of Entity_0890E8493097406F91C4?",
+    "valid_input": true
+  },
+  "bf1a279ef37b51a39ca5da57a708728421484965d18d585faf172b358752b2dd": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_075994ABFC5D80E3F041",
+      "Code_CAF43CEDD5556815FCF3"
+    ],
+    "entity_id": "entity-0090",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_BB4D14BD9BAEE87B362F is Code_CAF43CEDD5556815FCF3.",
+    "question": "What is the registry code of Entity_BB4D14BD9BAEE87B362F?",
+    "valid_input": false
+  },
+  "c0145fa73badc0e06da3174202f6b35d0970f7d089dcf0704514a2f87b1b4bbf": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_741B41887B95A8154928",
+      "Code_572639DAB55208D1DE13"
+    ],
+    "entity_id": "entity-0106",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_40EAF015C4B41066EF2B is Code_741B41887B95A8154928.",
+    "question": "What is the registry code of Entity_40EAF015C4B41066EF2B?",
+    "valid_input": true
+  },
+  "c0a7d990401ee2ef347961071ce0390eeae0642d87c3aaa3409dc1e63a8bbad4": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_4EFF6A3B624D9DBBFD29",
+      "Code_BA48D34DE5684623CA71"
+    ],
+    "entity_id": "entity-0131",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_4F674FD221C76D69D66F is Code_4EFF6A3B624D9DBBFD29.",
+    "question": "What is the registry code of Entity_4F674FD221C76D69D66F?",
+    "valid_input": true
+  },
+  "c170ceedfa2c7fc355a28277a5998e7ba779af1eb2daf5ad267d1c0f32d7a8cf": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_2110E6CC9A64F40EBAFE",
+      "Code_13D9329391883AB5711F"
+    ],
+    "entity_id": "entity-0059",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_0972E72ABA7284553B82 is Code_13D9329391883AB5711F.",
+    "question": "What is the registry code of Entity_0972E72ABA7284553B82?",
+    "valid_input": false
+  },
+  "c29734a0e38fdaac13d4a12a632e4d344b1be56cd59571365f6e6e6dbb6a79a3": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_43419A6C5F7083879A28",
+      "Code_E4AE682CC934EF229607"
+    ],
+    "entity_id": "entity-0160",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_AE772D98A169789D5BF9 is Code_E4AE682CC934EF229607.",
+    "question": "What is the registry code of Entity_AE772D98A169789D5BF9?",
+    "valid_input": false
+  },
+  "c3e5e1846c8b28d994d0cd5713734e6429763bc9649288c72e139542955144d8": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_F4CC088F21ACEC4B6B51",
+      "Code_AEE540C8E8C3E296CC83"
+    ],
+    "entity_id": "entity-0020",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_6EC64768B66585F73B5C is Code_AEE540C8E8C3E296CC83.",
+    "question": "What is the registry code of Entity_6EC64768B66585F73B5C?",
+    "valid_input": false
+  },
+  "c3e942de3054a5448df47848f6ee695c69a13cb12fe7c18fe280fbfe37e52aca": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_878150EEA50363711E68",
+      "Code_2C5AB96DE66902ABC63E"
+    ],
+    "entity_id": "entity-0070",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_FCDB002C1C9AD0AF28B3 is Code_2C5AB96DE66902ABC63E.",
+    "question": "What is the registry code of Entity_FCDB002C1C9AD0AF28B3?",
+    "valid_input": false
+  },
+  "c50083be3f45d127e30cab8103c31ec572746951685cff1b696fef5a45a7620b": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_566CCC4894D3239CD293",
+      "Code_A9A3607AC8C7ED6F6DA0"
+    ],
+    "entity_id": "entity-0192",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_7AC1A71D9A7BE2B4F103 is Code_566CCC4894D3239CD293.",
+    "question": "What is the registry code of Entity_7AC1A71D9A7BE2B4F103?",
+    "valid_input": false
+  },
+  "c5618a22a94521cc585118c20747d5409e59d4bf619fcef0587bccb716aafd00": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_B4B958F1A91805E6D4CD",
+      "Code_6A98FA5E7A24F2C40A36"
+    ],
+    "entity_id": "entity-0189",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_BF74CD578CA733E5D3BE is Code_6A98FA5E7A24F2C40A36.",
+    "question": "What is the registry code of Entity_BF74CD578CA733E5D3BE?",
+    "valid_input": false
+  },
+  "c5d86fb06a50adf925a8ec1471c9103b4de0c9d891fe44ea47beee9ed470925b": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_91DB664B366EA5141407",
+      "Code_A3A4351751B7C0C31893"
+    ],
+    "entity_id": "entity-0088",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_717C8955B44E0337A515 is Code_91DB664B366EA5141407.",
+    "question": "What is the registry code of Entity_717C8955B44E0337A515?",
+    "valid_input": true
+  },
+  "c5e9d85e5091bd14de3e8bf24837c588c0116d372d108d2a7394a49f85493b57": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_B5D847B857E5E63BB4A2",
+      "Code_81B236F2A1E25729F88E"
+    ],
+    "entity_id": "entity-0071",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_753E47D16E06BE7C28DA is Code_81B236F2A1E25729F88E.",
+    "question": "What is the registry code of Entity_753E47D16E06BE7C28DA?",
+    "valid_input": true
+  },
+  "c78844f56e264c79f9def41b66a4b542bfcd1b68b3a3e59222b85f249a407f83": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_18EB972E8CDCE213C4FB",
+      "Code_F28E86E0D4701DF5A546"
+    ],
+    "entity_id": "entity-0098",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_43885C8A3FD259063C1C is Code_F28E86E0D4701DF5A546.",
+    "question": "What is the registry code of Entity_43885C8A3FD259063C1C?",
+    "valid_input": false
+  },
+  "c80b4f87f74accf7dc27111a1c1c63a57629a540f99c7c5cd29b9506e4dce059": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_791F2CF01ED7329E641C",
+      "Code_0388931DC678B6AF3707"
+    ],
+    "entity_id": "entity-0135",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_469A55D2E29A55E45BDD is Code_0388931DC678B6AF3707.",
+    "question": "What is the registry code of Entity_469A55D2E29A55E45BDD?",
+    "valid_input": false
+  },
+  "c8efb2b41678d24fc385a5e8a1ac230f3a54d3605f17c5536296fbcc4cb74db3": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_885B8C9511AD223AB019",
+      "Code_C2BDD501B508E689A7BF"
+    ],
+    "entity_id": "entity-0100",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_99128AFBF5ED7BFA145D is Code_885B8C9511AD223AB019.",
+    "question": "What is the registry code of Entity_99128AFBF5ED7BFA145D?",
+    "valid_input": false
+  },
+  "c95779e4732f61f88686cafce4a57acb2de3129bb39a4b8f3ec893039575ebfe": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_F739B5F32BBF8D370F61",
+      "Code_7A6C6DE374E70491BA53"
+    ],
+    "entity_id": "entity-0077",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_B876B451B9637DFE364C is Code_F739B5F32BBF8D370F61.",
+    "question": "What is the registry code of Entity_B876B451B9637DFE364C?",
+    "valid_input": false
+  },
+  "c969510b43ef81e0033073d8471ebd25a0e6fe6e0fd87e02196f38b5d15f2f42": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_BC83769BFA645FBBE639",
+      "Code_745DC3709FBBAB4522B0"
+    ],
+    "entity_id": "entity-0130",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_25F97C0ECA6AE4047952 is Code_BC83769BFA645FBBE639.",
+    "question": "What is the registry code of Entity_25F97C0ECA6AE4047952?",
+    "valid_input": false
+  },
+  "ca28b597b4c9356d822a1ac011ddb237cdb1aed3e2adb700469891f97f4b4366": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_95CCF0384DEC03569701",
+      "Code_0286973443D0B666373B"
+    ],
+    "entity_id": "entity-0087",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_2AD4BDA2C6C1C4075C0D is Code_95CCF0384DEC03569701.",
+    "question": "What is the registry code of Entity_2AD4BDA2C6C1C4075C0D?",
+    "valid_input": true
+  },
+  "cb0196be15eba3abb4a415adb169289e97b6e5a5aa8737d3ad81627e21b78982": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_F5C212D79B1AA9219662",
+      "Code_529E7AEEC1FE57E28A32"
+    ],
+    "entity_id": "entity-0032",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_DD6B1FDD6EAF7DF86DDE is Code_529E7AEEC1FE57E28A32.",
+    "question": "What is the registry code of Entity_DD6B1FDD6EAF7DF86DDE?",
+    "valid_input": true
+  },
+  "cb2fa690916591deab2b9824a03571608dc19f1eb1fae6a511cf20166181413f": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_6332C3582B3DA6BAACDE",
+      "Code_82F3C3C981995A37B533"
+    ],
+    "entity_id": "entity-0011",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_79C04E436719325904D6 is Code_82F3C3C981995A37B533.",
+    "question": "What is the registry code of Entity_79C04E436719325904D6?",
+    "valid_input": true
+  },
+  "cdceb9f01921acddd3f5cf2d68dca66dfe1e3a7cc8e388c509e0007a726f0586": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_B4B958F1A91805E6D4CD",
+      "Code_6A98FA5E7A24F2C40A36"
+    ],
+    "entity_id": "entity-0189",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_BF74CD578CA733E5D3BE is Code_B4B958F1A91805E6D4CD.",
+    "question": "What is the registry code of Entity_BF74CD578CA733E5D3BE?",
+    "valid_input": true
+  },
+  "ce64b86eb56ff950f9cf58f20452b64bea2a81c9e7514c3a7880ccdaf029ede3": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_F18D0355853A0506DAAF",
+      "Code_E7758D2F19EA8ED0CE4F"
+    ],
+    "entity_id": "entity-0156",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_0C6E86818E03310E83A8 is Code_F18D0355853A0506DAAF.",
+    "question": "What is the registry code of Entity_0C6E86818E03310E83A8?",
+    "valid_input": true
+  },
+  "cea58cc4a2d665d0015cd0abc06ecf3f1b3b8cd351c0fd62a7f4eb53e673087e": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_ACAC33EC7E98D1192504",
+      "Code_E72F78FCD65B1DE6D379"
+    ],
+    "entity_id": "entity-0122",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_F137E187EF0D0FEFF7EB is Code_E72F78FCD65B1DE6D379.",
+    "question": "What is the registry code of Entity_F137E187EF0D0FEFF7EB?",
+    "valid_input": false
+  },
+  "ced5377f576e11e09f8c7ff718b76cdf42ea93cfe5fad27382718d4c0a82a1c2": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_B5D847B857E5E63BB4A2",
+      "Code_81B236F2A1E25729F88E"
+    ],
+    "entity_id": "entity-0071",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_753E47D16E06BE7C28DA is Code_B5D847B857E5E63BB4A2.",
+    "question": "What is the registry code of Entity_753E47D16E06BE7C28DA?",
+    "valid_input": false
+  },
+  "cf970a4e44757380d8e092f2e5e226031aa3c5927171647d68bc34f75961abd0": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_074ACAAF5F292186FEEA",
+      "Code_A2E8BE12EA3AD57C29DF"
+    ],
+    "entity_id": "entity-0022",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_402B007662533423A4B8 is Code_074ACAAF5F292186FEEA.",
+    "question": "What is the registry code of Entity_402B007662533423A4B8?",
+    "valid_input": false
+  },
+  "d091b0cfc825de154b522abaddaeadb66b595176d2c8f9d5609ec34ee9ba6cf6": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_A5BD97BDE9BCA0886654",
+      "Code_580623588EE7CF1856B2"
+    ],
+    "entity_id": "entity-0083",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_7B956147361B724231A2 is Code_580623588EE7CF1856B2.",
+    "question": "What is the registry code of Entity_7B956147361B724231A2?",
+    "valid_input": true
+  },
+  "d1132e26d50ac2b9bbb73eaaf74bc49e7ae250d32d3b6d16f5cf219919c9f016": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_B2BD88A9D4D095389DB3",
+      "Code_8DD1DB8616D935517BE5"
+    ],
+    "entity_id": "entity-0165",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_C2FDAA31FDEB9EF91EA7 is Code_B2BD88A9D4D095389DB3.",
+    "question": "What is the registry code of Entity_C2FDAA31FDEB9EF91EA7?",
+    "valid_input": true
+  },
+  "d1fc5e92a843394212bb293e9cd786f605bdd49b2cdb29b1f7f1d3a03c77e836": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_A048DC300022E73FB917",
+      "Code_0571F9E84B9AF54CBAB5"
+    ],
+    "entity_id": "entity-0052",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_9B286EB1BC45744746C1 is Code_A048DC300022E73FB917.",
+    "question": "What is the registry code of Entity_9B286EB1BC45744746C1?",
+    "valid_input": false
+  },
+  "d31645268d194080969601f07cfffe65b3d817fa7e8574e17d28174ccf0087df": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_A2BA6FD8C86E085E63CE",
+      "Code_E1BD1E342F13E354D7B8"
+    ],
+    "entity_id": "entity-0107",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_A17B7C9C585333C65371 is Code_A2BA6FD8C86E085E63CE.",
+    "question": "What is the registry code of Entity_A17B7C9C585333C65371?",
+    "valid_input": false
+  },
+  "d6718ee691f1bcd97b5c618ed81177295c2a0730324dd2c41fa894db5037a18d": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_1BD1299CDE2EBD900476",
+      "Code_618147444FE4A39D6B70"
+    ],
+    "entity_id": "entity-0074",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_AA070761044B647A9462 is Code_618147444FE4A39D6B70.",
+    "question": "What is the registry code of Entity_AA070761044B647A9462?",
+    "valid_input": true
+  },
+  "d6dabd87772c39df7170ef2ef0035b2cdc709dab68f39877e34e33a6ae868a1b": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_81DF4662CC55607B6604",
+      "Code_A6AED9FBEC30C1C655EA"
+    ],
+    "entity_id": "entity-0186",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_B786CDB532088FDAF93F is Code_A6AED9FBEC30C1C655EA.",
+    "question": "What is the registry code of Entity_B786CDB532088FDAF93F?",
+    "valid_input": true
+  },
+  "d6f42c03460df7b6a6cdaaaa4fd2dc4261f4db6b573e00c623d8c7cddeb45624": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_0FBD5CCBD680EB8566AF",
+      "Code_D44CBDB80B7009D7BCFA"
+    ],
+    "entity_id": "entity-0008",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_72356D7A2EC79AD3EB62 is Code_D44CBDB80B7009D7BCFA.",
+    "question": "What is the registry code of Entity_72356D7A2EC79AD3EB62?",
+    "valid_input": false
+  },
+  "d84a051fdbb886a8fdc2a1cc9319720cacc54dc75107b6ffb84bf9120957cf6d": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_E2135E3C1A36289B5B1D",
+      "Code_02AFA46E380CD9A2B7B4"
+    ],
+    "entity_id": "entity-0125",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_1826BE49448D6FCDBE81 is Code_E2135E3C1A36289B5B1D.",
+    "question": "What is the registry code of Entity_1826BE49448D6FCDBE81?",
+    "valid_input": true
+  },
+  "da96a3f0628118c45ab47930e951b386ae459b16d720a189f6e72a56723b94c1": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_35907B3E1CA4B434E7CC",
+      "Code_69BB3C1A379F169825AB"
+    ],
+    "entity_id": "entity-0129",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_BC70F5C288BAD9190CEE is Code_69BB3C1A379F169825AB.",
+    "question": "What is the registry code of Entity_BC70F5C288BAD9190CEE?",
+    "valid_input": false
+  },
+  "dadff662971100436e9eb1cd4e9207cd7b72c34fdd0292476578e80799c24eae": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_30551D1F5916D06C0182",
+      "Code_156671A8CC6964F9BC95"
+    ],
+    "entity_id": "entity-0117",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_114FDB9E3359719072A3 is Code_30551D1F5916D06C0182.",
+    "question": "What is the registry code of Entity_114FDB9E3359719072A3?",
+    "valid_input": true
+  },
+  "dbd2600a49f36f2969b72a03278a519cf29a3edea505fc0d7f0409d439e9799d": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_CF049162498FC0AEE96F",
+      "Code_4E081FD8060C4DFB8D1F"
+    ],
+    "entity_id": "entity-0159",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_A5CCD050D4F802D1F9D1 is Code_CF049162498FC0AEE96F.",
+    "question": "What is the registry code of Entity_A5CCD050D4F802D1F9D1?",
+    "valid_input": false
+  },
+  "dc134fb3fe68cb3bf60b8106a3f20307f33e14e37cc4c63a69f48b4314f6cc84": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_CD95DA030B68EF914B08",
+      "Code_05E05D5BB164B181852A"
+    ],
+    "entity_id": "entity-0048",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_2143093F8ABAD0386C37 is Code_CD95DA030B68EF914B08.",
+    "question": "What is the registry code of Entity_2143093F8ABAD0386C37?",
+    "valid_input": false
+  },
+  "dca7a37ba1bb5a9d8c15d5df74dfe6fe16b0f3d9adbf8e18aba6e24caf9cd9a7": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_BA9C96D21B072E4F2520",
+      "Code_395A31A4290CFC609422"
+    ],
+    "entity_id": "entity-0153",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_8D909520405E0BB34BA3 is Code_BA9C96D21B072E4F2520.",
+    "question": "What is the registry code of Entity_8D909520405E0BB34BA3?",
+    "valid_input": false
+  },
+  "dcde01042c55b0a5fc4b1827a0be3e35ef2f144235ff843cd58c4787a865e62b": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_33C01A287C35FC781216",
+      "Code_5E32371C3EA94265A90F"
+    ],
+    "entity_id": "entity-0111",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_BF21B332705BCD71166A is Code_33C01A287C35FC781216.",
+    "question": "What is the registry code of Entity_BF21B332705BCD71166A?",
+    "valid_input": true
+  },
+  "dce2a180275bc529bb5d1b0e7ac1640733bb07a7a984dc3145ac18c53b4f6361": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_75940E3F1779D745DCF2",
+      "Code_BFB20C7A38326F372C4E"
+    ],
+    "entity_id": "entity-0030",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_26C23A58FF3D395D8BAB is Code_BFB20C7A38326F372C4E.",
+    "question": "What is the registry code of Entity_26C23A58FF3D395D8BAB?",
+    "valid_input": true
+  },
+  "de44c543b05c605e19ddfb71336ba214ef06868b8c95c27bd13ff78bd1e2945e": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_90CEF87FF5CB0D254FB9",
+      "Code_D6F756F1A12001745EC6"
+    ],
+    "entity_id": "entity-0166",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_DF97C7D8B5A5CF2DE0B8 is Code_D6F756F1A12001745EC6.",
+    "question": "What is the registry code of Entity_DF97C7D8B5A5CF2DE0B8?",
+    "valid_input": false
+  },
+  "df34c99fa17b5097db93f7ae2e38ed7d6f457e55953e831146068e45bb13f06a": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_9809C25268247331ED15",
+      "Code_104763B9A33F65D64650"
+    ],
+    "entity_id": "entity-0185",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_134DC45E4FD58173EAE3 is Code_104763B9A33F65D64650.",
+    "question": "What is the registry code of Entity_134DC45E4FD58173EAE3?",
+    "valid_input": true
+  },
+  "e04aca79330957c465672414f0acf57489df1f585ee4538490cc2c2d23fab5e2": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_0DE95C17AF474FA2250D",
+      "Code_B6A837CF6BD222C9C297"
+    ],
+    "entity_id": "entity-0191",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_F9F96812FEA56F48AFFB is Code_B6A837CF6BD222C9C297.",
+    "question": "What is the registry code of Entity_F9F96812FEA56F48AFFB?",
+    "valid_input": false
+  },
+  "e0ff13f106f88e77904f325bced056b1e4f8be505134f6c0c866b18e38df8586": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_3BAC26796521F9361EB7",
+      "Code_EABEF61DD969F9B9753B"
+    ],
+    "entity_id": "entity-0097",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_10CD8FDB33291B975D0D is Code_EABEF61DD969F9B9753B.",
+    "question": "What is the registry code of Entity_10CD8FDB33291B975D0D?",
+    "valid_input": true
+  },
+  "e1e6948404bd8b335fb13db4216a783922532084086b677bba79f6011adc9dfa": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_6BF0A89866CDBFEFFFB6",
+      "Code_A26E65ACCB65471A9AC5"
+    ],
+    "entity_id": "entity-0002",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_118FEE7A7788F5EC9B57 is Code_6BF0A89866CDBFEFFFB6.",
+    "question": "What is the registry code of Entity_118FEE7A7788F5EC9B57?",
+    "valid_input": false
+  },
+  "e329156cead613724824a1675c08bed7bbe9375a7ed1c3a5c826a9fb312f729b": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_92E59F84ABBDEA03A4FA",
+      "Code_752985DEBFDE365C5CED"
+    ],
+    "entity_id": "entity-0075",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_12B848E3DCA75562F1AE is Code_752985DEBFDE365C5CED.",
+    "question": "What is the registry code of Entity_12B848E3DCA75562F1AE?",
+    "valid_input": true
+  },
+  "e330cfcea816475f3fef54c3f935d86fa6170f166d71c63b4d417f5f787a1455": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_851CDB387E5C360833DF",
+      "Code_1A6F5297292B935BCFA7"
+    ],
+    "entity_id": "entity-0148",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_B8D4876830D6A57F2C4A is Code_851CDB387E5C360833DF.",
+    "question": "What is the registry code of Entity_B8D4876830D6A57F2C4A?",
+    "valid_input": true
+  },
+  "e3aa7f548415303fbc7bc4d14a66204f8764b9114d5b739f4cf84ac4d0fa2796": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_5FB4C9920DE6DCB676E4",
+      "Code_94B4EE7E50344EF58E58"
+    ],
+    "entity_id": "entity-0108",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_2721272B011D04A27267 is Code_94B4EE7E50344EF58E58.",
+    "question": "What is the registry code of Entity_2721272B011D04A27267?",
+    "valid_input": false
+  },
+  "e63c1acb453f350ad2105b0f60de8ea5bf4b0e3208f17ba4c52408d4b166f613": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_8F6EF83F459ACA7B5412",
+      "Code_FA56DCAEC7342410264C"
+    ],
+    "entity_id": "entity-0188",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_54D6875983729539529C is Code_FA56DCAEC7342410264C.",
+    "question": "What is the registry code of Entity_54D6875983729539529C?",
+    "valid_input": true
+  },
+  "e653d79b5b694352a11303e9b38976e3190784a5483c955500ec4d2b6205c735": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_E92D9D16CB65F044F556",
+      "Code_F95D7C756A9924C16831"
+    ],
+    "entity_id": "entity-0194",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_2F383A12AC0F649A9D78 is Code_E92D9D16CB65F044F556.",
+    "question": "What is the registry code of Entity_2F383A12AC0F649A9D78?",
+    "valid_input": false
+  },
+  "e69f2ec3a00afee3ac05af2df126ba9a01b05668c2ef8fe8352728f50f2a321e": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_DE0F7E41108A04D99098",
+      "Code_3129E9988B0F81D8D093"
+    ],
+    "entity_id": "entity-0134",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_D2D2A06DEB163CF8F2D1 is Code_DE0F7E41108A04D99098.",
+    "question": "What is the registry code of Entity_D2D2A06DEB163CF8F2D1?",
+    "valid_input": false
+  },
+  "e791036d10a5d8937c56d3826198ed54a3450f2f69049ecb678be9afaf85c565": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_23B3039BCA8B081041E4",
+      "Code_9E02BDA4F9D882F86BE9"
+    ],
+    "entity_id": "entity-0157",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_ED7E79081C2AF8452CAD is Code_9E02BDA4F9D882F86BE9.",
+    "question": "What is the registry code of Entity_ED7E79081C2AF8452CAD?",
+    "valid_input": false
+  },
+  "e801462e30930b544859e608b2f3201f7da3761e721c0ae5c68f7ee1d7448f68": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_9A28EDC863191B42EBA3",
+      "Code_1C302DB48878DBEFF1FE"
+    ],
+    "entity_id": "entity-0124",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_C1AF2363B13728B0EE2D is Code_1C302DB48878DBEFF1FE.",
+    "question": "What is the registry code of Entity_C1AF2363B13728B0EE2D?",
+    "valid_input": false
+  },
+  "e85fdf671d0dec20c5cc286459b7de454c34b7125b72a68836629f94748b7a64": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_43419A6C5F7083879A28",
+      "Code_E4AE682CC934EF229607"
+    ],
+    "entity_id": "entity-0160",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_AE772D98A169789D5BF9 is Code_43419A6C5F7083879A28.",
+    "question": "What is the registry code of Entity_AE772D98A169789D5BF9?",
+    "valid_input": true
+  },
+  "e8753a08344e8221c88e2da1620716ed510226c73793be6f7d1ebbd34f7a633e": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_A5BD97BDE9BCA0886654",
+      "Code_580623588EE7CF1856B2"
+    ],
+    "entity_id": "entity-0083",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_7B956147361B724231A2 is Code_A5BD97BDE9BCA0886654.",
+    "question": "What is the registry code of Entity_7B956147361B724231A2?",
+    "valid_input": false
+  },
+  "e8ac65607c4cf0a10a051316468081d556c9576908f1cb9b110b7c98ed19d6f7": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_0CC1FD8D1ACD2470AF50",
+      "Code_3956EA42E3131ACB4B58"
+    ],
+    "entity_id": "entity-0162",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_B5132A8D671C856E4850 is Code_0CC1FD8D1ACD2470AF50.",
+    "question": "What is the registry code of Entity_B5132A8D671C856E4850?",
+    "valid_input": false
+  },
+  "e8d4a7d50a080bc961cc602ee23a02810287e48ece3269dc74b4ef6eabd9f929": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_E5DEDCE9E13A2088FBBC",
+      "Code_C91E34DFA9574EA13813"
+    ],
+    "entity_id": "entity-0128",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_CC70C15DD222B98D9166 is Code_E5DEDCE9E13A2088FBBC.",
+    "question": "What is the registry code of Entity_CC70C15DD222B98D9166?",
+    "valid_input": false
+  },
+  "e90de8f30e9c36543be9ef18159e94e847c258ecfb4ed80d824b9643a47e840e": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_4F0DADC1BF9D256FC48E",
+      "Code_53BBF3DCEB8137617518"
+    ],
+    "entity_id": "entity-0123",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_0A49E4AEAF13BB33C648 is Code_53BBF3DCEB8137617518.",
+    "question": "What is the registry code of Entity_0A49E4AEAF13BB33C648?",
+    "valid_input": true
+  },
+  "e956bcafceeb3fb245f0c2f47c2314b279f827bace6ef77f2bb740114416e020": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_82C7BA9BCED61F8AE72D",
+      "Code_6FEEB0D69831CDE18583"
+    ],
+    "entity_id": "entity-0099",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_56C1A3254A9A46A666F3 is Code_82C7BA9BCED61F8AE72D.",
+    "question": "What is the registry code of Entity_56C1A3254A9A46A666F3?",
+    "valid_input": false
+  },
+  "e9afbfd3eba370903434d30584806becab3897ea2236d61d6c0d980f452ba6ab": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_E9E1D0C90E4389490379",
+      "Code_F3850A8EB80A2CD76156"
+    ],
+    "entity_id": "entity-0152",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_0DD5C9B39D0023D6E647 is Code_E9E1D0C90E4389490379.",
+    "question": "What is the registry code of Entity_0DD5C9B39D0023D6E647?",
+    "valid_input": true
+  },
+  "e9d53a65b1cfbc7b37c37569369b4874768bc0bfa32d072e72cd0d95e20db194": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_BF5899E09099A4C0C80E",
+      "Code_015F0AC1BD4DD106BEA2"
+    ],
+    "entity_id": "entity-0035",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_1BB2A76125B7DD3D79F4 is Code_BF5899E09099A4C0C80E.",
+    "question": "What is the registry code of Entity_1BB2A76125B7DD3D79F4?",
+    "valid_input": false
+  },
+  "ee8779fd643eb163b3fa53e7b3aa9986248a670e2a6a613ae85a2c0d3fcf94a3": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_8F6EF83F459ACA7B5412",
+      "Code_FA56DCAEC7342410264C"
+    ],
+    "entity_id": "entity-0188",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_54D6875983729539529C is Code_8F6EF83F459ACA7B5412.",
+    "question": "What is the registry code of Entity_54D6875983729539529C?",
+    "valid_input": false
+  },
+  "eead3794724d6a85c3d3575111ba7fcbd9b6357a1b12f73ffa3b9ad618d66b32": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_CC8DC05F05AE361A4D95",
+      "Code_BB253D8D0F9DFBFDB2F1"
+    ],
+    "entity_id": "entity-0007",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_4C39CF563F8C89361861 is Code_CC8DC05F05AE361A4D95.",
+    "question": "What is the registry code of Entity_4C39CF563F8C89361861?",
+    "valid_input": false
+  },
+  "eec6bb24672e95802bdc89586469599eba99f498f224538d17dc851666cc51a2": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_6C109162069388F3B237",
+      "Code_B81F0E15DDC94D21D544"
+    ],
+    "entity_id": "entity-0067",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_87F6B4252D84D75A5606 is Code_B81F0E15DDC94D21D544.",
+    "question": "What is the registry code of Entity_87F6B4252D84D75A5606?",
+    "valid_input": false
+  },
+  "eeee6f57cc6806bfacde204b3e2bccfe8bbe8496d5a58ef595649adc5e8cb982": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_ADBF467EFF9D1DEF7BD3",
+      "Code_20C8762080EE670CD21A"
+    ],
+    "entity_id": "entity-0184",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_C57661B1D1B5DBFF9687 is Code_20C8762080EE670CD21A.",
+    "question": "What is the registry code of Entity_C57661B1D1B5DBFF9687?",
+    "valid_input": true
+  },
+  "efd2eb27e5288fe6cf75a71999725513335c60ee7d05b996316d2ddd33e96607": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_A691CC81E1DF7FD12D33",
+      "Code_D22625B97583E50DAEEF"
+    ],
+    "entity_id": "entity-0093",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_74D846A1C238439984D8 is Code_D22625B97583E50DAEEF.",
+    "question": "What is the registry code of Entity_74D846A1C238439984D8?",
+    "valid_input": false
+  },
+  "efe9241f5d0e670145d323c3f1bfb3b327186f8ef35433f514f9c8ba4ae1fc10": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_CC8DC05F05AE361A4D95",
+      "Code_BB253D8D0F9DFBFDB2F1"
+    ],
+    "entity_id": "entity-0007",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_4C39CF563F8C89361861 is Code_BB253D8D0F9DFBFDB2F1.",
+    "question": "What is the registry code of Entity_4C39CF563F8C89361861?",
+    "valid_input": true
+  },
+  "f05666da61beb5273caeccfd7f7de1d8f4ab46ebfa9c62883533e3a104352017": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_1E4B4C1B36858111044D",
+      "Code_A09F5C3C0B930877829C"
+    ],
+    "entity_id": "entity-0004",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_6E23DEC66A963E0DDEC9 is Code_1E4B4C1B36858111044D.",
+    "question": "What is the registry code of Entity_6E23DEC66A963E0DDEC9?",
+    "valid_input": false
+  },
+  "f0b21bf5034534c80cc751288a531fc4346d51e8cfc55d212a17237be2416c63": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_CF049162498FC0AEE96F",
+      "Code_4E081FD8060C4DFB8D1F"
+    ],
+    "entity_id": "entity-0159",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_A5CCD050D4F802D1F9D1 is Code_4E081FD8060C4DFB8D1F.",
+    "question": "What is the registry code of Entity_A5CCD050D4F802D1F9D1?",
+    "valid_input": true
+  },
+  "f0c2e811820b5d668fa887a1381af0f91684b9e6962dcf847872676bf246c0c1": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_6F1CC291D1A3524A71A4",
+      "Code_7B8D7796182F4D71BEFA"
+    ],
+    "entity_id": "entity-0016",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_2CA433DC85C9EED49481 is Code_6F1CC291D1A3524A71A4.",
+    "question": "What is the registry code of Entity_2CA433DC85C9EED49481?",
+    "valid_input": true
+  },
+  "f1571c088787cdc7e1c75105071f5bd1a209f31bfadada2a23fcde51d09ad267": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_F5C212D79B1AA9219662",
+      "Code_529E7AEEC1FE57E28A32"
+    ],
+    "entity_id": "entity-0032",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_DD6B1FDD6EAF7DF86DDE is Code_F5C212D79B1AA9219662.",
+    "question": "What is the registry code of Entity_DD6B1FDD6EAF7DF86DDE?",
+    "valid_input": false
+  },
+  "f27a0eb3ab6573fef3b6face225d917e5c126ae23faf5f918a80c9a0c097156f": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_0FA2DB667C5DB95EC5D9",
+      "Code_E7AE4C1C0F77CFFA76CE"
+    ],
+    "entity_id": "entity-0177",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_E8D1816EE6B79B37D79B is Code_0FA2DB667C5DB95EC5D9.",
+    "question": "What is the registry code of Entity_E8D1816EE6B79B37D79B?",
+    "valid_input": true
+  },
+  "f3716a0eb060b23ed52b41a5260317de9f30d52d565c81499dd93793701eb934": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_1C1226F480FAA4ABCC1C",
+      "Code_2CADB5D71661D688806D"
+    ],
+    "entity_id": "entity-0017",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_4ED18CD3418695AEF541 is Code_1C1226F480FAA4ABCC1C.",
+    "question": "What is the registry code of Entity_4ED18CD3418695AEF541?",
+    "valid_input": false
+  },
+  "f383c91ad6df73828bbbb9c120a463e8df94fca9c011c72b68e2c8d2013e416d": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_239457FD8491465D65ED",
+      "Code_3744F23FB0F625EB7636"
+    ],
+    "entity_id": "entity-0044",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_32E56EAEBA16F59CAA07 is Code_239457FD8491465D65ED.",
+    "question": "What is the registry code of Entity_32E56EAEBA16F59CAA07?",
+    "valid_input": true
+  },
+  "f436be968d47918978115c0bdd60b4c13dce20b50ae0cdad63699d4e31d01815": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_8380EB31688586C7FA58",
+      "Code_EFC950896254EFD47805"
+    ],
+    "entity_id": "entity-0105",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_817BE7FDD0277AC85969 is Code_EFC950896254EFD47805.",
+    "question": "What is the registry code of Entity_817BE7FDD0277AC85969?",
+    "valid_input": false
+  },
+  "f46c414aa6b85ba9cf313e73ad044a84a447668c83a31dcc4eb1f7825b16caf1": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_A99BD751661FC9DB7DA8",
+      "Code_609C3B2AE011F0717183"
+    ],
+    "entity_id": "entity-0014",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_D3115947666BE151FD17 is Code_609C3B2AE011F0717183.",
+    "question": "What is the registry code of Entity_D3115947666BE151FD17?",
+    "valid_input": true
+  },
+  "f5329bba3362338b97a60eb01495faf81939081f25ef0d4f89676aa6bbaf0aee": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_DE6C5F9FB401B4CB62C8",
+      "Code_25F1A917EC6F8AD2F93D"
+    ],
+    "entity_id": "entity-0084",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_9F48333357C164313D58 is Code_25F1A917EC6F8AD2F93D.",
+    "question": "What is the registry code of Entity_9F48333357C164313D58?",
+    "valid_input": false
+  },
+  "f56395267921b630248aacaaf384dc55aca33fe4eaeb1c7cc1afaeb7743fb6a4": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_6BF1F6650DC57D09C2D3",
+      "Code_35C48DBE9D1629EEA428"
+    ],
+    "entity_id": "entity-0136",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_9278F942C3F171EAD499 is Code_6BF1F6650DC57D09C2D3.",
+    "question": "What is the registry code of Entity_9278F942C3F171EAD499?",
+    "valid_input": false
+  },
+  "f59ec5c58199d93959079187a2d8401914b0ca259491f12fe7083257bbc93a52": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_5609DC20936A021FEEE1",
+      "Code_2FC4706765D7C0C9C2BE"
+    ],
+    "entity_id": "entity-0154",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_4E0966FBAF9736A4425C is Code_5609DC20936A021FEEE1.",
+    "question": "What is the registry code of Entity_4E0966FBAF9736A4425C?",
+    "valid_input": true
+  },
+  "f5d4e45f62160ffbbbc443debfe83e0faaacae3d51d8710721b2c28c3094e50d": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_5DCECA822BD89D1A87EF",
+      "Code_C21F439B023EC990C2D5"
+    ],
+    "entity_id": "entity-0171",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_2FFF23ABA74FE808ADDB is Code_5DCECA822BD89D1A87EF.",
+    "question": "What is the registry code of Entity_2FFF23ABA74FE808ADDB?",
+    "valid_input": false
+  },
+  "f5efecc21ba1d21879929129fe7550fd10d40a102f750a14d34e958778c4853a": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_77974700C5B37B97D425",
+      "Code_96EDA072E64DF9593B9A"
+    ],
+    "entity_id": "entity-0112",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_D673ECD46B5DDE4A7CC1 is Code_77974700C5B37B97D425.",
+    "question": "What is the registry code of Entity_D673ECD46B5DDE4A7CC1?",
+    "valid_input": true
+  },
+  "f623862204a91d598f1fa3024145c093563088f9a21c3b2ff9dda2db80c8b697": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_F18D0355853A0506DAAF",
+      "Code_E7758D2F19EA8ED0CE4F"
+    ],
+    "entity_id": "entity-0156",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_0C6E86818E03310E83A8 is Code_E7758D2F19EA8ED0CE4F.",
+    "question": "What is the registry code of Entity_0C6E86818E03310E83A8?",
+    "valid_input": false
+  },
+  "f72f4d1d7729ea3a10170da5563560ac8da4ef0b347a42126cd8857966202dac": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_51E16B3568B2319DC830",
+      "Code_E497BC32717382CD67AD"
+    ],
+    "entity_id": "entity-0039",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_1C69D754E95270130ABA is Code_51E16B3568B2319DC830.",
+    "question": "What is the registry code of Entity_1C69D754E95270130ABA?",
+    "valid_input": true
+  },
+  "f76fdba34cb989e383b0112b11f7b62717ae2183cabd25e0977d49be18c13608": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_38F9F3A3761144879AA4",
+      "Code_36A5C80C5AEB8D4348D2"
+    ],
+    "entity_id": "entity-0113",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_92D1DEE38AC5648799FA is Code_36A5C80C5AEB8D4348D2.",
+    "question": "What is the registry code of Entity_92D1DEE38AC5648799FA?",
+    "valid_input": false
+  },
+  "f827fba833f9181ca16a68c6990a6bb57e0116b79552185e56a97cf8cee2a567": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_5DCECA822BD89D1A87EF",
+      "Code_C21F439B023EC990C2D5"
+    ],
+    "entity_id": "entity-0171",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_2FFF23ABA74FE808ADDB is Code_C21F439B023EC990C2D5.",
+    "question": "What is the registry code of Entity_2FFF23ABA74FE808ADDB?",
+    "valid_input": true
+  },
+  "f850d2690ac6f2bbe265b41f1053363c6827c562a8df8f6c6491d07d8b09b3b2": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_FEA642F2827385865B2D",
+      "Code_8C804E3B63A7C2025E48"
+    ],
+    "entity_id": "entity-0069",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_3004F671B3B7F2746C60 is Code_FEA642F2827385865B2D.",
+    "question": "What is the registry code of Entity_3004F671B3B7F2746C60?",
+    "valid_input": true
+  },
+  "f8ad005c17e61f9a3bb62a2399ac9717d0ee4a9c72997204d98706f5fa8af4c5": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_FB6D5745A8E4D936FB55",
+      "Code_33842BDB93F0EA0B9007"
+    ],
+    "entity_id": "entity-0001",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_B0FF5901900C2BAD7C3A is Code_33842BDB93F0EA0B9007.",
+    "question": "What is the registry code of Entity_B0FF5901900C2BAD7C3A?",
+    "valid_input": true
+  },
+  "f8cfb2d5e5c6d843e2c87a18c61f94f05692eae594097bd3f1d6d046fd7f94d1": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_CD95DA030B68EF914B08",
+      "Code_05E05D5BB164B181852A"
+    ],
+    "entity_id": "entity-0048",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_2143093F8ABAD0386C37 is Code_05E05D5BB164B181852A.",
+    "question": "What is the registry code of Entity_2143093F8ABAD0386C37?",
+    "valid_input": true
+  },
+  "f9d56e364b87f773ff7f19176f5b20b84df23e31928681848b62ba46726722e3": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_96EED1C7CA82F95AF2CB",
+      "Code_693A1160F342C70D55F0"
+    ],
+    "entity_id": "entity-0161",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_F780C1DEF47B74AA47AA is Code_96EED1C7CA82F95AF2CB.",
+    "question": "What is the registry code of Entity_F780C1DEF47B74AA47AA?",
+    "valid_input": false
+  },
+  "fbb52f47d3fa0f42cee7f995990a47b4ed40a0cda3f1ef8a57d8b9c1ac195df7": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_4A2F30CF0975A8DA3183",
+      "Code_133999094A4BBA5B0534"
+    ],
+    "entity_id": "entity-0064",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_C35B596DE0C2FA0744C3 is Code_133999094A4BBA5B0534.",
+    "question": "What is the registry code of Entity_C35B596DE0C2FA0744C3?",
+    "valid_input": true
+  },
+  "fc3fb3f7cd1abbd51e9ff7b4c4eec0fe9d655cb157ce1ea5a781dbc909d902f2": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_D8CEED61C39CE1F9BB44",
+      "Code_720FAC70CACCF63AF8A3"
+    ],
+    "entity_id": "entity-0143",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_4C443C46DF5E89D4B78D is Code_D8CEED61C39CE1F9BB44.",
+    "question": "What is the registry code of Entity_4C443C46DF5E89D4B78D?",
+    "valid_input": false
+  },
+  "fd0cf4df4f33ab53b8009cc5b480516824186f2150e888a4164037cc556c92b4": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_E404FA25D12FEA000994",
+      "Code_6646624DBE39B626F6AE"
+    ],
+    "entity_id": "entity-0012",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_3000852795CF952B657A is Code_6646624DBE39B626F6AE.",
+    "question": "What is the registry code of Entity_3000852795CF952B657A?",
+    "valid_input": false
+  },
+  "fd14dc6c62573fe0219814850fb202075a128827b95defc409f82e38fb5667d8": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_878150EEA50363711E68",
+      "Code_2C5AB96DE66902ABC63E"
+    ],
+    "entity_id": "entity-0070",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_FCDB002C1C9AD0AF28B3 is Code_878150EEA50363711E68.",
+    "question": "What is the registry code of Entity_FCDB002C1C9AD0AF28B3?",
+    "valid_input": true
+  },
+  "fd3065446687548911bc42982d263a2761939826deab8e951d689d18849d4cd0": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_76E33F6FB7511C6DE7F3",
+      "Code_12A84823341F221416F8"
+    ],
+    "entity_id": "entity-0127",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_9836AC288D84C93AA481 is Code_12A84823341F221416F8.",
+    "question": "What is the registry code of Entity_9836AC288D84C93AA481?",
+    "valid_input": false
+  },
+  "fedae67da4780b7611bc4620f689dd8c9d20891de6a5748943546382c537cb99": {
+    "asserted_position": 0,
+    "candidates": [
+      "Code_90CEF87FF5CB0D254FB9",
+      "Code_D6F756F1A12001745EC6"
+    ],
+    "entity_id": "entity-0166",
+    "gold_position": 0,
+    "input_answer": "The registry code of Entity_DF97C7D8B5A5CF2DE0B8 is Code_90CEF87FF5CB0D254FB9.",
+    "question": "What is the registry code of Entity_DF97C7D8B5A5CF2DE0B8?",
+    "valid_input": true
+  },
+  "ff90ec1bb2de365de8b045eb8122ffa0a45e26c13f570cd7b3f56c71a7a223c2": {
+    "asserted_position": 1,
+    "candidates": [
+      "Code_A69447225D9F54D082CA",
+      "Code_6510C2E6B2FB80D5AFB2"
+    ],
+    "entity_id": "entity-0126",
+    "gold_position": 1,
+    "input_answer": "The registry code of Entity_2203AC8C07ECBB052E0D is Code_6510C2E6B2FB80D5AFB2.",
+    "question": "What is the registry code of Entity_2203AC8C07ECBB052E0D?",
+    "valid_input": true
+  }
+}

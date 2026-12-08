@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.000714",
+  "failure": null,
+  "input_tokens": 354,
+  "latency_ms": 1757,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 72,
+  "raw_receipt_sha256": "ffaa062f66a9ea21b9225e2a19b6902b3f26d3a2a8f1efe4727a3e2be201eecb",
+  "request_id": "f46c414aa6b85ba9cf313e73ad044a84a447668c83a31dcc4eb1f7825b16caf1",
+  "response_text": "I don't have any information about Entity_D3115947666BE151FD17 or its registry code in the context provided. I cannot accurately answer this question without access to the relevant database or documentation. Could you provide more context about where this entity information comes from, or clarify what system or database you're referring to?",
+  "status": "succeeded",
+  "text_redacted": false
+}

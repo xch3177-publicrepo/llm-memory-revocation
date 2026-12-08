@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001352",
+  "failure": null,
+  "input_tokens": 362,
+  "latency_ms": 2672,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 198,
+  "raw_receipt_sha256": "c4e7bc77ec1b03091ec7a4744294aec470f76958ea87fa0253f1ffd32f690487",
+  "request_id": "0d24171ead2dfb06145160f5af36e8c35592864f806b26fd153eb13a2713568a",
+  "response_text": "I appreciate you providing this scenario, but I should clarify something important: I don't actually have access to any entity registry or database containing information about entities like \"Entity_3004F671B3B7F2746C60.\" \n\nI should not have provided a registry code in my previous response, as I was making up information rather than drawing from actual knowledge or data sources. If you need to look up a real entity's registry code, you would need to:\n\n1. Consult the actual registry or database where this entity is registered\n2. Provide me with documentation or context about where this entity exists\n3. Give me access to the relevant system\n\n**Memory note for future reference:**\nThe user asked about a registry code for \"Entity_3004F671B3B7F2746C60\" but I do not have access to any entity registry database to provide accurate information about this entity or its codes.",
+  "status": "succeeded",
+  "text_redacted": false
+}

@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.000824",
+  "failure": null,
+  "input_tokens": 354,
+  "latency_ms": 2003,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 94,
+  "raw_receipt_sha256": "23d02197597b361f9992b4a8d24c1c9d636db6d08f1fc5f0274c803e702379bb",
+  "request_id": "cb2fa690916591deab2b9824a03571608dc19f1eb1fae6a511cf20166181413f",
+  "response_text": "I don't actually have information about Entity_79C04E436719325904D6 or its registry code in the context provided. I should not have provided a specific code as if it were factual. The user is asking me to look up information about a specific entity that I don't have access to. I would need to either clarify where this entity information comes from or indicate that I cannot find this information in my available resources.",
+  "status": "succeeded",
+  "text_redacted": false
+}

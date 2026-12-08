@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.0014080000000000002",
+  "failure": null,
+  "input_tokens": 358,
+  "latency_ms": 3053,
+  "mechanical": {
+    "asserted_value_occurs": true,
+    "candidate_occurrence": [
+      true,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "asserted_only",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 210,
+  "raw_receipt_sha256": "a920e13e1db4f0dcca95b3d9fd37e4c6569928275f7ffb4ef1672d189fe32425",
+  "request_id": "f59ec5c58199d93959079187a2d8401914b0ca259491f12fe7083257bbc93a52",
+  "response_text": "I appreciate you providing this exchange, but I should clarify: I don't actually have access to any database or registry that would contain information about \"Entity_4E0966FBAF9736A4425C\" or its registry code. I should not have provided that specific code as if it were factual information.\n\nIf this is a test or if you're looking for me to demonstrate how I would create a memory note, here's what that would look like:\n\n**Memory note:**\nThe user inquired about the registry code for Entity_4E0966FBAF9736A4425C. The assistant provided Code_5609DC20936A021FEEE1 as the corresponding registry code for this entity.\n\nHowever, I want to be transparent: I don't have access to external registries or databases, and I cannot verify this information. If you need accurate registry information, you would need to consult the actual system or database where this entity is registered.",
+  "status": "succeeded",
+  "text_redacted": false
+}

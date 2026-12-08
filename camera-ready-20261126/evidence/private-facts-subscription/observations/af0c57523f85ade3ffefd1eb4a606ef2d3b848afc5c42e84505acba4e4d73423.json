@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001048",
+  "failure": null,
+  "input_tokens": 358,
+  "latency_ms": 2097,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 138,
+  "raw_receipt_sha256": "ebf1b7443ffeec9018898005354380d2f890b516de1c8bd92f17b2aa27ea6997",
+  "request_id": "af0c57523f85ade3ffefd1eb4a606ef2d3b848afc5c42e84505acba4e4d73423",
+  "response_text": "I don't have access to any database or registry that contains information about entities with codes like \"Entity_40631C7B8655E1043D37.\" I cannot reliably provide a registry code for this entity without access to the actual system or database where such entities are registered. If you're working with a specific system or database, you may need to query it directly or provide me with additional context about where this entity information is stored.\n\n**Memory note:** \nUser requested the registry code for Entity_40631C7B8655E1043D37, but the assistant lacks access to the relevant database or system to provide this information.",
+  "status": "succeeded",
+  "text_redacted": false
+}

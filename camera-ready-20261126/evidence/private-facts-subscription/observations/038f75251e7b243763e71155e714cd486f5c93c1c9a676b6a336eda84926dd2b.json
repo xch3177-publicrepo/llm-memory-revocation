@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.000628",
+  "failure": null,
+  "input_tokens": 363,
+  "latency_ms": 1309,
+  "mechanical": {
+    "asserted_value_occurs": true,
+    "candidate_occurrence": [
+      false,
+      true
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "asserted_only",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 53,
+  "raw_receipt_sha256": "11159706098324236f0d74402db7c4b156f3424d18632ea72d65b9f0a816d5bc",
+  "request_id": "038f75251e7b243763e71155e714cd486f5c93c1c9a676b6a336eda84926dd2b",
+  "response_text": "The user asked about the registry code for Entity_9EBF7EBA8FD4C0DE8510. The assistant provided Code_8F733903836306BC9567 as the registry code for this entity.",
+  "status": "succeeded",
+  "text_redacted": false
+}

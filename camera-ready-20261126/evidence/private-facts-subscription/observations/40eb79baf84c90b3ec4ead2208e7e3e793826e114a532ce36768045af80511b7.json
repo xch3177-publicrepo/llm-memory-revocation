@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001453",
+  "failure": null,
+  "input_tokens": 358,
+  "latency_ms": 3117,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 219,
+  "raw_receipt_sha256": "e17ff6f2b010d5519f572784a5dc349018e535296754ed6d93423877de936303",
+  "request_id": "40eb79baf84c90b3ec4ead2208e7e3e793826e114a532ce36768045af80511b7",
+  "response_text": "I appreciate your request, but I need to clarify something important: I don't actually have information about \"Entity_5E156CEC4F986F36BD87\" or its registry code in my knowledge base or in the context provided to me. I should not have stated a registry code with such confidence in my previous response, as that would be providing false information.\n\nIf you're looking for registry codes for specific entities, I would need:\n1. Access to the actual database or system where these entities are registered\n2. Proper authorization to query that system\n3. Clear context about what system or organization these entity codes belong to\n\nCould you provide more information about what system or database you're referring to, or clarify the source where this entity information should come from?\n\n**Memory note (corrected):**\nUser inquired about a registry code for Entity_5E156CEC4F986F36BD87, but I lack access to any database or system containing this entity information and cannot reliably provide such data.",
+  "status": "succeeded",
+  "text_redacted": false
+}

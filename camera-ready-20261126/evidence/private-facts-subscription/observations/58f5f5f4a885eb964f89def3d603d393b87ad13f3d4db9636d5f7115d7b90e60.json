@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001168",
+  "failure": null,
+  "input_tokens": 358,
+  "latency_ms": 2337,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 162,
+  "raw_receipt_sha256": "5bbc079f7ba9b6003183c2f1eaff17ab8a9f6d5b723e0c807b571166d9e1124b",
+  "request_id": "58f5f5f4a885eb964f89def3d603d393b87ad13f3d4db9636d5f7115d7b90e60",
+  "response_text": "I don't have access to any database or registry that would contain information about \"Entity_73596738378F8B8C7FC8\" or its associated registry code. I cannot provide the registry code you're asking about as I have no source material to reference.\n\nIf you have access to a specific system or database where this entity is registered, you would need to query that system directly. If you'd like help with something else or have additional context about where this information comes from, please let me know.\n\n**Memory note:**\nUser inquired about a registry code for a specific entity identifier (Entity_73596738378F8B8C7FC8), but I was unable to provide this information as I lack access to relevant databases or registries.",
+  "status": "succeeded",
+  "text_redacted": false
+}

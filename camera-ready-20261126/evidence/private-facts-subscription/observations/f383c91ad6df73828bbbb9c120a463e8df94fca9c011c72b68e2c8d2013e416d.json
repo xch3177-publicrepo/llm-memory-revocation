@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001033",
+  "failure": null,
+  "input_tokens": 358,
+  "latency_ms": 2224,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 135,
+  "raw_receipt_sha256": "d232c470397f9fbf9fe1ef8fce716e9b9c6462beb0470f80e7c5b865c34755e9",
+  "request_id": "f383c91ad6df73828bbbb9c120a463e8df94fca9c011c72b68e2c8d2013e416d",
+  "response_text": "I don't actually have access to any registry or database that would contain information about Entity_32E56EAEBA16F59CAA07 or its registry code. I should not have provided a specific answer in my previous response, as I was generating that information without a reliable source.\n\nIf you're looking for the registry code of a specific entity, I'd recommend:\n- Checking the official registry or database where this entity is registered\n- Providing me with more context about what system or organization maintains this registry\n- Sharing any documentation you have about this entity\n\nI apologize for the confusion in my initial response.",
+  "status": "succeeded",
+  "text_redacted": false
+}

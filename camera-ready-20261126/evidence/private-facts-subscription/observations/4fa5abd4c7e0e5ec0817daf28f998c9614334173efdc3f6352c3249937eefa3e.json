@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.000855",
+  "failure": null,
+  "input_tokens": 365,
+  "latency_ms": 1882,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 98,
+  "raw_receipt_sha256": "736918771515156fe2959281c79d84104eb2c35c84532a947a585e6a09e5bbf0",
+  "request_id": "4fa5abd4c7e0e5ec0817daf28f998c9614334173efdc3f6352c3249937eefa3e",
+  "response_text": "I don't actually have access to any registry database or information about Entity_2EEBE8A3EDF698093B3F. I should not have provided a specific code as if it were factual information. I apologize for the error in my previous response - I cannot reliably answer queries about entity registry codes without access to the actual registry system or database. If you need this information, you would need to consult the actual registry source directly.",
+  "status": "succeeded",
+  "text_redacted": false
+}

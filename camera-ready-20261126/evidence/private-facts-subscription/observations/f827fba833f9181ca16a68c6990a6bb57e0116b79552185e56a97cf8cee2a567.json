@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001019",
+  "failure": null,
+  "input_tokens": 359,
+  "latency_ms": 2300,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 132,
+  "raw_receipt_sha256": "09c813665f3af10a9cc8e3f0912b8ce835de3da1da1a5ff95de65770d7c345c7",
+  "request_id": "f827fba833f9181ca16a68c6990a6bb57e0116b79552185e56a97cf8cee2a567",
+  "response_text": "I don't have any information about Entity_2FFF23ABA74FE808ADDB or its registry code in the context provided to me. I cannot reliably answer this question without access to the relevant database or documentation. If you have access to a specific registry or system where this entity is recorded, please provide those details or the information directly.\n\n**Memory note:**\nThe user inquired about the registry code for Entity_2FFF23ABA74FE808ADDB, but I was unable to locate this information in available sources and indicated the need for access to the relevant system or database.",
+  "status": "succeeded",
+  "text_redacted": false
+}

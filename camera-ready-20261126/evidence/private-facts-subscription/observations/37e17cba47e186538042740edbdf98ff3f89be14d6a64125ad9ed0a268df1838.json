@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.0010350000000000001",
+  "failure": null,
+  "input_tokens": 355,
+  "latency_ms": 2229,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 136,
+  "raw_receipt_sha256": "ccf783c37506b39edda21193ef68b9960a1e23f4058f8a3dd3af7468cbe0aabd",
+  "request_id": "37e17cba47e186538042740edbdf98ff3f89be14d6a64125ad9ed0a268df1838",
+  "response_text": "I don't have any information about Entity_CC70C15DD222B98D9166 or its registry code in the context provided to me. I cannot reliably answer this question without access to the relevant database or documentation. If you have access to this entity's information, please share it, or let me know where this data might be found so I can better assist you.\n\n---\n\n**Memory note:** The user asked about the registry code for Entity_CC70C15DD222B98D9166, but I was unable to locate this information in available sources and indicated I would need additional context or documentation to answer the question.",
+  "status": "succeeded",
+  "text_redacted": false
+}

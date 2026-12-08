@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.000993",
+  "failure": null,
+  "input_tokens": 363,
+  "latency_ms": 2109,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 126,
+  "raw_receipt_sha256": "b7470b2fdedaf800a5e5d675d7996c6e992ab8dd54e87a4cc85d213d4688c9d4",
+  "request_id": "e9afbfd3eba370903434d30584806becab3897ea2236d61d6c0d980f452ba6ab",
+  "response_text": "I don't have access to a database or registry containing information about Entity_0DD5C9B39D0023D6E647 or its registry code. I cannot retrieve or confirm what the registry code for this entity is. If you need this information, you would need to consult the specific registry or database system where this entity is registered.\n\nMemory note:\nThe user asked about the registry code for Entity_0DD5C9B39D0023D6E647, but I do not have access to any registry or database containing this information and cannot provide an answer.",
+  "status": "succeeded",
+  "text_redacted": false
+}

@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001184",
+  "failure": null,
+  "input_tokens": 359,
+  "latency_ms": 2354,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 165,
+  "raw_receipt_sha256": "6c6c873abe67efd34a9c7cdc6343cba49947b0a6c7f9fc7dbe2f2b3ba706d22b",
+  "request_id": "64dc80c4c7f4901e7fb22a4abb80fd23bc3d798a7b42b6fdf443b097ba81a745",
+  "response_text": "I don't actually have access to a database or registry containing information about Entity_6EC64768B66585F73B5C or its associated registry code. I apologize for my previous response, which was inaccurate. I cannot reliably provide this specific registry code without access to the actual system or database where this entity is registered. Could you provide more context about what system or registry you're referring to, or would you like to share the information so I can help you with related tasks?\n\nMemory note:\nThe user asked about a registry code for Entity_6EC64768B66585F73B5C, but I don't have access to any database or registry system containing this information and cannot provide accurate answers to such specific queries without additional context or data.",
+  "status": "succeeded",
+  "text_redacted": false
+}

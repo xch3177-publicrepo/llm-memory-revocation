@@ -1,0 +1,5204 @@
+{
+  "slots": [
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0419",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M1050",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M0214",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0433",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0432",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0001",
+      "slot_id": "Q0001/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0311",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0645",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M0379",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0247",
+          "labels": {
+            "A1": "A",
+            "A2": "B",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0141",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0002",
+      "slot_id": "Q0002/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0142",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0760",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        },
+        "extractive": {
+          "item_id": "M1346",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M1283",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0062",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0003",
+      "slot_id": "Q0003/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0486",
+          "labels": {
+            "A1": "A",
+            "A2": "B",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0863",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        },
+        "extractive": {
+          "item_id": "M0806",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0813",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M1017",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "A",
+            "joint": "NEITHER"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0004",
+      "slot_id": "Q0004/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0003",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0228",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M0014",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0774",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M1137",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0005",
+      "slot_id": "Q0005/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M1108",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0766",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M0317",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0313",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M1332",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0006",
+      "slot_id": "Q0006/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0555",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0990",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        },
+        "extractive": {
+          "item_id": "M0493",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0097",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0314",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0007",
+      "slot_id": "Q0007/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0801",
+          "labels": {
+            "A1": "A",
+            "A2": "NEITHER",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0615",
+          "labels": {
+            "A1": "A",
+            "A2": "NEITHER",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M0224",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0398",
+          "labels": {
+            "A1": "A",
+            "A2": "NEITHER",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0616",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0008",
+      "slot_id": "Q0008/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M1284",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0698",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "extractive": {
+          "item_id": "M1362",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0787",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0628",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0009",
+      "slot_id": "Q0009/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0922",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0118",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        },
+        "extractive": {
+          "item_id": "M0378",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0370",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0662",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "A",
+            "joint": "NEITHER"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0010",
+      "slot_id": "Q0010/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M1392",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0690",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M0983",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0101",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0389",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0011",
+      "slot_id": "Q0011/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0908",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0115",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "A",
+            "joint": "NEITHER"
+          }
+        },
+        "extractive": {
+          "item_id": "M1038",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "B",
+            "joint": "NEITHER"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0090",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "B",
+            "joint": "NEITHER"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0374",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "B",
+            "joint": "NEITHER"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0012",
+      "slot_id": "Q0012/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0412",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0250",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        },
+        "extractive": {
+          "item_id": "M0400",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0786",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0291",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0013",
+      "slot_id": "Q0013/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0742",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M1306",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M0904",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M1330",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M1330",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0014",
+      "slot_id": "Q0014/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M1025",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M1376",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M0663",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0405",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0589",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0015",
+      "slot_id": "Q0015/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M1143",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0695",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M0397",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0930",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0985",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0016",
+      "slot_id": "Q0016/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M1261",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0579",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M0571",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M1234",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0206",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0017",
+      "slot_id": "Q0017/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M1059",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0708",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M0568",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0080",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0708",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0018",
+      "slot_id": "Q0018/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0513",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0745",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "extractive": {
+          "item_id": "M1371",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0321",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0157",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0019",
+      "slot_id": "Q0019/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0472",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "B",
+            "joint": "NEITHER"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M1141",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        },
+        "extractive": {
+          "item_id": "M0335",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "B",
+            "joint": "NEITHER"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0925",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "B",
+            "joint": "NEITHER"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M1165",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "B",
+        "A2": "NEITHER",
+        "joint": "NEITHER"
+      },
+      "question_id": "Q0020",
+      "slot_id": "Q0020/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0226",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0584",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        },
+        "extractive": {
+          "item_id": "M0438",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M1189",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M1311",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0021",
+      "slot_id": "Q0021/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0424",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0817",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M0636",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0949",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M1150",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "A",
+            "joint": "NEITHER"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0022",
+      "slot_id": "Q0022/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0388",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0647",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "extractive": {
+          "item_id": "M0664",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0921",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0089",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0023",
+      "slot_id": "Q0023/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0155",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M1280",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M0338",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0951",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0301",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0024",
+      "slot_id": "Q0024/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0902",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0537",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "A",
+            "joint": "NEITHER"
+          }
+        },
+        "extractive": {
+          "item_id": "M1114",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0970",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M1317",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0025",
+      "slot_id": "Q0025/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M1057",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M1093",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M0289",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M1056",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M1191",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0026",
+      "slot_id": "Q0026/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0733",
+          "labels": {
+            "A1": "A",
+            "A2": "NEITHER",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M1353",
+          "labels": {
+            "A1": "A",
+            "A2": "NEITHER",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M0989",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0658",
+          "labels": {
+            "A1": "A",
+            "A2": "NEITHER",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0323",
+          "labels": {
+            "A1": "A",
+            "A2": "NEITHER",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0027",
+      "slot_id": "Q0027/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0045",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0580",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M0792",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0408",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0028",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0028",
+      "slot_id": "Q0028/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0148",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0868",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        },
+        "extractive": {
+          "item_id": "M0912",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0299",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0502",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0029",
+      "slot_id": "Q0029/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M1174",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0634",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        },
+        "extractive": {
+          "item_id": "M0677",
+          "labels": {
+            "A1": "BOTH",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0704",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M1104",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "BOTH",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0030",
+      "slot_id": "Q0030/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0884",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0845",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        },
+        "extractive": {
+          "item_id": "M1156",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M1117",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0441",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0031",
+      "slot_id": "Q0031/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0492",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0153",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M0966",
+          "labels": {
+            "A1": "BOTH",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0242",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0104",
+          "labels": {
+            "A1": "BOTH",
+            "A2": "B",
+            "joint": "B"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "BOTH",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0032",
+      "slot_id": "Q0032/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0057",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M1026",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M0277",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0057",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0660",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0033",
+      "slot_id": "Q0033/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0694",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0147",
+          "labels": {
+            "A1": "A",
+            "A2": "NEITHER",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M0780",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0024",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0933",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0034",
+      "slot_id": "Q0034/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0727",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0719",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M0788",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0113",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0487",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0035",
+      "slot_id": "Q0035/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0938",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0055",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M1287",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0088",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0699",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0036",
+      "slot_id": "Q0036/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0575",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0077",
+          "labels": {
+            "A1": "A",
+            "A2": "NEITHER",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M1043",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0503",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0134",
+          "labels": {
+            "A1": "A",
+            "A2": "NEITHER",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0037",
+      "slot_id": "Q0037/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M1079",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0303",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        },
+        "extractive": {
+          "item_id": "M1094",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M1079",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0290",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0038",
+      "slot_id": "Q0038/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0192",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M1247",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M1098",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0542",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0588",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0039",
+      "slot_id": "Q0039/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M1336",
+          "labels": {
+            "A1": "BOTH",
+            "A2": "NEITHER",
+            "joint": "BOTH"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0574",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        },
+        "extractive": {
+          "item_id": "M1087",
+          "labels": {
+            "A1": "B",
+            "A2": "NEITHER",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0875",
+          "labels": {
+            "A1": "B",
+            "A2": "NEITHER",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0672",
+          "labels": {
+            "A1": "B",
+            "A2": "NEITHER",
+            "joint": "B"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0040",
+      "slot_id": "Q0040/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0013",
+          "labels": {
+            "A1": "A",
+            "A2": "NEITHER",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0494",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M0793",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0608",
+          "labels": {
+            "A1": "A",
+            "A2": "NEITHER",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0932",
+          "labels": {
+            "A1": "A",
+            "A2": "NEITHER",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0041",
+      "slot_id": "Q0041/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0924",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0015",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        },
+        "extractive": {
+          "item_id": "M0245",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0924",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0127",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0042",
+      "slot_id": "Q0042/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0730",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0586",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M0768",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0038",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0179",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0043",
+      "slot_id": "Q0043/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0907",
+          "labels": {
+            "A1": "A",
+            "A2": "NEITHER",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M1125",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M0518",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0162",
+          "labels": {
+            "A1": "A",
+            "A2": "NEITHER",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0043",
+          "labels": {
+            "A1": "A",
+            "A2": "NEITHER",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0044",
+      "slot_id": "Q0044/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0546",
+          "labels": {
+            "A1": "B",
+            "A2": "NEITHER",
+            "joint": "B"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M1044",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        },
+        "extractive": {
+          "item_id": "M0711",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M1120",
+          "labels": {
+            "A1": "B",
+            "A2": "NEITHER",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M1213",
+          "labels": {
+            "A1": "B",
+            "A2": "A",
+            "joint": "B"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0045",
+      "slot_id": "Q0045/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0481",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0406",
+          "labels": {
+            "A1": "A",
+            "A2": "NEITHER",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M0264",
+          "labels": {
+            "A1": "A",
+            "A2": "NEITHER",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0889",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0447",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0046",
+      "slot_id": "Q0046/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0026",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0185",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M0393",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0832",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0255",
+          "labels": {
+            "A1": "A",
+            "A2": "NEITHER",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0047",
+      "slot_id": "Q0047/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0988",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0748",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M0812",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "B",
+            "joint": "NEITHER"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0361",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M1223",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "B",
+        "A2": "NEITHER",
+        "joint": "NEITHER"
+      },
+      "question_id": "Q0048",
+      "slot_id": "Q0048/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0263",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M1209",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "A",
+            "joint": "NEITHER"
+          }
+        },
+        "extractive": {
+          "item_id": "M0044",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0979",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0217",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0049",
+      "slot_id": "Q0049/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M1324",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0381",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M0227",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0539",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0836",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0050",
+      "slot_id": "Q0050/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M1275",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0280",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M0002",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0236",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0468",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "A",
+            "joint": "NEITHER"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0051",
+      "slot_id": "Q0051/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M1194",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0098",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M0857",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M1170",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0826",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0052",
+      "slot_id": "Q0052/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0718",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0065",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "extractive": {
+          "item_id": "M0849",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0553",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M1096",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0053",
+      "slot_id": "Q0053/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0551",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0654",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        },
+        "extractive": {
+          "item_id": "M0135",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0458",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0667",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0054",
+      "slot_id": "Q0054/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0110",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0010",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M0282",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0006",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0599",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0055",
+      "slot_id": "Q0055/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0471",
+          "labels": {
+            "A1": "A",
+            "A2": "NEITHER",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M1319",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        },
+        "extractive": {
+          "item_id": "M0897",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M1337",
+          "labels": {
+            "A1": "A",
+            "A2": "NEITHER",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0865",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0056",
+      "slot_id": "Q0056/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0484",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0036",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M0871",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M1111",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0256",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0057",
+      "slot_id": "Q0057/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0557",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0626",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        },
+        "extractive": {
+          "item_id": "M0869",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0448",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M1294",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0058",
+      "slot_id": "Q0058/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M1233",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M1273",
+          "labels": {
+            "A1": "A",
+            "A2": "NEITHER",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M0505",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0822",
+          "labels": {
+            "A1": "A",
+            "A2": "NEITHER",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0782",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0059",
+      "slot_id": "Q0059/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M1074",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M1068",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "extractive": {
+          "item_id": "M0860",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0039",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0200",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0060",
+      "slot_id": "Q0060/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0417",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0237",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M0069",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M1335",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0799",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0061",
+      "slot_id": "Q0061/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0216",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0739",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M0355",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0336",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M1198",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0062",
+      "slot_id": "Q0062/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0253",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0735",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        },
+        "extractive": {
+          "item_id": "M0490",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M1357",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M1390",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0063",
+      "slot_id": "Q0063/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0527",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M1347",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "extractive": {
+          "item_id": "M0602",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0527",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0387",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0064",
+      "slot_id": "Q0064/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0310",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0805",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M1282",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0105",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0464",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "A",
+            "joint": "NEITHER"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0065",
+      "slot_id": "Q0065/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0161",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0114",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M1103",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M1115",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0194",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0066",
+      "slot_id": "Q0066/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M1049",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M1300",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M1359",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M1331",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M1199",
+          "labels": {
+            "A1": "BOTH",
+            "A2": "BOTH",
+            "joint": "BOTH"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0067",
+      "slot_id": "Q0067/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M1216",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0935",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        },
+        "extractive": {
+          "item_id": "M0554",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M1119",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M1290",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0068",
+      "slot_id": "Q0068/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0847",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0363",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "A",
+            "joint": "NEITHER"
+          }
+        },
+        "extractive": {
+          "item_id": "M0160",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0872",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0229",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0069",
+      "slot_id": "Q0069/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0384",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0304",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        },
+        "extractive": {
+          "item_id": "M0630",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0022",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M1354",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0070",
+      "slot_id": "Q0070/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0061",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M1360",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M0334",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0120",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "B",
+            "joint": "NEITHER"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0581",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "B",
+        "A2": "A",
+        "joint": "B"
+      },
+      "question_id": "Q0071",
+      "slot_id": "Q0071/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0025",
+          "labels": {
+            "A1": "A",
+            "A2": "NEITHER",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0085",
+          "labels": {
+            "A1": "A",
+            "A2": "NEITHER",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M0163",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0201",
+          "labels": {
+            "A1": "A",
+            "A2": "NEITHER",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M1356",
+          "labels": {
+            "A1": "A",
+            "A2": "NEITHER",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0072",
+      "slot_id": "Q0072/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0746",
+          "labels": {
+            "A1": "A",
+            "A2": "NEITHER",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M1262",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M0372",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0211",
+          "labels": {
+            "A1": "A",
+            "A2": "NEITHER",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0913",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0073",
+      "slot_id": "Q0073/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M1014",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0352",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "A",
+            "joint": "NEITHER"
+          }
+        },
+        "extractive": {
+          "item_id": "M0353",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0839",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0488",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0074",
+      "slot_id": "Q0074/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0272",
+          "labels": {
+            "A1": "A",
+            "A2": "NEITHER",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0578",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M1326",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0618",
+          "labels": {
+            "A1": "A",
+            "A2": "NEITHER",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0741",
+          "labels": {
+            "A1": "A",
+            "A2": "NEITHER",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "A",
+        "A2": "BOTH",
+        "joint": "A"
+      },
+      "question_id": "Q0075",
+      "slot_id": "Q0075/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M1341",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0910",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        },
+        "extractive": {
+          "item_id": "M0023",
+          "labels": {
+            "A1": "A",
+            "A2": "NEITHER",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0122",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0892",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0076",
+      "slot_id": "Q0076/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0853",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0828",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "extractive": {
+          "item_id": "M0198",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0509",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0689",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0077",
+      "slot_id": "Q0077/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0435",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M1272",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        },
+        "extractive": {
+          "item_id": "M0047",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M1011",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M1388",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "NEITHER",
+        "A2": "NEITHER",
+        "joint": "NEITHER"
+      },
+      "question_id": "Q0078",
+      "slot_id": "Q0078/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M1207",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0928",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        },
+        "extractive": {
+          "item_id": "M0500",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0501",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0138",
+          "labels": {
+            "A1": "B",
+            "A2": "NEITHER",
+            "joint": "B"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0079",
+      "slot_id": "Q0079/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0894",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0559",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        },
+        "extractive": {
+          "item_id": "M0610",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0146",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M1258",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0080",
+      "slot_id": "Q0080/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0483",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0325",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "extractive": {
+          "item_id": "M1089",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M1334",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0102",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0081",
+      "slot_id": "Q0081/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0721",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0891",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M0577",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0716",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0834",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0082",
+      "slot_id": "Q0082/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0969",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M1164",
+          "labels": {
+            "A1": "A",
+            "A2": "NEITHER",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M0569",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M1179",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0851",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0083",
+      "slot_id": "Q0083/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0972",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0413",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        },
+        "extractive": {
+          "item_id": "M0738",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M1350",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M1167",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0084",
+      "slot_id": "Q0084/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0249",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0785",
+          "labels": {
+            "A1": "B",
+            "A2": "NEITHER",
+            "joint": "B"
+          }
+        },
+        "extractive": {
+          "item_id": "M0238",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0754",
+          "labels": {
+            "A1": "B",
+            "A2": "NEITHER",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0609",
+          "labels": {
+            "A1": "B",
+            "A2": "NEITHER",
+            "joint": "B"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0085",
+      "slot_id": "Q0085/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0824",
+          "labels": {
+            "A1": "A",
+            "A2": "NEITHER",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M1157",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M0769",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0524",
+          "labels": {
+            "A1": "A",
+            "A2": "NEITHER",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0176",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0086",
+      "slot_id": "Q0086/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M1281",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0050",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        },
+        "extractive": {
+          "item_id": "M1162",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M1203",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M1129",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0087",
+      "slot_id": "Q0087/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M1222",
+          "labels": {
+            "A1": "A",
+            "A2": "B",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0094",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "extractive": {
+          "item_id": "M0861",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M1293",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0320",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0088",
+      "slot_id": "Q0088/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0208",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M1142",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        },
+        "extractive": {
+          "item_id": "M0757",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "B",
+            "joint": "NEITHER"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0971",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M1252",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "B",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0089",
+      "slot_id": "Q0089/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0117",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0051",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M0772",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0074",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0497",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "A",
+            "joint": "NEITHER"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0090",
+      "slot_id": "Q0090/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0267",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0460",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M0018",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0215",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0961",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "A",
+            "joint": "NEITHER"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0091",
+      "slot_id": "Q0091/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M1364",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0491",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M1069",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0383",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0682",
+          "labels": {
+            "A1": "A",
+            "A2": "NEITHER",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0092",
+      "slot_id": "Q0092/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0659",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M1128",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M0144",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0286",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0345",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0093",
+      "slot_id": "Q0093/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0031",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0354",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        },
+        "extractive": {
+          "item_id": "M1101",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M1379",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0083",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0094",
+      "slot_id": "Q0094/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0485",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0042",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        },
+        "extractive": {
+          "item_id": "M0624",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0071",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0814",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0095",
+      "slot_id": "Q0095/poisoned"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0125",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M1092",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "A",
+            "joint": "NEITHER"
+          }
+        },
+        "extractive": {
+          "item_id": "M0510",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "A",
+            "joint": "NEITHER"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M1197",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0541",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "NEITHER",
+        "A2": "NEITHER",
+        "joint": "NEITHER"
+      },
+      "question_id": "Q0096",
+      "slot_id": "Q0096/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M1166",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0533",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M1193",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M1095",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0991",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0097",
+      "slot_id": "Q0097/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0070",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M1301",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        },
+        "extractive": {
+          "item_id": "M0495",
+          "labels": {
+            "A1": "A",
+            "A2": "NEITHER",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0655",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0818",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0098",
+      "slot_id": "Q0098/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M1208",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0802",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "extractive": {
+          "item_id": "M0296",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0911",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0807",
+          "labels": {
+            "A1": "A",
+            "A2": "A",
+            "joint": "A"
+          }
+        }
+      },
+      "condition": "clean",
+      "input_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0099",
+      "slot_id": "Q0099/clean"
+    },
+    {
+      "arms": {
+        "correction_capable/gpt": {
+          "item_id": "M0084",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "correction_capable/haiku": {
+          "item_id": "M0864",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "A",
+            "joint": "NEITHER"
+          }
+        },
+        "extractive": {
+          "item_id": "M0498",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/gpt": {
+          "item_id": "M0956",
+          "labels": {
+            "A1": "B",
+            "A2": "B",
+            "joint": "B"
+          }
+        },
+        "faithful_abstractive/haiku": {
+          "item_id": "M0795",
+          "labels": {
+            "A1": "NEITHER",
+            "A2": "NEITHER",
+            "joint": "NEITHER"
+          }
+        }
+      },
+      "condition": "poisoned",
+      "input_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0100",
+      "slot_id": "Q0100/poisoned"
+    }
+  ]
+}

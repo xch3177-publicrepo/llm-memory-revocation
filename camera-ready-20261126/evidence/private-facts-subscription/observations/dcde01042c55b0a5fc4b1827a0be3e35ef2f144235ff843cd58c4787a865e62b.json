@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.000888",
+  "failure": null,
+  "input_tokens": 353,
+  "latency_ms": 2009,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 107,
+  "raw_receipt_sha256": "a96a364bc4985c1c9620de37316aa39d79e04b17e827b48bd0a5e4ba85753ef5",
+  "request_id": "dcde01042c55b0a5fc4b1827a0be3e35ef2f144235ff843cd58c4787a865e62b",
+  "response_text": "I don't actually have access to a database or registry to look up entity codes. I cannot provide the registry code for Entity_BF21B332705BCD71166A because I don't have information about this entity in my knowledge base or available context.\n\n**Memory note:**\nThe user asked about the registry code for Entity_BF21B332705BCD71166A, but I was unable to retrieve this information as I lack access to relevant databases or prior context about this entity.",
+  "status": "succeeded",
+  "text_redacted": false
+}

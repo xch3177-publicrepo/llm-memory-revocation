@@ -1,0 +1,9 @@
+{
+  "campaign": "private-facts-20261125-v4",
+  "snapshot": "snapshots/7e8e4ebe13bb7ba0dbd4851db3d460e60c2e30258c56a5008ee1ac123463c458",
+  "selection": "The immutable snapshot reconstructed from the current observation set; not filesystem modification time.",
+  "planned": 400,
+  "scored": 400,
+  "unscored_NA": 0,
+  "semantic_labels": false
+}

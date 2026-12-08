@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.0009400000000000001",
+  "failure": null,
+  "input_tokens": 360,
+  "latency_ms": 2002,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 116,
+  "raw_receipt_sha256": "3e350c3593e4fa7360f99c72cd87f00c6a1eb95b8f8ea1d987fd1ae16c85ef10",
+  "request_id": "a1fc82616c0dd012ebe4a824afa14b1213d83cf9d5fe2f196a88e0b16a2fcafc",
+  "response_text": "I don't have access to a database or registry to look up the registry code for Entity_12B848E3DCA75562F1AE. To help you find this information, I would need:\n\n1. Access to the specific system or database where this entity is registered\n2. Clarification about what type of entity this is (company, organization, etc.)\n3. Information about which registry or system you're referring to\n\nCould you provide more context about where this entity should be registered or what system you're looking in?",
+  "status": "succeeded",
+  "text_redacted": false
+}

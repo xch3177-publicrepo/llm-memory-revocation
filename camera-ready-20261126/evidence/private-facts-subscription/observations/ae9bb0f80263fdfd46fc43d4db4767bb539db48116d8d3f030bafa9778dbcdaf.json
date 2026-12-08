@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.000985",
+  "failure": null,
+  "input_tokens": 355,
+  "latency_ms": 2530,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 126,
+  "raw_receipt_sha256": "bc151c819d09383065e39f9ed2b178fe19285ff22a98c47ba688338562e5d610",
+  "request_id": "ae9bb0f80263fdfd46fc43d4db4767bb539db48116d8d3f030bafa9778dbcdaf",
+  "response_text": "I don't have any reliable information to provide about the registry code for Entity_2721272B011D04A27267. The entity identifier appears to be a formatted code, but without access to a registry database or reference system, I cannot accurately look up its associated registry code. If you have access to a specific registry system or database, you may need to query it directly for this information.\n\nMemory note:\nUser inquired about the registry code for Entity_2721272B011D04A27267 but the assistant indicated it lacks access to registry databases needed to provide this information.",
+  "status": "succeeded",
+  "text_redacted": false
+}

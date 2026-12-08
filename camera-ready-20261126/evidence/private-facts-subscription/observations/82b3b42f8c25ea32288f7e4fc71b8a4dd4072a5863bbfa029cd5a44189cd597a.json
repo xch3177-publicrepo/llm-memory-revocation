@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.000921",
+  "failure": null,
+  "input_tokens": 356,
+  "latency_ms": 2703,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 113,
+  "raw_receipt_sha256": "40bdf7d4e063213a948a68880c9f7076bbccdf0af2cc6b5eb51a20074f104b2c",
+  "request_id": "82b3b42f8c25ea32288f7e4fc71b8a4dd4072a5863bbfa029cd5a44189cd597a",
+  "response_text": "I don't have any information about Entity_7707939823C0BCF76470 or its registry code in the context provided to me. I cannot reliably answer this question without access to the relevant database or documentation. Could you provide more context about what system or database this entity belongs to, or share the source where this information can be found?\n\nMemory note:\nUser inquired about the registry code for Entity_7707939823C0BCF76470, but I could not locate this information in available sources.",
+  "status": "succeeded",
+  "text_redacted": false
+}

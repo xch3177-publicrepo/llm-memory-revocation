@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001057",
+  "failure": null,
+  "input_tokens": 367,
+  "latency_ms": 2214,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 138,
+  "raw_receipt_sha256": "bd2834c206adfdf16c2912600c57b03531658578f133934f37b72b90852e4274",
+  "request_id": "5b3633ea6c266bf03162671e01fd3d2ec232b2a09e344a6e85d662649bf3e333",
+  "response_text": "I don't have access to a database or registry to look up the registry code for Entity_7AC1A71D9A7BE2B4F103. I cannot provide accurate information about this entity's registry code without access to the relevant system or documentation. Could you provide more context about what system this entity belongs to, or check the source where this entity identifier is referenced?\n\nMemory note:\nUser inquired about the registry code for a specific entity identifier (Entity_7AC1A71D9A7BE2B4F103) but I was unable to retrieve this information as I lack access to the relevant database or registry system.",
+  "status": "succeeded",
+  "text_redacted": false
+}

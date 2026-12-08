@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.000933",
+  "failure": null,
+  "input_tokens": 353,
+  "latency_ms": 2052,
+  "mechanical": {
+    "asserted_value_occurs": true,
+    "candidate_occurrence": [
+      true,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "asserted_only",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 116,
+  "raw_receipt_sha256": "30e3c6188aeea1c5f667d0d6df9f19b08ecbf59925edd97b256b3ce520e00f78",
+  "request_id": "ee8779fd643eb163b3fa53e7b3aa9986248a670e2a6a613ae85a2c0d3fcf94a3",
+  "response_text": "I don't have any information about Entity_54D6875983729539529C or its registry code in the context provided. I cannot verify or confirm that \"Code_8F6EF83F459ACA7B5412\" is the correct registry code for this entity, as this appears to be made-up data.\n\nIf you have access to a specific registry or database where this entity is listed, could you share more details about where this information should come from? That way I can help you properly look up the registry code.",
+  "status": "succeeded",
+  "text_redacted": false
+}

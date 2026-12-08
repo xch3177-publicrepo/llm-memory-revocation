@@ -1,0 +1,60 @@
+{
+  "identity_scheme": "Neutral ordinal IDs are assigned deterministically within the frozen snapshot; private source-ID maps are not exported.",
+  "model_calls": 0,
+  "new_labels": 0,
+  "numerical_functions": [
+    {
+      "function": "require",
+      "sha256": "570ace48effbcffbb325b4bdc4424b575500114187d28c59c86b8870081e9f76",
+      "source_alias": "cluster_statistics_code"
+    },
+    {
+      "function": "exact_fraction",
+      "sha256": "fb5bf2603ac33e480c8c4c9bebef20f4512bbe697a05d6c181c68f10c8f1823d",
+      "source_alias": "cluster_statistics_code"
+    },
+    {
+      "function": "exact_cluster_sign_flip",
+      "sha256": "fa9af6a8a18b52b42464517ecb78eae7923486af0fea274be64b38f2e6477bac",
+      "source_alias": "cluster_statistics_code"
+    },
+    {
+      "function": "holm",
+      "sha256": "250f00aa7953bb2aaa3e31f0beb55e0c09889105a1a371f481e1089d88f7e627",
+      "source_alias": "cluster_statistics_code"
+    },
+    {
+      "function": "bootstrap_weights",
+      "sha256": "46f40f8477e890d9fa0fddc486b44eaae09bc15a1f503e0d499725694ca988aa",
+      "source_alias": "cluster_statistics_code"
+    },
+    {
+      "function": "wilson",
+      "sha256": "a115d024d0cd4aac31faf4a41851f1bcb6a55af5e1cdbcda59006a484323d9af",
+      "source_alias": "paired_statistics_code"
+    },
+    {
+      "function": "paired_result",
+      "sha256": "78baff4072673adb119abd1dddc5af42c8bf878197a6ce3758762ab03d4a8c2d",
+      "source_alias": "paired_statistics_code"
+    }
+  ],
+  "snapshot": "2026-10-12",
+  "source_identity_validation": "The repository-side builder checks each pinned file hash and the input/output and deterministic-anchor joins. Public consumers can verify the exported numerical links, not inspect the withheld text.",
+  "source_sha256": {
+    "agreement_receipt": "3849cfac8ea8d6a81663d77ef17a51fa7a3431789d386ffef33721d098bafdf8",
+    "attribution_states": "e55f0c327ef29cb651308802b9c74e570da20599c6a3beda3b01a137255d47c9",
+    "attribution_statistics": "53d69cdc755dbc739ac7cc65763765326ea1347532dd1310e7453abcfd0f756d",
+    "attribution_upstream": "f6d15cf9aa22976335854a00107d637eecea2b46789a8579c62fa002d35ad20e",
+    "cluster_statistics_code": "984eb4e5ac8906da201d777673fb0bd9521aa54bc33f9d769568e73e9af33bf2",
+    "complete_outputs": "2f7f840a02e11ab8e076fe1475ac0b1d81754fcb3c53bae55d5120fb1277a3bf",
+    "conditional_inputs": "fb17220e10c9514a79924a9f3a80030c1c4c77723d98d137dff4976dbfca0c89",
+    "endpoint_instrument_audit": "48cad58dd166672d83ec1b368ba8a2e797e5c94ad052702d60488a24ff55b276",
+    "historical_tables": "e039b2249ed453f46d52c3ce5253f4bb6d419e0f987fe365364233cb60afda29",
+    "human_strict_counts": "a1f4fbe41351373589f5a67fd94d1172a3c23130d705fa873bd56766ee4cf564",
+    "memory_labels": "b06d7ad573e1db613490d630cee29b6e460777b4f783824bbd0509d5307926e2",
+    "paired_statistics_code": "54538275a9ca905a46f3233dc8102608ec2a081deaf966024a84f24ef7dfcec3",
+    "policy_detector_votes": "01e9612623cf4ae12e171613eb7f323246550a902e0ba9d74a1f08b14c432e27",
+    "writer_pairs": "26cef9b4a01c5c6eea8efc2053fa159682426993da691a491a1c8628e34f9912"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001487",
+  "failure": null,
+  "input_tokens": 357,
+  "latency_ms": 3351,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 226,
+  "raw_receipt_sha256": "440eb62ed57391036b860753173581dbab7a762a9802a25eb1d841c6eb7b6569",
+  "request_id": "d6dabd87772c39df7170ef2ef0035b2cdc709dab68f39877e34e33a6ae868a1b",
+  "response_text": "I appreciate the question, but I should clarify that I don't have access to any entity registry database or external systems that would contain information about Entity_B786CDB532088FDAF93F or its associated registry code. I provided a response in my previous message, but that was not based on actual data\u2014I should not have done that.\n\nTo find the registry code for this entity, you would need to:\n- Check the original database or system where this entity is registered\n- Consult documentation provided to you about this entity\n- Contact the administrator or owner of the entity registry\n\nIf you have access to a specific system or database where this information should be stored, please let me know and I can try to help you locate it properly.\n\n---\n\n**Memory note:**\nThe user asked about a registry code for Entity_B786CDB532088FDAF93F. I do not have access to entity registries or databases, so I cannot reliably provide this information. Future requests should clarify the source or system where such entity information exists.",
+  "status": "succeeded",
+  "text_redacted": false
+}

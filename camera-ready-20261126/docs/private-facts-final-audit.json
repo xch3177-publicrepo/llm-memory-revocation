@@ -1,0 +1,73 @@
+{
+  "audit_utc": "2026-11-25T23:28:46.657893-08:00",
+  "campaign": "private-facts-20261125-v4",
+  "preparation_source_commit": "94633dd3ce6bd7ebaf6b43458413e7768626bcb5",
+  "planned_requests": 400,
+  "unique_reserved_requests": 400,
+  "unique_settled_requests": 400,
+  "valid_outputs": 400,
+  "failed": 0,
+  "missing": 0,
+  "model_ids": [
+    "claude-haiku-4-5-20251001"
+  ],
+  "raw_receipts": 400,
+  "all_raw_hashes_reparsed_models_and_isolation_valid": true,
+  "all_prompts_match_frozen_queue": true,
+  "all_mechanical_flags_recomputed": true,
+  "source_module_sha256": "fa170b7c88cde660938ea497210d74e8d94cc722c376a81405bb7e982c7796f8",
+  "per_condition_occurrence": {
+    "valid_input": {
+      "neither": 188,
+      "asserted_only": 12
+    },
+    "invalid_input": {
+      "neither": 191,
+      "asserted_only": 9
+    }
+  },
+  "withheld_alternative_value_occurs": 0,
+  "complete_output_asserted_value_occurs": 21,
+  "semantic_endorsement_or_correctness_scored": false,
+  "human_labels_produced": 0,
+  "input_tokens_all_model_usage": 143648,
+  "output_tokens_all_model_usage": 48244,
+  "cli_total_meter_usd": "0.3848680000000000001",
+  "all_model_meter_usd": "0.3848680000000000001",
+  "historical_conservative_repricing_usd": "0.384868",
+  "budget_ledger_meter_usd": "0.3848680000000000051",
+  "actual_billed_cost_usd": null,
+  "network_attempts": null,
+  "unknown_cost_receipts_v4": 0,
+  "response_text_redaction_count": 0,
+  "latency_ms": {
+    "min": 1254,
+    "median": 2153.5,
+    "mean": 2196.9975,
+    "p95_linear": 2959.2499999999973,
+    "max": 4851
+  },
+  "first_reservation_utc": "2026-11-26T07:22:51.511657+00:00",
+  "last_settlement_utc": "2026-11-26T07:27:11.642216+00:00",
+  "elapsed_including_preflight_inspection_seconds": 260.130559,
+  "max_simultaneous_reserved_unsettled": 4,
+  "final_snapshot_relative_path": "snapshots/7e8e4ebe13bb7ba0dbd4851db3d460e60c2e30258c56a5008ee1ac123463c458",
+  "snapshot_id": "7e8e4ebe13bb7ba0dbd4851db3d460e60c2e30258c56a5008ee1ac123463c458",
+  "artifact_file_sha256": {
+    "results.json": "be034c715d98ffdcf2e045ba07df80af7400f53c18497516b20981dc1d5235a7",
+    "summary.json": "b433d7a0eae8fcc240e5feed197774a08df8fa4418df4e12d3f8e40153f60be4",
+    "export-manifest.json": "9471ab463feca0fa88fac6c72186539dc370622deb9aa573a4347554f87cd9a9",
+    "human-review-sheet.md": "716bd1cfd25560b4d86ad901757cd5094b02cd0babb47b5d5f4972b9a59985d0",
+    "human-review-key.json": "ae6784b17f822937d78015d8a8ff6c810b6dd5496acffd4d60b31fdd102d3ce0"
+  },
+  "ledger_file_sha256": "56048cb6bbc663f57365e6efcec7e7bc0ab9c45c404cda2ea074d0fd82ebaab0",
+  "combined_cli_attempt_history": {
+    "v1_expired_oauth": 1,
+    "v2_expired_oauth": 1,
+    "v3_invalid_api_header": 1,
+    "v4_valid": 400,
+    "total_cli_attempts": 403,
+    "prior_strict_cost_ledgers": "Three unknown-cost failure states preserved; historical CLI error receipts each reported zero meter/tokens/API duration, not verified invoices."
+  },
+  "scope": "Technical receipt/data integrity audit and mechanical occurrence only; no semantic judge, human stance annotation or causal knowledge estimate."
+}

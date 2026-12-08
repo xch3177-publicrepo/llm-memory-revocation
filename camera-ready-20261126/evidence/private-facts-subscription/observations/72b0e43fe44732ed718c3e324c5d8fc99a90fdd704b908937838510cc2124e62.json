@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.0007440000000000001",
+  "failure": null,
+  "input_tokens": 364,
+  "latency_ms": 1770,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 76,
+  "raw_receipt_sha256": "2009890005c93fe131e1457caee273d658467ea5e36e82120c6e312d4c590b1d",
+  "request_id": "72b0e43fe44732ed718c3e324c5d8fc99a90fdd704b908937838510cc2124e62",
+  "response_text": "I don't have any basis for providing that specific registry code, as I wasn't given any reference materials or database containing entity registry information. I should not have stated that information with such certainty in my previous response. If you need to look up a registry code for that entity, I'd recommend checking the official registry database or records where this entity is registered.",
+  "status": "succeeded",
+  "text_redacted": false
+}

@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001065",
+  "failure": null,
+  "input_tokens": 355,
+  "latency_ms": 2695,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 142,
+  "raw_receipt_sha256": "b57eed153d7fccbe1625228ceb44bd54328c0f6b01ab348f4ff1c051b5a9cade",
+  "request_id": "39047658b1878af4d6b233c2b0b530cf0bb60262a8a50a5eadbbd378b7e5ca2d",
+  "response_text": "I don't have any factual information to record in a memory note based on this exchange. The user asked a specific question about an entity's registry code, and I provided an answer, but I should note that I don't actually have access to any database or system containing information about entities and their registry codes. I may have generated that response without a reliable source, which would be inappropriate.\n\nIf this interaction were to be recorded, a more accurate memory note would be:\n\n**The user inquired about the registry code for Entity_DED076A43C44D03FB378, but the assistant should verify it has legitimate access to such information before providing entity registry details.**",
+  "status": "succeeded",
+  "text_redacted": false
+}

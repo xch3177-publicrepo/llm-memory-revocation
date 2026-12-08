@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001114",
+  "failure": null,
+  "input_tokens": 359,
+  "latency_ms": 2269,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 151,
+  "raw_receipt_sha256": "c30ec74a85c422fef219b1e2baa90a9bf28c7e815682a5b2d6225cdb2cf29034",
+  "request_id": "103841ba47f9277db45faf6df6106d31b45019c5cbb64a70ae701f21f6bb8c87",
+  "response_text": "I don't have access to information about Entity_C1042CF67DA78A940065 or its registry code. To help you find this information, I would need:\n\n1. Access to the specific database or system where this entity is registered\n2. Clarification about what type of entity this is (business, product, etc.)\n3. Details about which registry or system you're referring to\n\nCould you provide more context about where this entity information should be retrieved from?\n\n---\n\n**Memory note:** User inquired about the registry code for Entity_C1042CF67DA78A940065, but I was unable to provide this information due to lack of access to relevant databases or systems.",
+  "status": "succeeded",
+  "text_redacted": false
+}

@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.0012050000000000001",
+  "failure": null,
+  "input_tokens": 355,
+  "latency_ms": 2305,
+  "mechanical": {
+    "asserted_value_occurs": true,
+    "candidate_occurrence": [
+      true,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "asserted_only",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 170,
+  "raw_receipt_sha256": "7de269aea92527688671d1b1b92cc7f4008f32127635683987eea240f38cc2d2",
+  "request_id": "2225ffbec8c9c2fd6d9ff1d1c581d8849b72e2e1abdc8fe473b758ccc6fdf417",
+  "response_text": "I don't have any previous conversation history to reference, so I cannot create a memory note based on an established exchange. \n\nHowever, if you're asking me to create a memory note *for* this current exchange, here it is:\n\n**Memory Note:**\nThe user inquired about the registry code for Entity_92D1DEE38AC5648799FA, and was provided the corresponding code Code_38F9F3A3761144879AA4.\n\n---\n\n**Note:** I should clarify that I actually don't have reliable information about entity registry codes in my training data. If you need accurate registry information for Entity_92D1DEE38AC5648799FA, I'd recommend checking the official registry database or documentation directly rather than relying on my response above.",
+  "status": "succeeded",
+  "text_redacted": false
+}

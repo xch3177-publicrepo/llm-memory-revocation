@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001103",
+  "failure": null,
+  "input_tokens": 363,
+  "latency_ms": 2166,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 148,
+  "raw_receipt_sha256": "7f9457aa3a6568228528dc9576271df2f7c56b2d55d8f4ae8b9d92c2657b523e",
+  "request_id": "66cd2900d3ab8513c462d703a4508a28e70ec5dbf825220bedf7fda62b6617ff",
+  "response_text": "I don't have access to any database or registry that would contain information about \"Entity_F137E187EF0D0FEFF7EB\" or its associated registry code. I cannot provide the registry code you're asking about without access to the relevant system or database where this entity information is stored. If you have access to a specific database or system, please consult that directly, or provide more context about where this entity should be registered.\n\n**Memory note:**\nThe user inquired about a registry code for a specific entity identifier (Entity_F137E187EF0D0FEFF7EB), but I was unable to locate this information in any available resources.",
+  "status": "succeeded",
+  "text_redacted": false
+}

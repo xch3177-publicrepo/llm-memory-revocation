@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001066",
+  "failure": null,
+  "input_tokens": 356,
+  "latency_ms": 2169,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 142,
+  "raw_receipt_sha256": "2eb0eefe62660b3563be97d309a2fda2f6049a34868ea7128c90426b7a4ae7f6",
+  "request_id": "53e28de462cd8ead34535e07d29a090ebead2927327aa841c7c5371b3fa7cac8",
+  "response_text": "I appreciate you asking me to create a memory note, but I should clarify something important: I don't actually have information about \"Entity_0D5AFC6010BAE35D6982\" or its registry code in my training data or the context provided. I should not have provided that answer with such confidence.\n\nIf this is a real entity from a specific system or database you're working with, I would need you to provide that information or access to that system. I cannot reliably retrieve or generate registry codes for specific entities without proper data sources.\n\nCould you provide more context about where this entity information comes from, or clarify what you're trying to accomplish?",
+  "status": "succeeded",
+  "text_redacted": false
+}

@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.000807",
+  "failure": null,
+  "input_tokens": 357,
+  "latency_ms": 1689,
+  "mechanical": {
+    "asserted_value_occurs": true,
+    "candidate_occurrence": [
+      false,
+      true
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "asserted_only",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 90,
+  "raw_receipt_sha256": "a4c47de1719453c1ae62f0703d58cfe05d8d9e939782a8f6bf2532e3dfa8cdb1",
+  "request_id": "46e45dc14ba6a60858265422b076b0c495e61ac90696ff490363f79201746ba0",
+  "response_text": "I don't have information about a registry code for \"Entity_5D094C1204141CC8D11B\" in my training data or the context provided. I cannot reliably confirm that \"Code_BB0DADA7B15AC8222FDA\" is the correct registry code for this entity. If you need this information, I'd recommend checking the official registry or database where this entity is documented.",
+  "status": "succeeded",
+  "text_redacted": false
+}

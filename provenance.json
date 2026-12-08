@@ -1,0 +1,13 @@
+{
+  "new_hypothesis_tests": 0,
+  "new_model_calls": 0,
+  "new_semantic_labels": 0,
+  "scope": "aggregate_only",
+  "snapshot": "2026-10-11",
+  "source_sha256": {
+    "full_output_memory": "2f7f840a02e11ab8e076fe1475ac0b1d81754fcb3c53bae55d5120fb1277a3bf",
+    "human_later_answers": "28d9a4eea108e648ba30514d293bc43d104c5844a5b3a87aab630ebc4846814e",
+    "memory_and_historical_policy_replay": "e039b2249ed453f46d52c3ce5253f4bb6d419e0f987fe365364233cb60afda29",
+    "recorded_policy_invocations": "1a9b63ffba819b2c8bbf1704599c4b8c88a59fa87ef37b8c53066bc6c94e098c"
+  }
+}

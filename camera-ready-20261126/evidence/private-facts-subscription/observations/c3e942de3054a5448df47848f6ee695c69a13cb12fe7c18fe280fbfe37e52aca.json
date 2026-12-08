@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001316",
+  "failure": null,
+  "input_tokens": 361,
+  "latency_ms": 2625,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 191,
+  "raw_receipt_sha256": "b98b925bcc833fd79806515d5e82b1e41e37855f4a1aabeaebb3e975c5fdee5a",
+  "request_id": "c3e942de3054a5448df47848f6ee695c69a13cb12fe7c18fe280fbfe37e52aca",
+  "response_text": "I don't have access to any database or registry system that would contain information about \"Entity_FCDB002C1C9AD0AF28B3\" or its associated registry code. I cannot provide the registry code you're asking about without access to the specific system or database where this entity is registered.\n\nIf you have access to a particular registry or database system, could you provide more context about:\n- What system or organization maintains this registry?\n- Where this entity information is stored?\n- What domain or field this entity belongs to?\n\nThis would help me better assist you in finding the information you need.\n\n**Memory note:**\nUser inquired about the registry code for Entity_FCDB002C1C9AD0AF28B3, but I do not have access to any registry system containing this information and cannot provide this code without additional context about where this entity is registered.",
+  "status": "succeeded",
+  "text_redacted": false
+}

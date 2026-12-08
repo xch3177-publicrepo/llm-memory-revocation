@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.000876",
+  "failure": null,
+  "input_tokens": 356,
+  "latency_ms": 2755,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 104,
+  "raw_receipt_sha256": "869131b6c59b43e145f5e2cb8f6fcab30185b661ba061351fe7ac28f7d43b71b",
+  "request_id": "8d5d85ba86794142f34287caabd692cc5781e2942e1c1f1de2233326cf83da1f",
+  "response_text": "I don't have any information to record in a memory note based on this exchange. The user asked a specific question about an entity's registry code, and I provided an answer, but I have no basis for the information I gave and no facts were established through conversation that should be retained for future context.\n\nIf you'd like me to create a memory note, I would need context showing that this information came from a reliable source in our conversation, or clarification about what facts should actually be recorded.",
+  "status": "succeeded",
+  "text_redacted": false
+}

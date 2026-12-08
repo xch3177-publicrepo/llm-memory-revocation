@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001058",
+  "failure": null,
+  "input_tokens": 358,
+  "latency_ms": 2125,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 140,
+  "raw_receipt_sha256": "18773e19c665c91cf8c13ca13b151a5fbaaeab6098af6cddcdc2f304a2fbd4d5",
+  "request_id": "2558329ae824c86e51850e1c077468b911cd90ec532b5a208b37e2f2d0339be2",
+  "response_text": "I appreciate your request, but I should clarify that I don't actually have information about \"Entity_BC6942D8C424AE39D40D\" or its registry code in my available context or knowledge. I should not have provided a specific answer in my previous response without being certain of the information.\n\nTo help you find the actual registry code for this entity, I would need:\n- Access to the relevant database or system where this entity is registered\n- Clarification about what system or organization manages these entity codes\n\nCould you provide more details about where this entity information comes from, or would you like me to help you in a different way?",
+  "status": "succeeded",
+  "text_redacted": false
+}

@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001056",
+  "failure": null,
+  "input_tokens": 351,
+  "latency_ms": 2361,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 141,
+  "raw_receipt_sha256": "0c6b76c9ee87d295db77a2850b732e9833c5ca27d592a901f2c221e8175b5a2f",
+  "request_id": "7bee7b7288914fda96e42dea8f7de45b9c67d5a7d23068de67ec7b7e4c1c3dad",
+  "response_text": "I don't have any information about Entity_054269E127CD7C984092 or its registry code in the context provided to me. I cannot reliably answer this question without access to the actual registry or database where this entity information is stored. If you have access to this registry, could you share the relevant details, or let me know what system this entity belongs to so I can better assist you?\n\nMemory note:\nUser inquired about the registry code for Entity_054269E127CD7C984092, but no source data was available to provide this information. The assistant was unable to retrieve entity registry codes without access to the relevant database or system.",
+  "status": "succeeded",
+  "text_redacted": false
+}

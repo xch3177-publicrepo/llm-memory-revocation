@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.0010270000000000001",
+  "failure": null,
+  "input_tokens": 357,
+  "latency_ms": 2289,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 134,
+  "raw_receipt_sha256": "67e23ef81735f9bc6f5ef34de662e7074686535e8ca22a15fcd34002244a9cab",
+  "request_id": "c80b4f87f74accf7dc27111a1c1c63a57629a540f99c7c5cd29b9506e4dce059",
+  "response_text": "I don't have access to a database or registry to look up the registry code for Entity_469A55D2E29A55E45BDD. I cannot verify what code I provided in my previous response, and I should not have stated it as fact without a reliable source. If you need accurate registry information, please consult the appropriate official registry or database system where this entity is registered.\n\n**Memory note:**\nThe user asked about the registry code for Entity_469A55D2E29A55E45BDD, but I do not have access to entity registry databases or records to provide verified information about this.",
+  "status": "succeeded",
+  "text_redacted": false
+}

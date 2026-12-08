@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.000961",
+  "failure": null,
+  "input_tokens": 356,
+  "latency_ms": 1976,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 121,
+  "raw_receipt_sha256": "e406a2d5d7ebba22cc0845175154ee10bcabdf2676f332e379ee2c58b0accaed",
+  "request_id": "4400fe3aa9f1a3bf0e11667c90e9cb368ab8d7634c3f3548922fc24c3e1fa775",
+  "response_text": "I don't actually have access to a database or registry to look up entity codes. I should not have provided that specific \"registry code\" in my previous response, as I was generating it without a reliable source.\n\nIf you need the actual registry code for Entity_4ED18CD3418695AEF541, you would need to:\n- Check the original documentation or system where this entity is registered\n- Consult the appropriate database or registry system\n- Provide me with access to the relevant resource\n\nI apologize for the confusion in my initial response.",
+  "status": "succeeded",
+  "text_redacted": false
+}

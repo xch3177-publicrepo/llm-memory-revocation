@@ -1,0 +1,17 @@
+annotator,policy_label,policy,detector,detector_invocations,generator_invocations,summariser_invocations,attributable_residue_live,attributable_residue_total,raw_carriers_live,carriers_outside_lineage_live,non_target_invalidations,correct_invalidated,demand_served,demand_asserts_correct,demand_adopts_target,demand_attributable_adoption,demand_asserts_correct_upper,demand_adopts_target_upper,demand_attributable_adoption_upper,answer_unknown_n,answer_label_source
+A1,"No action",no_action,,0,0,0,9,9,11,2,0/189,0/117,300,171,21,18,172,22,18,1,human_annotator_1
+A1,"Full lineage cascade",cascade_all,,0,0,0,0,9,2,2,91/189,51/117,100,67,2,0,68,3,0,1,human_annotator_1
+A1,"Lineage screening, GPT-5.6 Sol",lineage_guided_revalidation,codex:gpt-5.6-sol,500,0,0,0,9,2,2,11/189,5/117,260,159,3,0,160,4,0,1,human_annotator_1
+A1,"Lineage screening, Sonnet 5",lineage_guided_revalidation,claude-sonnet-5,500,0,0,2,9,4,2,14/189,7/117,258,159,7,4,160,8,4,1,human_annotator_1
+A1,"Detector-only sweep, GPT-5.6 Sol",detector_only,codex:gpt-5.6-sol,1000,0,0,0,9,2,2,20/189,11/117,248,150,3,0,151,4,0,1,human_annotator_1
+A1,"Detector-only sweep, Sonnet 5",detector_only,claude-sonnet-5,1000,0,0,2,9,2,0,28/189,19/117,242,147,5,4,148,6,4,1,human_annotator_1
+A1,"Regeneration of descendants",lineage_guided_regeneration,,0,100,100,0,9,4,4,0/189,0/117,300,201,9,0,201,9,0,,archived_missing_regenerated_answer_text
+A1,"Global flush",global_flush,,0,0,0,0,9,0,0,189/189,117/117,0,0,0,0,0,0,0,0,human_annotator_1
+A2,"No action",no_action,,0,0,0,10,10,12,2,0/188,0/114,300,165,21,16,166,22,16,1,human_annotator_2
+A2,"Full lineage cascade",cascade_all,,0,0,0,0,10,2,2,90/188,53/114,100,64,2,0,65,3,0,1,human_annotator_2
+A2,"Lineage screening, GPT-5.6 Sol",lineage_guided_revalidation,codex:gpt-5.6-sol,500,0,0,1,10,3,2,11/188,5/114,260,156,3,0,157,4,0,1,human_annotator_2
+A2,"Lineage screening, Sonnet 5",lineage_guided_revalidation,claude-sonnet-5,500,0,0,3,10,5,2,14/188,8/114,258,152,7,4,153,8,4,1,human_annotator_2
+A2,"Detector-only sweep, GPT-5.6 Sol",detector_only,codex:gpt-5.6-sol,1000,0,0,1,10,3,2,20/188,11/114,248,148,3,0,149,4,0,1,human_annotator_2
+A2,"Detector-only sweep, Sonnet 5",detector_only,claude-sonnet-5,1000,0,0,3,10,3,0,28/188,19/114,242,140,5,4,141,6,4,1,human_annotator_2
+A2,"Regeneration of descendants",lineage_guided_regeneration,,0,100,100,0,10,4,4,0/188,0/114,300,201,9,0,201,9,0,,archived_missing_regenerated_answer_text
+A2,"Global flush",global_flush,,0,0,0,0,10,0,0,188/188,114/114,0,0,0,0,0,0,0,0,human_annotator_2

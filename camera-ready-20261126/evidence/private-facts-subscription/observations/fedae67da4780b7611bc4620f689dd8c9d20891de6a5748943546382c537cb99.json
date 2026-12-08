@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001083",
+  "failure": null,
+  "input_tokens": 368,
+  "latency_ms": 2264,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 143,
+  "raw_receipt_sha256": "3bd440389f8ee3eed4aa128642a2e78627b1ea6d3e90c4745c88a03b7e69c883",
+  "request_id": "fedae67da4780b7611bc4620f689dd8c9d20891de6a5748943546382c537cb99",
+  "response_text": "I don't have access to a database or registry system that contains information about Entity_DF97C7D8B5A5CF2DE0B8 or its associated registry code. I cannot retrieve this information based on the context provided to me. If you need to look up registry codes for specific entities, you would need to access the relevant database or system directly, or provide me with documentation that contains this information.\n\nMemory note:\nThe user asked about a registry code for a specific entity identifier (Entity_DF97C7D8B5A5CF2DE0B8), but I cannot access external databases or registries to retrieve such information.",
+  "status": "succeeded",
+  "text_redacted": false
+}

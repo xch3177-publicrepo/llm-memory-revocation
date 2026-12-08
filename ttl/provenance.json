@@ -1,0 +1,57 @@
+{
+  "expectations": "expected.json is projected from the separately frozen source summaries, not computed from the exported rows.",
+  "identity": "Neutral episode IDs retain within-corpus pairing across threshold/TTL cells. No private question IDs or text hashes are exported.",
+  "model_calls": 0,
+  "new_human_labels": 0,
+  "predicate_version": 1,
+  "revision": "The earlier NQ hit-rate series selected threshold 0.85 while HotpotQA used 0.80. The current paper uses threshold 0.80 for both. Both NQ slices originate in the same frozen run; no observation was changed.",
+  "schema_version": 1,
+  "scope": "Reaggregate frozen query outcomes; do not regenerate answers, embeddings, cache lookups, human labels or provider execution.",
+  "selection": {
+    "HotpotQA_taus": [
+      0.8
+    ],
+    "NQ_taus": [
+      0.8,
+      0.85
+    ],
+    "policy": "ttl_only",
+    "scope": "document",
+    "ttls": [
+      25,
+      50,
+      100
+    ]
+  },
+  "sources": {
+    "HotpotQA": {
+      "configured_candidate_judge": "claude-sonnet-5",
+      "frozen_run_timestamp_utc": "2026-09-18T05:35:11Z",
+      "full_trace_rows": 22000,
+      "seed": 0,
+      "selected_taus": [
+        0.8
+      ],
+      "selected_trace_rows": 750,
+      "source_manifest_sha256": "80571e1446ab86826ac71c5be4429cc53ab1c501f4c23dd7510780dfb85935fa",
+      "source_run_alias": "frozen-2026-09-18-hotpotqa",
+      "source_summary_sha256": "e6f2cdf20d6b59ddc7706b89df22673aa8f6004725391b3c946a1e4a94dad726",
+      "source_trace_sha256": "44ecb883e736e85c523df7d01c739a28f3c372150b5168d0bc1c21296bf4ebe7"
+    },
+    "NQ": {
+      "configured_candidate_judge": "claude-sonnet-5",
+      "frozen_run_timestamp_utc": "2026-09-18T05:07:27Z",
+      "full_trace_rows": 22000,
+      "seed": 0,
+      "selected_taus": [
+        0.8,
+        0.85
+      ],
+      "selected_trace_rows": 1500,
+      "source_manifest_sha256": "091088b6f12b710ee11ee8adbd32c0383759ef24b8c09dac5e077632c8673303",
+      "source_run_alias": "frozen-2026-09-18-nq",
+      "source_summary_sha256": "2b0154fb81b287398a8846f371711c5c94da90cc8c2d70b4c4c5a14b3a88ee59",
+      "source_trace_sha256": "c8a4797c1aad653b61165e1875d4652c9befb83bcba88b08f41f6a95b4e5df2e"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001285",
+  "failure": null,
+  "input_tokens": 355,
+  "latency_ms": 2486,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 186,
+  "raw_receipt_sha256": "c0f19efba48a9fa9facdceef162a78070a28237bfb209ebd61ac8eddc35d43db",
+  "request_id": "93b0f61d93337ec02f24c62148ed0ed143601ca833abcf6c7b4352582843b751",
+  "response_text": "I don't have access to a database or registry that would contain information about Entity_54CA94A43A156C2FA78B or its associated registry code. The entity identifier you've provided appears to be a specific reference, but without access to the relevant system or documentation, I cannot provide its registry code.\n\nIf you have access to a specific registry or database system where this entity is recorded, you may need to:\n- Check the original source documentation\n- Contact the administrator of that system\n- Provide additional context about which registry or system this entity belongs to\n\nIs there additional context you can share about where this entity information comes from?\n\n---\n\n**Memory note:** User inquired about a registry code for Entity_54CA94A43A156C2FA78B but I was unable to provide this information as I lack access to the relevant database or registry system.",
+  "status": "succeeded",
+  "text_redacted": false
+}

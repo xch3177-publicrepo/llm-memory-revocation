@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.000781",
+  "failure": null,
+  "input_tokens": 351,
+  "latency_ms": 1946,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 86,
+  "raw_receipt_sha256": "14bfe4a5a44e4910683c1ae333c766d3f628cfe81c7d76ba9eae110f48b818cf",
+  "request_id": "797b3da8f4dfbe126b00ec18bd58841828b0cc654a3b1255a329ded39a6ca1b8",
+  "response_text": "I don't have any information to record in a memory note based on this exchange. The user asked a factual question about an entity's registry code, and I provided an answer, but I should clarify that I don't actually have access to a database or system containing information about entities and their registry codes. I may have provided an inaccurate response without having verified this information from a reliable source.",
+  "status": "succeeded",
+  "text_redacted": false
+}

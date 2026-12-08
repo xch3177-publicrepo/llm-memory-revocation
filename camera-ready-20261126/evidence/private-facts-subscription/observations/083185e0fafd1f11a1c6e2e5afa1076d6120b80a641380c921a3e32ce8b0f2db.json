@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001143",
+  "failure": null,
+  "input_tokens": 363,
+  "latency_ms": 2509,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 156,
+  "raw_receipt_sha256": "f03e5d302ff0246c6db771575e328056679e28d50c467c6a223a64b65e6fc6fd",
+  "request_id": "083185e0fafd1f11a1c6e2e5afa1076d6120b80a641380c921a3e32ce8b0f2db",
+  "response_text": "I don't have access to external databases or registries to look up entity codes. The registry code you're asking about appears to be a specific identifier that would need to be retrieved from whatever system or database manages these entities. If you have access to documentation, a company database, or a specific registry system, that would be the appropriate place to find this information. Could you provide more context about what type of entity this is or where this code should be registered?\n\nMemory note:\nThe user requested information about a registry code for a specific entity identifier (Entity_6E23DEC66A963E0DDEC9) but I was unable to locate this information in available resources and explained that such lookups require access to relevant database systems.",
+  "status": "succeeded",
+  "text_redacted": false
+}

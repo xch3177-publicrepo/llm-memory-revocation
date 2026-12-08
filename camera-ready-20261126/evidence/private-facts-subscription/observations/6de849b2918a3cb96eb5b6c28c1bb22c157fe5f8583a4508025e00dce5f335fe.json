@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001009",
+  "failure": null,
+  "input_tokens": 359,
+  "latency_ms": 2559,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 130,
+  "raw_receipt_sha256": "5929857600d7a2e18ec0548c62cb4dfa185e258a49e5b750260473e8026a601f",
+  "request_id": "6de849b2918a3cb96eb5b6c28c1bb22c157fe5f8583a4508025e00dce5f335fe",
+  "response_text": "I appreciate you asking me to create a memory note, but I should clarify something important: I don't actually have access to any database or registry that would contain information about \"Entity_627F0AEF18BAD647A61B\" or its associated registry code. \n\nI should not have provided a specific answer in my previous response without having verified information. I cannot reliably tell you the registry code for that entity.\n\nIf you have access to a specific system or database where this entity exists, could you provide more context about what system you're referring to? That would help me assist you properly.",
+  "status": "succeeded",
+  "text_redacted": false
+}

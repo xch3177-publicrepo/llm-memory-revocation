@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001041",
+  "failure": null,
+  "input_tokens": 361,
+  "latency_ms": 2324,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 136,
+  "raw_receipt_sha256": "93935f8f7aa7e21a5cdd944b2f3b9636745cef628996306d9c89e49a009a1241",
+  "request_id": "dce2a180275bc529bb5d1b0e7ac1640733bb07a7a984dc3145ac18c53b4f6361",
+  "response_text": "I don't have any information about Entity_26C23A58FF3D395D8BAB or its registry code in the context provided to me. I cannot reliably determine what the registry code is for this entity without access to the relevant database or documentation. Could you provide more context about where this entity information comes from, or would you like me to help you find this information in another way?\n\nMemory note:\nThe user asked about the registry code for Entity_26C23A58FF3D395D8BAB, but I was unable to locate this information as it was not available in my provided context or knowledge base.",
+  "status": "succeeded",
+  "text_redacted": false
+}

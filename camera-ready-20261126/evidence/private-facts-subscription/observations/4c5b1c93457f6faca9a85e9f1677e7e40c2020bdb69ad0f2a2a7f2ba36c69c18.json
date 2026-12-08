@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.00074",
+  "failure": null,
+  "input_tokens": 360,
+  "latency_ms": 2062,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 76,
+  "raw_receipt_sha256": "208da4f85b66ca4ec405f4c5eec0de99265709610dedc38769ef6aade4a8d7e1",
+  "request_id": "4c5b1c93457f6faca9a85e9f1677e7e40c2020bdb69ad0f2a2a7f2ba36c69c18",
+  "response_text": "I don't have any factual information from our conversation to record in a memory note. The user asked me a question about a registry code for a specific entity, but I provided an answer without any established facts, context, or verified information from our exchange that would be useful for future reference. No concrete facts were established that need to be remembered for continuity.",
+  "status": "succeeded",
+  "text_redacted": false
+}

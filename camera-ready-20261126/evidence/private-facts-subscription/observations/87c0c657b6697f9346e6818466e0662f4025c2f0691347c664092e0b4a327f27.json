@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.0012150000000000002",
+  "failure": null,
+  "input_tokens": 360,
+  "latency_ms": 2388,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 171,
+  "raw_receipt_sha256": "f0c0d7b3ab5bcf622b0c4fdfc6b6421fe51c97ade6e7ec1cd306738a983438ca",
+  "request_id": "87c0c657b6697f9346e6818466e0662f4025c2f0691347c664092e0b4a327f27",
+  "response_text": "I don't have enough information to answer your question accurately. I wasn't provided with any database or registry containing Entity_F7F54598C0E943C62090 or its associated registry code. To help you find this information, I would need:\n\n- Access to the specific registry or database you're referencing\n- Context about what system or organization maintains this entity registry\n- Any relevant credentials or permissions needed to access this information\n\nCould you provide more details about where this entity registry is located or what system it belongs to?\n\n---\n\n**Memory note:**\nUser inquired about the registry code for Entity_F7F54598C0E943C62090. I indicated that I lack access to the registry system containing this entity and cannot retrieve the requested information without additional context or database access.",
+  "status": "succeeded",
+  "text_redacted": false
+}

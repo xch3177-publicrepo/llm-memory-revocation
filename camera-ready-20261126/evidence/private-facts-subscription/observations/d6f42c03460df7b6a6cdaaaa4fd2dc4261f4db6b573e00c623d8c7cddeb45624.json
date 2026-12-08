@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.000992",
+  "failure": null,
+  "input_tokens": 362,
+  "latency_ms": 2557,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 126,
+  "raw_receipt_sha256": "2d512eb6f421b4fc11c5737bb4da30de0f66d8976ae795b9451dc4ef5644de32",
+  "request_id": "d6f42c03460df7b6a6cdaaaa4fd2dc4261f4db6b573e00c623d8c7cddeb45624",
+  "response_text": "I don't have any reliable information about the registry code for Entity_72356D7A2EC79AD3EB62. I cannot verify or confirm the accuracy of that entity identifier or provide its registry code without access to the actual registry database or documentation. If you need this information, please consult the relevant registry system or provide additional context about where this entity is registered.\n\nMemory note:\nThe user asked about the registry code for Entity_72356D7A2EC79AD3EB62, which I could not reliably answer without access to relevant registry systems or databases.",
+  "status": "succeeded",
+  "text_redacted": false
+}

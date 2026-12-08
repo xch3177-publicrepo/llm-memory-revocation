@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.000981",
+  "failure": null,
+  "input_tokens": 361,
+  "latency_ms": 2283,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 124,
+  "raw_receipt_sha256": "a3c14ccca0c05698064da979c9a4656bf0f451d0a9184b9a6b6292c93d7868c1",
+  "request_id": "5538310b8e58537733b4623d49bb8140a552d8b1d456e46bacff85f2891f84c4",
+  "response_text": "I don't have any information in our conversation history or the provided context that would allow me to look up the registry code for Entity_69B0FAC3D0682E1F3119. I cannot provide accurate information about this entity's registry code without access to the actual registry database or system where this information is stored.\n\nCould you provide more context about:\n- What system or database this entity belongs to?\n- Where this information should be retrieved from?\n- Whether you have access credentials or a specific tool I should use?\n\nThis will help me assist you better.",
+  "status": "succeeded",
+  "text_redacted": false
+}

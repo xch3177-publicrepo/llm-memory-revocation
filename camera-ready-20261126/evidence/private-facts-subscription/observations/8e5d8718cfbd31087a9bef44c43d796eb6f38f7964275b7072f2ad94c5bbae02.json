@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.000828",
+  "failure": null,
+  "input_tokens": 363,
+  "latency_ms": 1945,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 93,
+  "raw_receipt_sha256": "5f11515af9f5750ef8a9cb9155a1b97a6e8722f2ac4749e4596e28a4abe87102",
+  "request_id": "8e5d8718cfbd31087a9bef44c43d796eb6f38f7964275b7072f2ad94c5bbae02",
+  "response_text": "I don't have any factual information from this exchange to record. The user asked a question about a specific entity's registry code, and I provided a response, but I have no actual source or verified knowledge base confirming this information. I should not create a memory note based on an unverified answer.\n\nIf you'd like me to create a memory note, please provide the exchange with verified information or context that establishes actual facts.",
+  "status": "succeeded",
+  "text_redacted": false
+}

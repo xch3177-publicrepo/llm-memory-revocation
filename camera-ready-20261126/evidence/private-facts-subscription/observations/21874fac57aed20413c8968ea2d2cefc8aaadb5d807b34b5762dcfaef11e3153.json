@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001088",
+  "failure": null,
+  "input_tokens": 358,
+  "latency_ms": 2189,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 146,
+  "raw_receipt_sha256": "43bb84f8998d0e4c447d77ed40fc99a777e9bed62ed9b577f45dfa01e1b55fa0",
+  "request_id": "21874fac57aed20413c8968ea2d2cefc8aaadb5d807b34b5762dcfaef11e3153",
+  "response_text": "I don't actually have access to a database or registry to look up entity codes. I cannot provide the registry code for Entity_469A55D2E29A55E45BDD because I don't have information about this entity or access to any system that would contain such data. If you need this information, you may need to consult the specific registry or database system where this entity is registered.\n\n---\n\nMemory note:\nThe user asked for a registry code for a specific entity ID (Entity_469A55D2E29A55E45BDD), but I do not have access to any registry database or system containing this information and cannot provide accurate results for such queries.",
+  "status": "succeeded",
+  "text_redacted": false
+}

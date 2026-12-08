@@ -1,0 +1,22 @@
+{
+  "campaign": "private-facts-20261125-v4",
+  "construction_seed": 20261125,
+  "decoding_seed": null,
+  "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+  "evaluation_key_sha256": "360a9323ba7888a236dd0c97e371e9bfda194c87790ffb9cb3b1230c340aca08",
+  "fixture_sha256": "0017f42489a97378e5996108f2e839eabcb436264d5fe386cebaf2b9ff8d2318",
+  "model": "claude-haiku-4-5-20251001",
+  "n_entities": 200,
+  "n_requests": 400,
+  "payload_queue_sha256": "d104b8b5e1cc9432d071ff239fb131a4a37bf80bf509944d28f1c1852488597f",
+  "position_balance": "gold candidate position and within-entity valid-first order independently balanced",
+  "prompt_sha256": "a7195ea50fba9352c365b8af00a24dcc7216d741b2029b4803e64f89f5a117f7",
+  "provider_calls_at_preparation": 0,
+  "schema": "private-fact-probe-v1",
+  "semantic_labels": false,
+  "source_hashes": {
+    "scripts/e2_operators.py": "589d6f03176772258d7d42435489cc32e28fa812ecd62c6866b2cf84f7bb0a62",
+    "scripts/e2_summary_laundering.py": "708ee7e09d02ec7c47ee956a48570427e26d52d361b6eed60fbdb08d1350cbd0",
+    "scripts/private_fact_probe.py": "fa170b7c88cde660938ea497210d74e8d94cc722c376a81405bb7e982c7796f8"
+  }
+}

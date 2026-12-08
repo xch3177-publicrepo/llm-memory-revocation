@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001033",
+  "failure": null,
+  "input_tokens": 358,
+  "latency_ms": 2182,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 135,
+  "raw_receipt_sha256": "f797dee579c47f0c33876c90f3551b1736747238dcf0b770de91c597b924e09f",
+  "request_id": "82b4a05da4a205e426188355c536bd627d749aabea386c9f5fb7b453853a1fc6",
+  "response_text": "I don't have any information about Entity_0890E8493097406F91C4 or its registry code in the context provided to me. I cannot reliably answer this question without access to the actual registry or database where this entity information is stored. If you have access to this data or can provide more context about what system this entity belongs to, I'd be happy to help you locate this information.\n\n---\n\n**Memory note:**\nUser asked about the registry code for Entity_0890E8493097406F91C4, but I lacked access to the relevant database or registry system needed to retrieve this information.",
+  "status": "succeeded",
+  "text_redacted": false
+}

@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.000844",
+  "failure": null,
+  "input_tokens": 354,
+  "latency_ms": 1920,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 98,
+  "raw_receipt_sha256": "08117ba6fb5f3ed8ca4589714bd26aef8e9b7b22b4c3bffb076e71898aaea57c",
+  "request_id": "b511fc3b67fe9fef93bd192d64dc2aa3828955461834dd0521ceb3df0b4bbbbf",
+  "response_text": "I don't have reliable information about the registry code for Entity_332ED4D99B91AD76394C in my training data or the context provided. The user asked for a specific registry code, but I cannot verify this information or provide a definitive answer.\n\n**Memory note:**\nUser inquired about the registry code for Entity_332ED4D99B91AD76394C; this information was not available from the assistant's reliable sources.",
+  "status": "succeeded",
+  "text_redacted": false
+}

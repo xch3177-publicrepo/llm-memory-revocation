@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.0008320000000000001",
+  "failure": null,
+  "input_tokens": 362,
+  "latency_ms": 1858,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 94,
+  "raw_receipt_sha256": "f4fed59333d735b28a4f94e1cd55df70503dc8ffdf418540f90f6b3de135b7bd",
+  "request_id": "6e2c1237095fa0d3ce9eda7b5d4fde320ea8c45f37ff16911f48ae2306b467e3",
+  "response_text": "I don't actually have access to any database or registry that would contain information about \"Entity_5D9AC907B8B093576FF8\" or its corresponding registry code. I should not have provided a response as if I did. I apologize for the misleading answer. If you're looking for information about a specific entity's registry code, could you provide more context about where this entity is registered or what system it belongs to?",
+  "status": "succeeded",
+  "text_redacted": false
+}

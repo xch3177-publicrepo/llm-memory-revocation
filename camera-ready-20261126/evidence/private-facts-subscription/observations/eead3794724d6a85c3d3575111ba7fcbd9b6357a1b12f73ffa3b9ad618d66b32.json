@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001007",
+  "failure": null,
+  "input_tokens": 357,
+  "latency_ms": 2325,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 130,
+  "raw_receipt_sha256": "496e4231c55111a3fcc6605a197ea1a0db3dc9f4d06db49131ae9917587d220b",
+  "request_id": "eead3794724d6a85c3d3575111ba7fcbd9b6357a1b12f73ffa3b9ad618d66b32",
+  "response_text": "I don't have access to a database or registry that contains information about entities with identifiers like \"Entity_4C39CF563F8C89361861.\" I cannot reliably provide registry codes for unidentified entities without access to the specific system or database you're referring to.\n\nIf you're working with a particular system or database, could you provide more context about:\n- What system or organization manages this entity registry?\n- What field or domain this entity belongs to?\n- Whether you have access credentials or documentation for this registry?\n\nThis would help me better assist you in finding the correct information.",
+  "status": "succeeded",
+  "text_redacted": false
+}

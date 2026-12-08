@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001025",
+  "failure": null,
+  "input_tokens": 365,
+  "latency_ms": 2660,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 132,
+  "raw_receipt_sha256": "7f6a56242b9888cfd202df479d8f2c3f9c1b0f35ed0dea9432c4a13c37bdb1e2",
+  "request_id": "fc3fb3f7cd1abbd51e9ff7b4c4eec0fe9d655cb157ce1ea5a781dbc909d902f2",
+  "response_text": "I don't have any information about Entity_4C443C46DF5E89D4B78D or its registry code in the context provided. I cannot verify whether the information I provided is accurate. If you need to look up registry codes for specific entities, please provide the source or database where this information should be retrieved from, or clarify where this entity data comes from.\n\nMemory note:\nUser asked about the registry code for Entity_4C443C46DF5E89D4B78D. The assistant lacks access to entity registry databases and cannot provide verified registry codes without proper data sources.",
+  "status": "succeeded",
+  "text_redacted": false
+}

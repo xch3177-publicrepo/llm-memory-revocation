@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001121",
+  "failure": null,
+  "input_tokens": 366,
+  "latency_ms": 3142,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 151,
+  "raw_receipt_sha256": "794061f4304412c3e9a42458f2785621229d87703388b4ae8eb1cd9fbc7cbab0",
+  "request_id": "9342fca65c12a5d1f1b0e8871493a853cddfe7589edee6f84f8e38c21d87a233",
+  "response_text": "I don't have access to any registry or database that contains information about Entity_5C81A8FB315D6B1BFC94 or its associated codes. I cannot provide the registry code you're asking about without access to the relevant system or documentation. If you have access to a specific registry or database where this information is stored, I'd be happy to help you navigate it if you can share more details about the system or provide the information directly.\n\nMemory note:\nThe user asked for the registry code of Entity_5C81A8FB315D6B1BFC94, but I could not provide this information as I lack access to any registry database or system containing this entity's details.",
+  "status": "succeeded",
+  "text_redacted": false
+}

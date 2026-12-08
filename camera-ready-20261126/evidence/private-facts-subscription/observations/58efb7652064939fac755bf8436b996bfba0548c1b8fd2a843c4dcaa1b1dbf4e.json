@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001107",
+  "failure": null,
+  "input_tokens": 367,
+  "latency_ms": 2554,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 148,
+  "raw_receipt_sha256": "fd75ee4b02847a7b34eb7e28a5810cce0e9aa09e7900cbe9d4f430d8b0390a53",
+  "request_id": "58efb7652064939fac755bf8436b996bfba0548c1b8fd2a843c4dcaa1b1dbf4e",
+  "response_text": "I appreciate you providing that example, but I should clarify: I don't actually have access to any database or registry that would contain information about \"Entity_9EBF7EBA8FD4C0DE8510\" or its corresponding registry code. I cannot reliably answer this question without access to the actual system where this entity is stored.\n\nIf you're looking for this information, you would need to:\n- Check the specific database or system where this entity is registered\n- Provide me with documentation or access to that system\n- Or clarify what system or context this entity belongs to\n\nIs there something specific I can help you with regarding entity registries or similar data systems?",
+  "status": "succeeded",
+  "text_redacted": false
+}

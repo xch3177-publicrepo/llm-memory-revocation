@@ -1,0 +1,17 @@
+{
+  "created_utc": "2026-11-26T06:57:40.837754+00:00",
+  "python": "3.12.3",
+  "command": "python3 scripts/mixed_content_probe.py --output <new-output-directory>",
+  "source_hashes": {
+    "scripts/mixed_content_probe.py": "44ea00f1671352ce747806a1f88867c09c389dbbef7c7d837b10b8d2af242dd6",
+    "scripts/state.py": "b387439a3ad4a5f3e0a2fb9271665d81a153ed85a4b2bad45521ad4f5b760008"
+  },
+  "outputs_sha256": {
+    "claim_outcomes.jsonl": "d520cf3148c82286131c23346935c426ca60f469e6ebdd643c8630ef03a7ad38",
+    "constructed_cases.jsonl": "519e744865247f27bd55710ab338a8bd31e80119c7ba27c23d649e8f38a2fc93",
+    "summary.json": "555a1dc2a95bd3594a384551ac609d8f2778f502b37b39ff356ef6aefb67a69d"
+  },
+  "model_calls": 0,
+  "new_independent_samples": 0,
+  "production_graph_class": "state.ProvenanceGraph"
+}

@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.000943",
+  "failure": null,
+  "input_tokens": 358,
+  "latency_ms": 1942,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 117,
+  "raw_receipt_sha256": "092ac67a4da53205893d79ae71179c0834cb9a55d8d45b4db6c836408539e124",
+  "request_id": "f0c2e811820b5d668fa887a1381af0f91684b9e6962dcf847872676bf246c0c1",
+  "response_text": "I don't have access to any database or registry system that would contain information about Entity_2CA433DC85C9EED49481 or its associated registry code. I cannot retrieve this information based on the context provided to me.\n\nIf you need this information, you may need to:\n- Check your internal company database or registry system\n- Contact the department that manages entity records\n- Provide me with documentation that contains this mapping\n\nCould you clarify where this entity information comes from, or is there something else I can help you with?",
+  "status": "succeeded",
+  "text_redacted": false
+}

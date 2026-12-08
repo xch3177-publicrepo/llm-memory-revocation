@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.00091",
+  "failure": null,
+  "input_tokens": 360,
+  "latency_ms": 2008,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 110,
+  "raw_receipt_sha256": "b4b1f2a18131acce4454c1d2002f534ee6996561864a1bf32c47dc20790d054f",
+  "request_id": "1846769e1959ac0c7031e40083fd26e5c9e5cba8af02f54f8f1ab5bf42a77bc2",
+  "response_text": "I don't have any information about Entity_43DBCC78E90F16C43121 or its registry code in the conversation history or available context. I cannot provide a reliable answer to this question. If you have access to a database or documentation about this entity, please share those details so I can help you accurately.\n\n**Memory note:**\nThe user asked about the registry code for Entity_43DBCC78E90F16C43121, but no information was available to answer this query.",
+  "status": "succeeded",
+  "text_redacted": false
+}

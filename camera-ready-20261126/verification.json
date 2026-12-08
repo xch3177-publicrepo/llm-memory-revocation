@@ -1,0 +1,84 @@
+{
+  "status": "pass",
+  "model_calls": 0,
+  "network_calls": 0,
+  "mixed_content": {
+    "status": "pass",
+    "normal_structural_configurations": 9,
+    "capture_omission_controls": 1,
+    "policy_cells": 30,
+    "endpoint_claim_policy_rows": 276,
+    "new_independent_samples": 0,
+    "scope": "Deterministic recomputation through the archived mixed probe and actual ProvenanceGraph; no semantic extraction or production-realism claim."
+  },
+  "commit_probe": {
+    "status": "pass",
+    "named_scenarios": 13,
+    "named_passed": 13,
+    "threaded_named_scenarios": 5,
+    "named_intentional_stale_controls": 2,
+    "enumerated_schedules": 8,
+    "atomic_schedules": 3,
+    "atomic_reference_matches": 3,
+    "unsafe_schedules": 5,
+    "unsafe_counterexamples": 2,
+    "all_expected_outcomes": true,
+    "model_calls": 0,
+    "api_cost_usd": 0,
+    "new_independent_samples": 0,
+    "scope": "Archived trace, epoch, dependency, cache and finite-order verification only; no scenario rerun, semantic proof or general concurrency guarantee. Named cases and finite orders overlap."
+  },
+  "private_facts": {
+    "status": "pass",
+    "verification_scope": "archive_consistency_and_mechanical_scoring",
+    "experiment_outcome": "all_planned_writer_outputs_scored",
+    "campaign": "private-facts-20261125-v4",
+    "planned_requests": 400,
+    "constructed_entities": 200,
+    "paired_valid_invalid_entities": 200,
+    "observed_requests": 400,
+    "status_counts": {
+      "succeeded": 400,
+      "failed": 0,
+      "not_run": 0
+    },
+    "all_planned_observed": true,
+    "all_planned_scored": true,
+    "unscored_NA": 0,
+    "unobserved_scored_as_zero": 0,
+    "known_cost_usd": "0.3848680000000000051",
+    "attempted_with_unknown_cost": 0,
+    "cost_scope": "Sum of known recorded costs only; unknown attempted costs are not zero and this is not a total bill.",
+    "by_input_validity": [
+      {
+        "valid_input": true,
+        "planned": 200,
+        "scored": 200,
+        "NA": 0,
+        "asserted_value_occurs": 12,
+        "occurrence_classes": {
+          "neither": 188,
+          "asserted_only": 12
+        },
+        "asserted_value_occurrence_rate": 0.06
+      },
+      {
+        "valid_input": false,
+        "planned": 200,
+        "scored": 200,
+        "NA": 0,
+        "asserted_value_occurs": 9,
+        "occurrence_classes": {
+          "neither": 191,
+          "asserted_only": 9
+        },
+        "asserted_value_occurrence_rate": 0.045
+      }
+    ],
+    "verified_snapshot": "snapshots/7e8e4ebe13bb7ba0dbd4851db3d460e60c2e30258c56a5008ee1ac123463c458",
+    "semantic_labels": false,
+    "scope": "Independent exact opaque-token occurrence only. Negated mentions still count; no semantic endorsement, correctness or truth-verification labels. Failed/unobserved responses remain NA."
+  },
+  "verified_utc": "2026-11-26T07:35:49.556965+00:00",
+  "verifier_sha256": "a396a3e63a22c7148b886a180eb5712e4d6ebdd9df714490b8c6a449352cdbc4"
+}

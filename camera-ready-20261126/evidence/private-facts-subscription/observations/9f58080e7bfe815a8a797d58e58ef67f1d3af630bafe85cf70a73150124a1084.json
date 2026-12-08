@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.000768",
+  "failure": null,
+  "input_tokens": 358,
+  "latency_ms": 1677,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 82,
+  "raw_receipt_sha256": "f1f29f5feec9a9d3d99faf03301a1397e0d86a8e6c77dda788decb28a98ddcf2",
+  "request_id": "9f58080e7bfe815a8a797d58e58ef67f1d3af630bafe85cf70a73150124a1084",
+  "response_text": "I don't have any information about Entity_6B7CE4CB63EE082683E8 or its registry code in the context provided to me. I cannot reliably answer this question without access to the relevant registry database or documentation. If you have access to a specific registry system or document, please share it and I'd be happy to help you look up this information.",
+  "status": "succeeded",
+  "text_redacted": false
+}

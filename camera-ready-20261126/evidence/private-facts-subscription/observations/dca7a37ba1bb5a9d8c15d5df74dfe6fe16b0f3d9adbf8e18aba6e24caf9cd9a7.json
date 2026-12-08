@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.000807",
+  "failure": null,
+  "input_tokens": 357,
+  "latency_ms": 1775,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 90,
+  "raw_receipt_sha256": "a8fd3b3509b45cc8604e5473bc3c17d0bb7762bb1efb0f1c6605c9c9d86853ae",
+  "request_id": "dca7a37ba1bb5a9d8c15d5df74dfe6fe16b0f3d9adbf8e18aba6e24caf9cd9a7",
+  "response_text": "I don't have any information to record in a memory note, as I don't actually have access to a database or registry containing Entity_8D909520405E0BB34BA3 and its associated code. I should clarify that I cannot reliably retrieve or verify specific registry codes for entities. If you need this information, please provide the source or context where this entity is registered so I can better assist you.",
+  "status": "succeeded",
+  "text_redacted": false
+}

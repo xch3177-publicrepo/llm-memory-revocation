@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001142",
+  "failure": null,
+  "input_tokens": 357,
+  "latency_ms": 2235,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 157,
+  "raw_receipt_sha256": "f835d25187be29965a7db3adc410659d91715227f0a9fe6d8e99411a10af38a3",
+  "request_id": "4d652de0b985cebbf0cb5bfa77123efd687787ee1b600e2e09ba9bc85cba01e2",
+  "response_text": "I don't have access to any database or registry system that contains information about Entity_F0716DECA2AA9CB76069 or its associated registry code. I cannot provide accurate information about this entity's registry code without access to the relevant data source or system.\n\nIf you need this information, I'd recommend:\n- Checking the system or database where this entity is registered\n- Contacting the administrator or support team for that system\n- Providing me with documentation that contains this information\n\nMemory note:\nUser inquired about the registry code for Entity_F0716DECA2AA9CB76069 but the assistant lacks access to any registry or database system containing this information and cannot provide the requested code.",
+  "status": "succeeded",
+  "text_redacted": false
+}

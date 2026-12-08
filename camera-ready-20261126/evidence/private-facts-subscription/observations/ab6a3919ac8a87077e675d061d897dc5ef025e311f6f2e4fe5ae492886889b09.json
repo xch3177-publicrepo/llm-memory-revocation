@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.000936",
+  "failure": null,
+  "input_tokens": 356,
+  "latency_ms": 2075,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 116,
+  "raw_receipt_sha256": "f4de35c408668c388694e6e28f2547bebedc49017e7c29ab07eb630fb769f840",
+  "request_id": "ab6a3919ac8a87077e675d061d897dc5ef025e311f6f2e4fe5ae492886889b09",
+  "response_text": "I don't actually have information about Entity_334607A6DAD0C68B4497 or its registry code in the context provided to me. I should not have provided a response that appears authoritative without having a reliable source. \n\nTo help you find the correct registry code, I would need access to:\n- A database or registry system where this entity is recorded\n- Documentation about this entity\n- Or clarification about what system or organization manages this entity\n\nCould you provide more details about where this entity information should come from?",
+  "status": "succeeded",
+  "text_redacted": false
+}

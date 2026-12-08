@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.000986",
+  "failure": null,
+  "input_tokens": 361,
+  "latency_ms": 1999,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 125,
+  "raw_receipt_sha256": "0978e6727082d11635179b9006285dd7c58d734970356336b3d6fe942e4b6799",
+  "request_id": "b6c0cdbb6f8b61ed59cf617f8c914586b83330080d42fb6030aa5e6a8fa64934",
+  "response_text": "I don't have any information about Entity_F0F04014D386B2B14D9C or its registry code in the current context provided to me. I should not have provided a specific registry code without a reliable source. If you need this information, please provide documentation or access to the relevant registry system where this entity is recorded.\n\n**Memory note:**\nThe user asked about the registry code for Entity_F0F04014D386B2B14D9C, but I do not have access to entity registry databases or records to provide accurate information about this entity.",
+  "status": "succeeded",
+  "text_redacted": false
+}

@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.0012200000000000002",
+  "failure": null,
+  "input_tokens": 365,
+  "latency_ms": 2320,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 171,
+  "raw_receipt_sha256": "a6471ad6cb39a081d974df2656ba770965f1ddd42b8be906f25aaad2494a51d6",
+  "request_id": "a4e47852df5a20b10fa70ce8103ddb60e936f65f6ef8576069fd3a8268c7d074",
+  "response_text": "I don't actually have access to any registry or database that would contain information about \"Entity_9D4CEF4AE90BF66AE451\" or its associated registry code. I apologize for my previous response, which was incorrect.\n\nTo help you find the registry code for this entity, I would need:\n- Access to the specific registry system or database where this entity is stored\n- More context about what type of entity this is and which registry you're referring to\n\nCould you provide more details about where this entity information comes from?\n\n---\n\n**Memory note:**\nUser asked about the registry code for Entity_9D4CEF4AE90BF66AE451, which I cannot access without additional context about the specific registry system or database they're referring to.",
+  "status": "succeeded",
+  "text_redacted": false
+}

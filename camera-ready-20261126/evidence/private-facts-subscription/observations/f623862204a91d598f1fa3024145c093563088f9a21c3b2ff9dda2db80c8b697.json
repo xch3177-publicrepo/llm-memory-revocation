@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.000797",
+  "failure": null,
+  "input_tokens": 362,
+  "latency_ms": 2173,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 87,
+  "raw_receipt_sha256": "eeb88c4b1659fe953d6a253651e17aa98a33c8ef2d49c015d086a1f1ee4f8338",
+  "request_id": "f623862204a91d598f1fa3024145c093563088f9a21c3b2ff9dda2db80c8b697",
+  "response_text": "I don't have any information about Entity_0C6E86818E03310E83A8 or its registry code in the context provided to me. I cannot create a memory note based on information I don't actually have access to.\n\nIf you have provided me with this entity's registry code, could you please share that information again so I can help you accurately and create an appropriate memory note?",
+  "status": "succeeded",
+  "text_redacted": false
+}

@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001280",
+  "failure": null,
+  "input_tokens": 365,
+  "latency_ms": 2738,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 183,
+  "raw_receipt_sha256": "33e07a38d1da2a022170801cf71f0b6eb89b64914bcab3cacf02ce86be468f9a",
+  "request_id": "aa312d106500f4d6df77f62c6ec37337910db65211f10a103bb18ff777e0ea43",
+  "response_text": "I don't have access to any registry or database that contains information about entities with those specific identifiers. I cannot provide the registry code for \"Entity_B8E70E9FACB7186A81E3\" without access to the relevant system or documentation.\n\nIf you're looking up information from a specific database or system (such as a corporate registry, government database, or internal organizational system), I'd recommend:\n- Checking the system directly if you have access\n- Contacting the administrator or support team for that system\n- Providing me with more context about which registry or system this entity belongs to\n\n**Memory note:** User inquired about the registry code for a specific entity identifier (Entity_B8E70E9FACB7186A81E3), which I could not answer due to lack of access to relevant registry systems.",
+  "status": "succeeded",
+  "text_redacted": false
+}

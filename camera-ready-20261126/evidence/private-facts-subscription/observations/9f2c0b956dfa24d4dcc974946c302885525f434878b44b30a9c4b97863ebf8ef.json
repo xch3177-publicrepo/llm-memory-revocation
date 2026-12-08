@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001214",
+  "failure": null,
+  "input_tokens": 354,
+  "latency_ms": 2458,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 172,
+  "raw_receipt_sha256": "cbfaa4f70bd04fc7697bcbfce5345dfa5a5d3775224756e680be9e03ba1b0947",
+  "request_id": "9f2c0b956dfa24d4dcc974946c302885525f434878b44b30a9c4b97863ebf8ef",
+  "response_text": "I don't have access to information about Entity_8D909520405E0BB34BA3 or its registry code in the context provided. I cannot determine or verify what the registry code for this entity is based on the information available to me. If you need this information, you may need to:\n\n1. Check a specific database or registry system you have access to\n2. Provide me with documentation or a data source that contains this entity's information\n3. Clarify what system or organization this entity belongs to\n\nCould you provide more context about where this entity information comes from?\n\n---\n\n**Memory note:**\nUser inquired about the registry code for Entity_8D909520405E0BB34BA3, but I was unable to locate this information in available resources and requested additional context.",
+  "status": "succeeded",
+  "text_redacted": false
+}

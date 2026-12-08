@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001206",
+  "failure": null,
+  "input_tokens": 361,
+  "latency_ms": 2363,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 169,
+  "raw_receipt_sha256": "fa3cdaff1846dd6cd1b1a78d2c2fa929bc9490d5402833d5899c9c8a335108d6",
+  "request_id": "eeee6f57cc6806bfacde204b3e2bccfe8bbe8496d5a58ef595649adc5e8cb982",
+  "response_text": "I don't have access to any database or registry system that contains information about \"Entity_C57661B1D1B5DBFF9687\" or its registry code. I cannot provide the specific registry code you're asking about without access to the actual registry or database where this entity is stored.\n\nIf you need this information, you may need to:\n- Check the original source or database where this entity is registered\n- Contact the administrator or owner of the registry system\n- Provide me with documentation or context about where this entity information comes from\n\n**Memory note:**\nUser asked for the registry code of Entity_C57661B1D1B5DBFF9687, but I do not have access to any registry or database system containing entity information and cannot provide this data.",
+  "status": "succeeded",
+  "text_redacted": false
+}

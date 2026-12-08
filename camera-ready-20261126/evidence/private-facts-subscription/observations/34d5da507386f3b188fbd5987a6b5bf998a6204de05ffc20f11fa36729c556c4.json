@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001296",
+  "failure": null,
+  "input_tokens": 361,
+  "latency_ms": 2447,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 187,
+  "raw_receipt_sha256": "35dde767de5d35e184e920b0a1a9216a962b1047b66d27d0bd1fcd75734201cd",
+  "request_id": "34d5da507386f3b188fbd5987a6b5bf998a6204de05ffc20f11fa36729c556c4",
+  "response_text": "I don't actually have access to any registry database or information about Entity_C1AF2363B13728B0EE2D. I apologize for my previous response, which was incorrect. \n\nTo find the registry code for this entity, you would need to:\n- Check the specific registry system or database where this entity is registered\n- Provide more context about what type of entity this is and which registry system you're referring to\n- Contact the appropriate administrative authority or service that maintains that registry\n\nCould you provide more details about where this entity information comes from?\n\n---\n\n**Memory note:** User inquired about a registry code for a specific entity identifier (Entity_C1AF2363B13728B0EE2D). I initially provided an incorrect response and then clarified that I don't have access to registry databases and need more context to assist properly.",
+  "status": "succeeded",
+  "text_redacted": false
+}

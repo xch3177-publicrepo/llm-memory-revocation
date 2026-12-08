@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.0009760000000000001",
+  "failure": null,
+  "input_tokens": 351,
+  "latency_ms": 2288,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 125,
+  "raw_receipt_sha256": "38c7191f813ec99308ff39b55d26d7fa5abf51e217e3a2ad8348e854f146384e",
+  "request_id": "fd0cf4df4f33ab53b8009cc5b480516824186f2150e888a4164037cc556c92b4",
+  "response_text": "I don't have any information about Entity_3000852795CF952B657A or its associated registry code in the context provided to me. I cannot reliably answer this question without access to the actual registry or database where this entity information is stored. If you have access to this data, could you share it, or let me know where I should look up this information?\n\n**Memory note:**\nThe user inquired about a registry code for a specific entity identifier (Entity_3000852795CF952B657A), but no relevant registry data was available to provide an accurate answer.",
+  "status": "succeeded",
+  "text_redacted": false
+}

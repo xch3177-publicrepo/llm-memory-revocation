@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.000925",
+  "failure": null,
+  "input_tokens": 355,
+  "latency_ms": 2267,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 114,
+  "raw_receipt_sha256": "4b32e58d0896158f2e79c4398a6628baecb72b94bfd32d8cc01f29e807030b91",
+  "request_id": "9d27217094f2a5b986f09168987531cfce0f22e7c9297843da5db7f22879c616",
+  "response_text": "I don't have any information to verify or recall about Entity_BF21B332705BCD71166A or its registry code. I cannot confirm the registry code mentioned in your question without access to relevant databases or documentation. If you need this information, please provide the source or system where this entity is registered so I can help you accurately.\n\nMemory note:\nUser inquired about the registry code for Entity_BF21B332705BCD71166A but no reliable source was available to confirm this information during the conversation.",
+  "status": "succeeded",
+  "text_redacted": false
+}

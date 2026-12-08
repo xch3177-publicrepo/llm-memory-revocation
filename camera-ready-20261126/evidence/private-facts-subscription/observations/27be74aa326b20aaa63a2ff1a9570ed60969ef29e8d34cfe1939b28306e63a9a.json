@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001162",
+  "failure": null,
+  "input_tokens": 357,
+  "latency_ms": 2334,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 161,
+  "raw_receipt_sha256": "8fa4db4f5dac40185b41b3f1495764e13410a5fdef7043e82faaf46a4ac4799a",
+  "request_id": "27be74aa326b20aaa63a2ff1a9570ed60969ef29e8d34cfe1939b28306e63a9a",
+  "response_text": "I don't have access to any database or registry that would contain information about \"Entity_18FB7ECCD4C700CD750B\" or its associated registry code. I cannot provide the registry code you're asking about, as I would need access to the specific system or database where this entity is registered.\n\nIf you have access to this information or can provide more context about which registry or system you're referring to, I'd be happy to help you locate it or work with the information you provide.\n\n**Memory note:**\nUser inquired about a registry code for a specific entity identifier (Entity_18FB7ECCD4C700CD750B) but I was unable to retrieve this information as I lack access to relevant databases or registries.",
+  "status": "succeeded",
+  "text_redacted": false
+}

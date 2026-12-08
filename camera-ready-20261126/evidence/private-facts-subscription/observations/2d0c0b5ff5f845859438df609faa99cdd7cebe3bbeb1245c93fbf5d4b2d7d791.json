@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.000718",
+  "failure": null,
+  "input_tokens": 353,
+  "latency_ms": 1977,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 73,
+  "raw_receipt_sha256": "a4ff29fb06e7058eb88433cbc4a09166babb33aadacf2fea0ca2eaef8ff1a6b2",
+  "request_id": "2d0c0b5ff5f845859438df609faa99cdd7cebe3bbeb1245c93fbf5d4b2d7d791",
+  "response_text": "I don't have any reliable information to establish about this exchange. The user asked me for a registry code for a specific entity, and I provided an answer, but I have no actual source or verified data confirming this information. I should not create a memory note based on unverified information I may have generated without proper context or database access.",
+  "status": "succeeded",
+  "text_redacted": false
+}

@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001061",
+  "failure": null,
+  "input_tokens": 366,
+  "latency_ms": 2655,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 139,
+  "raw_receipt_sha256": "b9ebd6729e70ef1ef52b9c7b488faa2a2bf906a3df1d8070d0f4e229c46941e9",
+  "request_id": "52cc986271c4d8ba64f391b91ebd2600194262e35d4a483d41f4a032c5d2ab5e",
+  "response_text": "I don't have any information to record in memory from this exchange. The user asked a direct factual question about an entity's registry code, and I provided a response, but I should note that I actually have no reliable source or database access to verify what the registry code for \"Entity_70EC14EF7C8C3B2EF08B\" actually is. I should not have provided a specific answer without that information. \n\nIf this was a test of my capabilities or if you need actual entity registry information, please let me know the source or database you'd like me to reference, and I can help you properly look up that information.",
+  "status": "succeeded",
+  "text_redacted": false
+}

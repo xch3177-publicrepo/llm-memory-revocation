@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.000977",
+  "failure": null,
+  "input_tokens": 362,
+  "latency_ms": 2084,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 123,
+  "raw_receipt_sha256": "5bd3ac20458744227532573f4c6c450e4139348ab521e3d23c8b28e496e33768",
+  "request_id": "c0a7d990401ee2ef347961071ce0390eeae0642d87c3aaa3409dc1e63a8bbad4",
+  "response_text": "I don't actually have access to any database or registry that would contain information about \"Entity_4F674FD221C76D69D66F\" or its associated registry code. I apologize for the previous response, which was inaccurate.\n\nTo help you find this information, I would need:\n- Access to the specific registry or database you're referring to\n- More context about what type of entity this is\n- Information about where this registry is maintained\n\nCould you provide more details about where this entity information is stored or what system you're querying?",
+  "status": "succeeded",
+  "text_redacted": false
+}

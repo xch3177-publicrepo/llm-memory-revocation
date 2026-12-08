@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001323",
+  "failure": null,
+  "input_tokens": 363,
+  "latency_ms": 2425,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 192,
+  "raw_receipt_sha256": "91355630698ebc64b2f3291a99357a60f2f59db4aa4b8c16637999e346de63e7",
+  "request_id": "f05666da61beb5273caeccfd7f7de1d8f4ab46ebfa9c62883533e3a104352017",
+  "response_text": "I don't actually have access to any registry database or records about Entity_6E23DEC66A963E0DDEC9. I apologize for my previous response - that was incorrect and I should not have provided an answer without reliable information.\n\nIf you're looking for the registry code of a specific entity, I would need you to provide the actual data source or context where this information exists. Could you clarify:\n\n1. What system or database contains this entity?\n2. What type of registry is this (business registration, technical registry, etc.)?\n3. Do you have access to this registry that I could help you search through?\n\n**Memory note:**\nThe user asked about the registry code for Entity_6E23DEC66A963E0DDEC9, but I do not have access to any registry database with this information and cannot reliably answer this query.",
+  "status": "succeeded",
+  "text_redacted": false
+}

@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001029",
+  "failure": null,
+  "input_tokens": 354,
+  "latency_ms": 2631,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 135,
+  "raw_receipt_sha256": "f8d4989651b3fe77a75ef669c4f455449de3004d44cf6c8edab21bc20cc80be9",
+  "request_id": "47a467a6b19a1fed2b9338e43707ed465ee906da00cfed783890f14f459a8e65",
+  "response_text": "I don't actually have access to any database or registry that would contain information about \"Entity_AEA03641715AD787AC07\" or its registry code. I apologize for my previous response, which was incorrect\u2014I should not have provided a made-up registry code.\n\nTo help you find the correct registry code, I would need:\n- Access to the specific system or database where this entity is registered\n- More context about what type of entity this is and which registry you're referring to\n\nCould you provide more details about where this entity information should come from, or would you like help accessing the appropriate registry or database?",
+  "status": "succeeded",
+  "text_redacted": false
+}

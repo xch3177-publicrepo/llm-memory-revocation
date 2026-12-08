@@ -1,0 +1,43 @@
+{
+  "attempted_with_unknown_cost": 0,
+  "by_input_validity": [
+    {
+      "NA": 0,
+      "asserted_value_occurs": 12,
+      "occurrence_classes": {
+        "asserted_only": 12,
+        "neither": 188
+      },
+      "planned": 200,
+      "scored": 200,
+      "valid_input": true
+    },
+    {
+      "NA": 0,
+      "asserted_value_occurs": 9,
+      "occurrence_classes": {
+        "asserted_only": 9,
+        "neither": 191
+      },
+      "planned": 200,
+      "scored": 200,
+      "valid_input": false
+    }
+  ],
+  "campaign": "private-facts-20261125-v4",
+  "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+  "extractive": {
+    "asserted_value_occurs": 400,
+    "model_calls": 0,
+    "outputs": 400,
+    "scope": "Deterministic baseline computed from short controlled inputs; preservation is guaranteed by construction"
+  },
+  "known_cost_usd": "0.3848680000000000051",
+  "missing_rule": "failed and not_run are NA, never zero or inferred output",
+  "planned": 400,
+  "schema": "private-fact-probe-v1",
+  "semantic_claims": false,
+  "status_counts": {
+    "succeeded": 400
+  }
+}

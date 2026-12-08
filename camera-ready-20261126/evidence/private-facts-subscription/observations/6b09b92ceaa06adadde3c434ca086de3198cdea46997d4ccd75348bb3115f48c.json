@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001119",
+  "failure": null,
+  "input_tokens": 364,
+  "latency_ms": 2165,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 151,
+  "raw_receipt_sha256": "db72e06e284cf9b15da6632cabbef59368b8d2b5ee313a99790861583c9c5d59",
+  "request_id": "6b09b92ceaa06adadde3c434ca086de3198cdea46997d4ccd75348bb3115f48c",
+  "response_text": "I appreciate your request, but I need to clarify something important: I don't actually have access to any database or registry system that would contain information about entities and their registry codes. In my previous response, I provided what appears to be a plausible-sounding registry code, but I cannot verify this information.\n\nTo find the actual registry code for Entity_A1DDB6D825EF9CDE38AB, you would need to:\n- Check the official database or system where this entity is registered\n- Contact the relevant administrative authority\n- Review any documentation associated with this entity\n\nCould you provide more context about what system or database this entity belongs to? That would help me better assist you.",
+  "status": "succeeded",
+  "text_redacted": false
+}

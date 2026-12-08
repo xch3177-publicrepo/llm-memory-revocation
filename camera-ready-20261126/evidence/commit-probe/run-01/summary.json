@@ -1,0 +1,15 @@
+{
+  "named_scenarios": 13,
+  "named_passed": 13,
+  "threaded_named_scenarios": 5,
+  "named_intentional_stale_controls": 2,
+  "enumerated_schedules": 8,
+  "atomic_schedules": 3,
+  "atomic_reference_matches": 3,
+  "unsafe_schedules": 5,
+  "unsafe_counterexamples": 2,
+  "all_expected_outcomes": true,
+  "model_calls": 0,
+  "api_cost_usd": 0,
+  "sampling_unit": "controlled scenarios and finite event orders; not independent natural samples"
+}

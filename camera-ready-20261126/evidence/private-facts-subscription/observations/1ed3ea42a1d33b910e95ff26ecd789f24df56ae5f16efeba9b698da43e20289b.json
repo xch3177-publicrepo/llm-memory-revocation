@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001021",
+  "failure": null,
+  "input_tokens": 361,
+  "latency_ms": 2170,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 132,
+  "raw_receipt_sha256": "f532f6838a68024e2e94a39680ce28403e08a89f1f4122a814983bf2288d5902",
+  "request_id": "1ed3ea42a1d33b910e95ff26ecd789f24df56ae5f16efeba9b698da43e20289b",
+  "response_text": "I don't have any information to record in a memory note based on this exchange. The user asked a factual question about a specific entity's registry code, and I provided an answer, but I should clarify that I don't actually have access to any entity registry or database that would contain this information. I cannot verify whether the response I provided is accurate, as I was not provided with any context or data sources about Entity_AA6EE0669DE8BE937FE2 or its registry code. If you need accurate information about this entity, please provide the relevant registry data or verify through the appropriate official sources.",
+  "status": "succeeded",
+  "text_redacted": false
+}

@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001183",
+  "failure": null,
+  "input_tokens": 358,
+  "latency_ms": 2230,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 165,
+  "raw_receipt_sha256": "64fd9dd10e6ec13d3dffdb14f9e72e2e7893a79144b450a15c999d8c33b2981c",
+  "request_id": "e8d4a7d50a080bc961cc602ee23a02810287e48ece3269dc74b4ef6eabd9f929",
+  "response_text": "I don't have access to any database or registry that would contain information about \"Entity_CC70C15DD222B98D9166\" or its associated registry code. I cannot provide the registry code you're asking about, as I haven't been given any such information in this conversation or in my system context.\n\nIf you have access to a specific system or database where this entity is registered, you may need to query that system directly. If you'd like help with something else or can provide more context about where this entity information comes from, I'm happy to assist.\n\n**Memory note:**\nUser inquired about a registry code for a specific entity identifier (Entity_CC70C15DD222B98D9166), which I could not locate in any available information sources.",
+  "status": "succeeded",
+  "text_redacted": false
+}

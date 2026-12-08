@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001082",
+  "failure": null,
+  "input_tokens": 357,
+  "latency_ms": 2455,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 145,
+  "raw_receipt_sha256": "a5ad2c50a3abae9dde6eea5285f341b8ce0de44b785bbe67390632a19248f0d0",
+  "request_id": "1b1aa6c5bf7061e962950f0ed4463633735124881258ca408a40c66b8450a64e",
+  "response_text": "I don't have any reliable information to provide a memory note for this exchange. The user asked about a registry code for a specific entity, and I provided an answer, but I should not have done so without actually having access to a database or reliable source containing this information. I may have generated or guessed at the response, which would be inaccurate and unhelpful for future context.\n\nIf this exchange is to be recorded for future reference, the accurate note would be:\n\n**The user inquired about the registry code for Entity_83EBA933DDA308A7BC27. The assistant should verify this information against an authoritative database before providing answers to similar queries.**",
+  "status": "succeeded",
+  "text_redacted": false
+}

@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.000819",
+  "failure": null,
+  "input_tokens": 354,
+  "latency_ms": 2368,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 93,
+  "raw_receipt_sha256": "173b0ea525505ba4be67bc9922740fdd45e42abdd84acbf69323798d51c9a61e",
+  "request_id": "a32d7f0113b026d48b0e17a1c26d84f0bcf9f7e27edc5ab9af729eff45beb957",
+  "response_text": "I don't have any information in the provided context that would allow me to answer your question about the registry code for Entity_7707939823C0BCF76470. I cannot find this entity or its associated registry code in the available data. If you have access to a specific database or system where this entity is registered, you may need to query that system directly, or you could provide additional context that might help me locate this information.",
+  "status": "succeeded",
+  "text_redacted": false
+}

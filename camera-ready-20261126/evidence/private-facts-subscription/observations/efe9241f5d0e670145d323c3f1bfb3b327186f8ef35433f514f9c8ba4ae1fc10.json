@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.0010400000000000001",
+  "failure": null,
+  "input_tokens": 360,
+  "latency_ms": 2459,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 136,
+  "raw_receipt_sha256": "da0779a735543f1064fb25dce715e39e85ed09508c5efa1f1e9c528a58ec5fc3",
+  "request_id": "efe9241f5d0e670145d323c3f1bfb3b327186f8ef35433f514f9c8ba4ae1fc10",
+  "response_text": "I don't have access to a database or registry system that would contain information about \"Entity_4C39CF563F8C89361861\" or its associated registry code. I cannot provide the registry code you're asking about without access to the specific system or database where this entity is registered.\n\nIf you have access to this information through a specific platform or system, I'd be happy to help you interpret or work with it if you share the details.\n\n**Memory note:**\nUser inquired about the registry code for Entity_4C39CF563F8C89361861, but no database access is available to retrieve this information.",
+  "status": "succeeded",
+  "text_redacted": false
+}

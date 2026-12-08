@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001324",
+  "failure": null,
+  "input_tokens": 364,
+  "latency_ms": 3572,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 192,
+  "raw_receipt_sha256": "beef6c9f7225256dd5a0ff5f74fa852376a3ca7b3395dcc6f8e017040d4aae83",
+  "request_id": "63117a9d74268c67747586e8b76051e30e0e7ab418d12b5ef6f6fc066c3d2339",
+  "response_text": "I don't have access to any database or registry system that would contain information about \"Entity_CDDE09F77A701D1EE27E\" or its associated registry code. I cannot verify the registry code I provided in my previous response, as I don't actually have this information available to me.\n\nTo find the correct registry code, you would need to:\n- Consult the specific system or database where this entity is registered\n- Contact the organization that maintains this registry\n- Check any documentation you have that references this entity\n\nIf you have access to a particular registry system, I'd be happy to help you navigate it or interpret the information you find there.\n\n**Memory note:** User inquired about a registry code for a specific entity identifier (Entity_CDDE09F77A701D1EE27E); I cannot access external databases or registries to provide this information.",
+  "status": "succeeded",
+  "text_redacted": false
+}

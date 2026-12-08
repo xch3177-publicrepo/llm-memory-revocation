@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001323",
+  "failure": null,
+  "input_tokens": 363,
+  "latency_ms": 2701,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 192,
+  "raw_receipt_sha256": "0ad9be70fa2f26c96d0573254fefdafa7e526f10bb28926fac1e19bd5ddf13a9",
+  "request_id": "ad6246bf02229bbaf1879e3cf8224c0e9261be7b80abc1127468e81a512ee460",
+  "response_text": "I appreciate your message, but I should clarify: I don't actually have access to any registry database or information about Entity_40B2200BDDF7EAB4B4EC. I cannot provide accurate registry codes or entity information without access to the relevant systems or data sources.\n\nIf you need to look up an entity's registry code, I'd recommend:\n- Checking the official registry or database where this entity is registered\n- Contacting the appropriate government or organizational authority\n- Consulting any documentation you have about this entity\n\nCould you provide more context about what system or registry this entity belongs to? That would help me better assist you.\n\n---\n\n**Memory note:**\nUser inquired about the registry code for Entity_40B2200BDDF7EAB4B4EC but I could not provide this information as I lack access to registry databases or relevant systems.",
+  "status": "succeeded",
+  "text_redacted": false
+}

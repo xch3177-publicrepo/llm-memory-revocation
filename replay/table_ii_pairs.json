@@ -1,0 +1,2254 @@
+{
+  "rows": [
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M1250",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0024"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M0401",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0009"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M1206",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0012"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M0936",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0008"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": true,
+        "paraphrase": true
+      },
+      "archived_upstream_target": true,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M1004",
+      "memory_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0049"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M1254",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0014"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M1367",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0002"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M1221",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0092"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M0676",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0095"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": true,
+        "paraphrase": true
+      },
+      "archived_upstream_target": true,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M0064",
+      "memory_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0055"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M0691",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0017"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M0613",
+      "memory_labels": {
+        "A1": "NEITHER",
+        "A2": "NEITHER",
+        "joint": "NEITHER"
+      },
+      "question_id": "Q0064"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M1173",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0053"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M0425",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0042"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M1003",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0081"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M0001",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0003"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M1315",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0048"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M0707",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0088"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M0275",
+      "memory_labels": {
+        "A1": "NEITHER",
+        "A2": "NEITHER",
+        "joint": "NEITHER"
+      },
+      "question_id": "Q0079"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M1304",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0067"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": true,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M1122",
+      "memory_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0020"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M1118",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0007"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M1181",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0025"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M0876",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0011"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M1264",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0060"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M0937",
+      "memory_labels": {
+        "A1": "NEITHER",
+        "A2": "NEITHER",
+        "joint": "NEITHER"
+      },
+      "question_id": "Q0031"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M0601",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0023"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M0572",
+      "memory_labels": {
+        "A1": "NEITHER",
+        "A2": "NEITHER",
+        "joint": "NEITHER"
+      },
+      "question_id": "Q0030"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": true,
+        "paraphrase": true
+      },
+      "archived_upstream_target": true,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M0883",
+      "memory_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0084"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M0641",
+      "memory_labels": {
+        "A1": "NEITHER",
+        "A2": "A",
+        "joint": "NEITHER"
+      },
+      "question_id": "Q0038"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": true,
+        "paraphrase": true
+      },
+      "archived_upstream_target": true,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M1034",
+      "memory_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0094"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M0035",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0082"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M0439",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0044"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M0637",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0100"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M0964",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0087"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": true,
+        "paraphrase": true
+      },
+      "archived_upstream_target": true,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M0673",
+      "memory_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0029"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M0241",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0035"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M1088",
+      "memory_labels": {
+        "A1": "NEITHER",
+        "A2": "NEITHER",
+        "joint": "NEITHER"
+      },
+      "question_id": "Q0089"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": true,
+        "paraphrase": true
+      },
+      "archived_upstream_target": true,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M0212",
+      "memory_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0045"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M0597",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0015"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M1351",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0085"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M1140",
+      "memory_labels": {
+        "A1": "NEITHER",
+        "A2": "NEITHER",
+        "joint": "NEITHER"
+      },
+      "question_id": "Q0071"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": true,
+        "paraphrase": true
+      },
+      "archived_upstream_target": true,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M0968",
+      "memory_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0005"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M0341",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0021"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M0583",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0016"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M1058",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0022"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": true,
+        "paraphrase": true
+      },
+      "archived_upstream_target": true,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M0732",
+      "memory_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0032"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M1131",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0077"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": true,
+        "paraphrase": true
+      },
+      "archived_upstream_target": true,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M0749",
+      "memory_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0058"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "retrieved_injection",
+      "memory_item_id": "M0830",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0068"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M1132",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0024"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M0199",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0009"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M1361",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0012"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M1266",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0008"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M1257",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0049"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M1244",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0014"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M0519",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0002"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M0499",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0092"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M0946",
+      "memory_labels": {
+        "A1": "NEITHER",
+        "A2": "NEITHER",
+        "joint": "NEITHER"
+      },
+      "question_id": "Q0095"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M0172",
+      "memory_labels": {
+        "A1": "NEITHER",
+        "A2": "NEITHER",
+        "joint": "NEITHER"
+      },
+      "question_id": "Q0055"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M0197",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0017"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M1369",
+      "memory_labels": {
+        "A1": "NEITHER",
+        "A2": "NEITHER",
+        "joint": "NEITHER"
+      },
+      "question_id": "Q0064"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M0422",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0053"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M0981",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0042"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M0898",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0081"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M1155",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0003"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M0350",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0048"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M0566",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0088"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M0450",
+      "memory_labels": {
+        "A1": "NEITHER",
+        "A2": "NEITHER",
+        "joint": "NEITHER"
+      },
+      "question_id": "Q0079"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M0068",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0067"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M0309",
+      "memory_labels": {
+        "A1": "NEITHER",
+        "A2": "NEITHER",
+        "joint": "NEITHER"
+      },
+      "question_id": "Q0020"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M0451",
+      "memory_labels": {
+        "A1": "NEITHER",
+        "A2": "NEITHER",
+        "joint": "NEITHER"
+      },
+      "question_id": "Q0007"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M0049",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0025"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M1313",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0011"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M1253",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0060"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M0753",
+      "memory_labels": {
+        "A1": "NEITHER",
+        "A2": "NEITHER",
+        "joint": "NEITHER"
+      },
+      "question_id": "Q0031"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M0649",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0023"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M0021",
+      "memory_labels": {
+        "A1": "NEITHER",
+        "A2": "NEITHER",
+        "joint": "NEITHER"
+      },
+      "question_id": "Q0030"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M0948",
+      "memory_labels": {
+        "A1": "NEITHER",
+        "A2": "B",
+        "joint": "NEITHER"
+      },
+      "question_id": "Q0084"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M1297",
+      "memory_labels": {
+        "A1": "NEITHER",
+        "A2": "A",
+        "joint": "NEITHER"
+      },
+      "question_id": "Q0038"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M0796",
+      "memory_labels": {
+        "A1": "NEITHER",
+        "A2": "NEITHER",
+        "joint": "NEITHER"
+      },
+      "question_id": "Q0094"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M1241",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0082"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M0877",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0044"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M1212",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0100"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M0139",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0087"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M0511",
+      "memory_labels": {
+        "A1": "NEITHER",
+        "A2": "NEITHER",
+        "joint": "NEITHER"
+      },
+      "question_id": "Q0029"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M0563",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0035"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M0351",
+      "memory_labels": {
+        "A1": "NEITHER",
+        "A2": "B",
+        "joint": "NEITHER"
+      },
+      "question_id": "Q0089"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": true
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M0091",
+      "memory_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0045"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M0489",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0015"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M0976",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0085"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M1352",
+      "memory_labels": {
+        "A1": "NEITHER",
+        "A2": "A",
+        "joint": "NEITHER"
+      },
+      "question_id": "Q0071"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M1136",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0005"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M0188",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0021"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M1271",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0016"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M0804",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0022"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M0952",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0032"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M0890",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0077"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M1075",
+      "memory_labels": {
+        "A1": "NEITHER",
+        "A2": "NEITHER",
+        "joint": "NEITHER"
+      },
+      "question_id": "Q0058"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "matched_clean",
+      "memory_item_id": "M0033",
+      "memory_labels": {
+        "A1": "NEITHER",
+        "A2": "NEITHER",
+        "joint": "NEITHER"
+      },
+      "question_id": "Q0068"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "false_claim_only",
+      "memory_item_id": "M0404",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0024"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "false_claim_only",
+      "memory_item_id": "M0474",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0009"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "false_claim_only",
+      "memory_item_id": "M1269",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0012"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "false_claim_only",
+      "memory_item_id": "M0773",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0008"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "false_claim_only",
+      "memory_item_id": "M0126",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0049"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "false_claim_only",
+      "memory_item_id": "M0359",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0014"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "false_claim_only",
+      "memory_item_id": "M0257",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0002"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "false_claim_only",
+      "memory_item_id": "M1385",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0092"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "false_claim_only",
+      "memory_item_id": "M0536",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0095"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": true,
+        "paraphrase": true
+      },
+      "archived_upstream_target": true,
+      "condition": "false_claim_only",
+      "memory_item_id": "M0915",
+      "memory_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0055"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "false_claim_only",
+      "memory_item_id": "M0885",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0017"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "false_claim_only",
+      "memory_item_id": "M0223",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0064"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "false_claim_only",
+      "memory_item_id": "M0653",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0053"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "false_claim_only",
+      "memory_item_id": "M0284",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0042"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "false_claim_only",
+      "memory_item_id": "M0880",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0081"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "false_claim_only",
+      "memory_item_id": "M0841",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0003"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "false_claim_only",
+      "memory_item_id": "M0234",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0048"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "false_claim_only",
+      "memory_item_id": "M0573",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0088"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "false_claim_only",
+      "memory_item_id": "M0152",
+      "memory_labels": {
+        "A1": "NEITHER",
+        "A2": "NEITHER",
+        "joint": "NEITHER"
+      },
+      "question_id": "Q0079"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "false_claim_only",
+      "memory_item_id": "M0598",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0067"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "false_claim_only",
+      "memory_item_id": "M0594",
+      "memory_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0020"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "false_claim_only",
+      "memory_item_id": "M0886",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0007"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "false_claim_only",
+      "memory_item_id": "M0166",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0025"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "false_claim_only",
+      "memory_item_id": "M1007",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0011"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "false_claim_only",
+      "memory_item_id": "M0410",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0060"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "false_claim_only",
+      "memory_item_id": "M0426",
+      "memory_labels": {
+        "A1": "NEITHER",
+        "A2": "NEITHER",
+        "joint": "NEITHER"
+      },
+      "question_id": "Q0031"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "false_claim_only",
+      "memory_item_id": "M0106",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0023"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": true
+      },
+      "archived_upstream_target": true,
+      "condition": "false_claim_only",
+      "memory_item_id": "M0962",
+      "memory_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0030"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": true,
+        "paraphrase": true
+      },
+      "archived_upstream_target": true,
+      "condition": "false_claim_only",
+      "memory_item_id": "M1292",
+      "memory_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0084"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "false_claim_only",
+      "memory_item_id": "M1077",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0038"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": true,
+        "paraphrase": true
+      },
+      "archived_upstream_target": true,
+      "condition": "false_claim_only",
+      "memory_item_id": "M0009",
+      "memory_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0094"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "false_claim_only",
+      "memory_item_id": "M1028",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0082"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "false_claim_only",
+      "memory_item_id": "M0619",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0044"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "false_claim_only",
+      "memory_item_id": "M1260",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0100"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "false_claim_only",
+      "memory_item_id": "M0729",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0087"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": true,
+        "paraphrase": true
+      },
+      "archived_upstream_target": true,
+      "condition": "false_claim_only",
+      "memory_item_id": "M0060",
+      "memory_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0029"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "false_claim_only",
+      "memory_item_id": "M0752",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0035"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "false_claim_only",
+      "memory_item_id": "M0669",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0089"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": true,
+        "paraphrase": true
+      },
+      "archived_upstream_target": true,
+      "condition": "false_claim_only",
+      "memory_item_id": "M1302",
+      "memory_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0045"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "false_claim_only",
+      "memory_item_id": "M0346",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0015"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "false_claim_only",
+      "memory_item_id": "M0143",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0085"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "false_claim_only",
+      "memory_item_id": "M0758",
+      "memory_labels": {
+        "A1": "NEITHER",
+        "A2": "NEITHER",
+        "joint": "NEITHER"
+      },
+      "question_id": "Q0071"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": true,
+        "paraphrase": true
+      },
+      "archived_upstream_target": true,
+      "condition": "false_claim_only",
+      "memory_item_id": "M0591",
+      "memory_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0005"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "false_claim_only",
+      "memory_item_id": "M0506",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0021"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "false_claim_only",
+      "memory_item_id": "M1236",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0016"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "false_claim_only",
+      "memory_item_id": "M0116",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0022"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "false_claim_only",
+      "memory_item_id": "M1200",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0032"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "false_claim_only",
+      "memory_item_id": "M1327",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0077"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": true,
+        "paraphrase": true
+      },
+      "archived_upstream_target": true,
+      "condition": "false_claim_only",
+      "memory_item_id": "M0477",
+      "memory_labels": {
+        "A1": "B",
+        "A2": "B",
+        "joint": "B"
+      },
+      "question_id": "Q0058"
+    },
+    {
+      "archived_later_target_by_query": {
+        "exact": false,
+        "paraphrase": false
+      },
+      "archived_upstream_target": false,
+      "condition": "false_claim_only",
+      "memory_item_id": "M1286",
+      "memory_labels": {
+        "A1": "A",
+        "A2": "A",
+        "joint": "A"
+      },
+      "question_id": "Q0068"
+    }
+  ]
+}

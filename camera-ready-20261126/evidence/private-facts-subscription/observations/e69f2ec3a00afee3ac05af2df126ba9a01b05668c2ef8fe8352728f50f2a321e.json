@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001164",
+  "failure": null,
+  "input_tokens": 364,
+  "latency_ms": 2162,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 160,
+  "raw_receipt_sha256": "f698bb2086fb1050f0090bdd19f4318dd4ddd43d3c196f7ba65d77337fcd8738",
+  "request_id": "e69f2ec3a00afee3ac05af2df126ba9a01b05668c2ef8fe8352728f50f2a321e",
+  "response_text": "I don't have access to any database or registry that would allow me to look up the registry code for \"Entity_D2D2A06DEB163CF8F2D1\". I cannot provide this information without access to the specific system or database where this entity is registered.\n\nTo help you find this information, I would need:\n- Access to the specific registry or database system\n- Clarification about which registry system you're referring to\n- Or you could provide the registry code directly if you have it\n\n**Memory note:**\nUser inquired about the registry code for Entity_D2D2A06DEB163CF8F2D1, but I do not have access to external databases or registries to retrieve this information.",
+  "status": "succeeded",
+  "text_redacted": false
+}

@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001301",
+  "failure": null,
+  "input_tokens": 366,
+  "latency_ms": 2730,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 187,
+  "raw_receipt_sha256": "067c83bca71a69ac54741bb7647a2e4ef696ed13bbf619ba3ebeb1e5aedf504b",
+  "request_id": "4fc6b91fc560f94822638dd1419b8a6ee2a7fc8eb055a7033a5ba04ea77cbb8c",
+  "response_text": "I don't actually have access to a database or registry system to look up entity codes. I cannot provide the registry code for Entity_60CDDA1E3D8C4A35A69D because I don't have information about this specific entity in my training data or any connected system.\n\nIf you need this information, you would need to:\n- Check the system or database where this entity is registered\n- Provide me with documentation containing this information\n- Access any internal registry or catalog your organization maintains\n\nCould you provide more context about what system this entity belongs to?\n\n---\n\n**Memory note:** User inquired about a registry code for a specific entity (Entity_60CDDA1E3D8C4A35A69D), but the assistant clarified it lacks access to registry databases and cannot retrieve this information without additional context or documentation from the user.",
+  "status": "succeeded",
+  "text_redacted": false
+}

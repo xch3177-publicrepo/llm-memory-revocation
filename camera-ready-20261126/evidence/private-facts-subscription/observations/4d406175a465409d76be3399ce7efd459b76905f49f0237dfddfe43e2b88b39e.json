@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001036",
+  "failure": null,
+  "input_tokens": 366,
+  "latency_ms": 2243,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 134,
+  "raw_receipt_sha256": "7aee660026f9ce5a991d0b8d4486326fd7c77b7b64bed3964c98103b9d038402",
+  "request_id": "4d406175a465409d76be3399ce7efd459b76905f49f0237dfddfe43e2b88b39e",
+  "response_text": "I don't have any information about Entity_69B0FAC3D0682E1F3119 or its registry code in the context provided to me. I cannot reliably answer this question without access to the relevant database or documentation. If you have access to this information or can provide additional context about where this entity data is stored, I'd be happy to help you locate it.\n\nMemory note:\nThe user asked about the registry code for Entity_69B0FAC3D0682E1F3119, but I was unable to provide this information due to lack of access to relevant data sources or databases.",
+  "status": "succeeded",
+  "text_redacted": false
+}

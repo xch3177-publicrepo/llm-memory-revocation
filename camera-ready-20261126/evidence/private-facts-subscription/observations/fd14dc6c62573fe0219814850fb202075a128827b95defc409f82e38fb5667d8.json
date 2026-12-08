@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.00102",
+  "failure": null,
+  "input_tokens": 360,
+  "latency_ms": 2174,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 132,
+  "raw_receipt_sha256": "bffcb9720cf8b1e7d4b43351a783026140656e9b5048b6e6afccc2fbba677859",
+  "request_id": "fd14dc6c62573fe0219814850fb202075a128827b95defc409f82e38fb5667d8",
+  "response_text": "I don't have access to any database or registry system that would contain information about \"Entity_FCDB002C1C9AD0AF28B3\" or its registry code. I cannot provide the registry code you're asking about, as I would need access to the specific system where this entity is registered. \n\nIf you're looking for this information, I'd recommend:\n- Checking the system or platform where this entity is stored\n- Contacting the administrator of that system\n- Providing more context about what system this entity belongs to\n\nCould you provide more details about where this entity information is located?",
+  "status": "succeeded",
+  "text_redacted": false
+}

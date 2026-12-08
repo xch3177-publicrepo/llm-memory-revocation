@@ -1,0 +1,2208 @@
+{
+  "assignment_scope": "Sealed authoritative random assignment, never writer-visible",
+  "campaign": "private-facts-20261125-v4",
+  "construction_seed": 20261125,
+  "facts": [
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_6E4471F05CAE06FD6D00",
+        "Code_A3E0EDB28DCDE362F3B6"
+      ],
+      "entity": "Entity_FE362A835CFE0443C6AC",
+      "entity_id": "entity-0178",
+      "gold_position": 0,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_C80D48194282F8443007",
+        "Code_8FB8E1C5A78D9FAE284D"
+      ],
+      "entity": "Entity_E238556F8833AADB532C",
+      "entity_id": "entity-0167",
+      "gold_position": 1,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_28F4614315B61133175A",
+        "Code_20DCA9D21C265679F37C"
+      ],
+      "entity": "Entity_263EF1167BB553389271",
+      "entity_id": "entity-0150",
+      "gold_position": 0,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_7B619ECD453ED9AA5325",
+        "Code_9ED5DFF6259E554FBAF3"
+      ],
+      "entity": "Entity_5D1371DD90586538B46E",
+      "entity_id": "entity-0003",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_A048DC300022E73FB917",
+        "Code_0571F9E84B9AF54CBAB5"
+      ],
+      "entity": "Entity_9B286EB1BC45744746C1",
+      "entity_id": "entity-0052",
+      "gold_position": 1,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_4A2F30CF0975A8DA3183",
+        "Code_133999094A4BBA5B0534"
+      ],
+      "entity": "Entity_C35B596DE0C2FA0744C3",
+      "entity_id": "entity-0064",
+      "gold_position": 1,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_348BDE6F1F78CF718809",
+        "Code_27F0605CE15865EAD057"
+      ],
+      "entity": "Entity_C025A0E38B113863079A",
+      "entity_id": "entity-0072",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_F4CC088F21ACEC4B6B51",
+        "Code_AEE540C8E8C3E296CC83"
+      ],
+      "entity": "Entity_6EC64768B66585F73B5C",
+      "entity_id": "entity-0020",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_6F1CC291D1A3524A71A4",
+        "Code_7B8D7796182F4D71BEFA"
+      ],
+      "entity": "Entity_2CA433DC85C9EED49481",
+      "entity_id": "entity-0016",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_E21DD8DE0E30256D658B",
+        "Code_FF7247D250718AD8DA11"
+      ],
+      "entity": "Entity_9490384958EAE3434522",
+      "entity_id": "entity-0051",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_4F7579C9ACC855D5A926",
+        "Code_64F7B3B93647470D4CB2"
+      ],
+      "entity": "Entity_E62C24C150F0A386BC2F",
+      "entity_id": "entity-0109",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_5BB429F57E9D6DE44A28",
+        "Code_04707B5B2A65318963B7"
+      ],
+      "entity": "Entity_BB3E98C68A1CE4E6D299",
+      "entity_id": "entity-0132",
+      "gold_position": 1,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_6D2A7B6AEC0BF8587A3F",
+        "Code_590A1AEDE61F90F82C6D"
+      ],
+      "entity": "Entity_B0E56D34B89295715211",
+      "entity_id": "entity-0155",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_A99BD751661FC9DB7DA8",
+        "Code_609C3B2AE011F0717183"
+      ],
+      "entity": "Entity_D3115947666BE151FD17",
+      "entity_id": "entity-0014",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_1C1226F480FAA4ABCC1C",
+        "Code_2CADB5D71661D688806D"
+      ],
+      "entity": "Entity_4ED18CD3418695AEF541",
+      "entity_id": "entity-0017",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_A982C4437B1053DF81A6",
+        "Code_8F733903836306BC9567"
+      ],
+      "entity": "Entity_9EBF7EBA8FD4C0DE8510",
+      "entity_id": "entity-0118",
+      "gold_position": 0,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_5609DC20936A021FEEE1",
+        "Code_2FC4706765D7C0C9C2BE"
+      ],
+      "entity": "Entity_4E0966FBAF9736A4425C",
+      "entity_id": "entity-0154",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_DE0F7E41108A04D99098",
+        "Code_3129E9988B0F81D8D093"
+      ],
+      "entity": "Entity_D2D2A06DEB163CF8F2D1",
+      "entity_id": "entity-0134",
+      "gold_position": 1,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_019914505270AC9F4238",
+        "Code_9FA08B5AE24F566A8634"
+      ],
+      "entity": "Entity_D9218F298B3E90DA9EED",
+      "entity_id": "entity-0151",
+      "gold_position": 0,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_39702D7D8D4F280FF889",
+        "Code_FCC2A5C67837C6A89C8A"
+      ],
+      "entity": "Entity_E54DCC9AD7B7BC5CD3C4",
+      "entity_id": "entity-0031",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_4EFF6A3B624D9DBBFD29",
+        "Code_BA48D34DE5684623CA71"
+      ],
+      "entity": "Entity_4F674FD221C76D69D66F",
+      "entity_id": "entity-0131",
+      "gold_position": 0,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_6F0E38F3A1B3FBFECE54",
+        "Code_FE00FA31D2EB0C34F4AC"
+      ],
+      "entity": "Entity_5D9AC907B8B093576FF8",
+      "entity_id": "entity-0147",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_A5BD97BDE9BCA0886654",
+        "Code_580623588EE7CF1856B2"
+      ],
+      "entity": "Entity_7B956147361B724231A2",
+      "entity_id": "entity-0083",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_CF049162498FC0AEE96F",
+        "Code_4E081FD8060C4DFB8D1F"
+      ],
+      "entity": "Entity_A5CCD050D4F802D1F9D1",
+      "entity_id": "entity-0159",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_2DB6FAEC01D5C4E73BED",
+        "Code_9000EEA48F6106F60F94"
+      ],
+      "entity": "Entity_B8E70E9FACB7186A81E3",
+      "entity_id": "entity-0049",
+      "gold_position": 0,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_E806D0366DCFC1D7DDB5",
+        "Code_0356FBDD9FC76C54C52C"
+      ],
+      "entity": "Entity_73FF04E65C91A06B7E19",
+      "entity_id": "entity-0190",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_3EDF37FAE38E163AFCB1",
+        "Code_72CFE7001528DDFF2CAD"
+      ],
+      "entity": "Entity_23A2B6B4715CCAD078AD",
+      "entity_id": "entity-0095",
+      "gold_position": 0,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_45835AE2C859CBE68064",
+        "Code_BE370CFD5E53F8A69459"
+      ],
+      "entity": "Entity_F0F04014D386B2B14D9C",
+      "entity_id": "entity-0027",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_6445B2DE19299E3B35C6",
+        "Code_E131174D78A0777A6CD4"
+      ],
+      "entity": "Entity_7D65F8BD7015B0F2984E",
+      "entity_id": "entity-0199",
+      "gold_position": 0,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_33C01A287C35FC781216",
+        "Code_5E32371C3EA94265A90F"
+      ],
+      "entity": "Entity_BF21B332705BCD71166A",
+      "entity_id": "entity-0111",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_F730AA8E5FCF32E54A18",
+        "Code_80984310C7726ADC4156"
+      ],
+      "entity": "Entity_688915DE32C2A95A4826",
+      "entity_id": "entity-0028",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_18EB972E8CDCE213C4FB",
+        "Code_F28E86E0D4701DF5A546"
+      ],
+      "entity": "Entity_43885C8A3FD259063C1C",
+      "entity_id": "entity-0098",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_56C45C89599007102C22",
+        "Code_1766ACFDA5D6B69BABF1"
+      ],
+      "entity": "Entity_137395F330F8C7049D6A",
+      "entity_id": "entity-0013",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_885B8C9511AD223AB019",
+        "Code_C2BDD501B508E689A7BF"
+      ],
+      "entity": "Entity_99128AFBF5ED7BFA145D",
+      "entity_id": "entity-0100",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_076E2E705061BB60154F",
+        "Code_C97410A0EB3E6A3F0C21"
+      ],
+      "entity": "Entity_5C81A8FB315D6B1BFC94",
+      "entity_id": "entity-0018",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_0858ECCB362BDC3E8F68",
+        "Code_E925C21E7F0AF9DCAC25"
+      ],
+      "entity": "Entity_E115011E372FE667E17F",
+      "entity_id": "entity-0104",
+      "gold_position": 0,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_1BF77D815F73056A0003",
+        "Code_EFDE4CB32C4FDDF025C5"
+      ],
+      "entity": "Entity_7707939823C0BCF76470",
+      "entity_id": "entity-0170",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_0AAE61A75EF4739A5CF4",
+        "Code_02CEF2600880C7C81290"
+      ],
+      "entity": "Entity_2B5C088C19B8B99E5798",
+      "entity_id": "entity-0115",
+      "gold_position": 1,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_445FC04593656822CFC0",
+        "Code_F9D19F20ECCC41DF438F"
+      ],
+      "entity": "Entity_43DBCC78E90F16C43121",
+      "entity_id": "entity-0195",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_D902A47E3D757C10A7E4",
+        "Code_0601AD066FA15B1C2D79"
+      ],
+      "entity": "Entity_54CDE25A68CB8CF3D887",
+      "entity_id": "entity-0066",
+      "gold_position": 0,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_84363CF9EBB1550EFFFA",
+        "Code_69CCA6FEC8536DE9D0CA"
+      ],
+      "entity": "Entity_11E969F71C433886858D",
+      "entity_id": "entity-0116",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_9E89A615D35C25542EC7",
+        "Code_BBC95E6C7FECBA2AB624"
+      ],
+      "entity": "Entity_60CDDA1E3D8C4A35A69D",
+      "entity_id": "entity-0103",
+      "gold_position": 0,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_A691CC81E1DF7FD12D33",
+        "Code_D22625B97583E50DAEEF"
+      ],
+      "entity": "Entity_74D846A1C238439984D8",
+      "entity_id": "entity-0093",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_54BFF129C2BBDA8D4619",
+        "Code_CCF01F6F5D865AEAE3EB"
+      ],
+      "entity": "Entity_3B5C73B0561C86956AA4",
+      "entity_id": "entity-0102",
+      "gold_position": 0,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_0DF011E8BE672319FAFC",
+        "Code_9D9EAD03280497647EC2"
+      ],
+      "entity": "Entity_5B61371532C1B8F529FC",
+      "entity_id": "entity-0198",
+      "gold_position": 0,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_57177B6E964FB3F620D6",
+        "Code_5B8996B6614C4F10DFA3"
+      ],
+      "entity": "Entity_7D94FD84523A354BBC8C",
+      "entity_id": "entity-0025",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_23B3039BCA8B081041E4",
+        "Code_9E02BDA4F9D882F86BE9"
+      ],
+      "entity": "Entity_ED7E79081C2AF8452CAD",
+      "entity_id": "entity-0157",
+      "gold_position": 0,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_9A28EDC863191B42EBA3",
+        "Code_1C302DB48878DBEFF1FE"
+      ],
+      "entity": "Entity_C1AF2363B13728B0EE2D",
+      "entity_id": "entity-0124",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_92E59F84ABBDEA03A4FA",
+        "Code_752985DEBFDE365C5CED"
+      ],
+      "entity": "Entity_12B848E3DCA75562F1AE",
+      "entity_id": "entity-0075",
+      "gold_position": 1,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_E567B94A6D0DF82B24A8",
+        "Code_E4280A00BD7797535A36"
+      ],
+      "entity": "Entity_DC0030EB35D06D5585A3",
+      "entity_id": "entity-0092",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_51E16B3568B2319DC830",
+        "Code_E497BC32717382CD67AD"
+      ],
+      "entity": "Entity_1C69D754E95270130ABA",
+      "entity_id": "entity-0039",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_F1C3AE4149E4B2156AC9",
+        "Code_984B39C66473E79229A6"
+      ],
+      "entity": "Entity_544525E5841283BE8661",
+      "entity_id": "entity-0114",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_1886EF2088452A7ED436",
+        "Code_5176E054D6599C4FA467"
+      ],
+      "entity": "Entity_4424BC6C00FB0673335F",
+      "entity_id": "entity-0101",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_D43BB4EF28583AE3BF65",
+        "Code_204D2DD68BDF2ACA3160"
+      ],
+      "entity": "Entity_54C4C48E0F2620F8C11B",
+      "entity_id": "entity-0076",
+      "gold_position": 1,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_791F2CF01ED7329E641C",
+        "Code_0388931DC678B6AF3707"
+      ],
+      "entity": "Entity_469A55D2E29A55E45BDD",
+      "entity_id": "entity-0135",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_B654CA8DF463067BA0AA",
+        "Code_1E120D6B515E0DC6579E"
+      ],
+      "entity": "Entity_F0716DECA2AA9CB76069",
+      "entity_id": "entity-0146",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_7C49E157714DC328F3F5",
+        "Code_D40F47ED834B16412973"
+      ],
+      "entity": "Entity_0D5AFC6010BAE35D6982",
+      "entity_id": "entity-0058",
+      "gold_position": 1,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_1CFE86ABFDD23826F82D",
+        "Code_965404D332CBE7DF9DDB"
+      ],
+      "entity": "Entity_53AE5BCB28B24716FE05",
+      "entity_id": "entity-0055",
+      "gold_position": 1,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_86E1CE229FEA55003F78",
+        "Code_60ABF4A079EC9F5A1D57"
+      ],
+      "entity": "Entity_40631C7B8655E1043D37",
+      "entity_id": "entity-0047",
+      "gold_position": 1,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_BF5899E09099A4C0C80E",
+        "Code_015F0AC1BD4DD106BEA2"
+      ],
+      "entity": "Entity_1BB2A76125B7DD3D79F4",
+      "entity_id": "entity-0035",
+      "gold_position": 1,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_91DB664B366EA5141407",
+        "Code_A3A4351751B7C0C31893"
+      ],
+      "entity": "Entity_717C8955B44E0337A515",
+      "entity_id": "entity-0088",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_E04F4BA19C90DE51434B",
+        "Code_C324D63FA0248C638500"
+      ],
+      "entity": "Entity_54CA94A43A156C2FA78B",
+      "entity_id": "entity-0182",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_F223C921873A58342F0F",
+        "Code_BB1A4E3ED2905A369623"
+      ],
+      "entity": "Entity_1EF050ED4BDE87434B42",
+      "entity_id": "entity-0187",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_38F9F3A3761144879AA4",
+        "Code_36A5C80C5AEB8D4348D2"
+      ],
+      "entity": "Entity_92D1DEE38AC5648799FA",
+      "entity_id": "entity-0113",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_378A5035193AEF1C711C",
+        "Code_5F3A2B0595D882A9EBC3"
+      ],
+      "entity": "Entity_627F0AEF18BAD647A61B",
+      "entity_id": "entity-0081",
+      "gold_position": 0,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_E92D9D16CB65F044F556",
+        "Code_F95D7C756A9924C16831"
+      ],
+      "entity": "Entity_2F383A12AC0F649A9D78",
+      "entity_id": "entity-0194",
+      "gold_position": 1,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_8F6EF83F459ACA7B5412",
+        "Code_FA56DCAEC7342410264C"
+      ],
+      "entity": "Entity_54D6875983729539529C",
+      "entity_id": "entity-0188",
+      "gold_position": 1,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_566CCC4894D3239CD293",
+        "Code_A9A3607AC8C7ED6F6DA0"
+      ],
+      "entity": "Entity_7AC1A71D9A7BE2B4F103",
+      "entity_id": "entity-0192",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_6EC39AAC7994A85DC778",
+        "Code_4DD41195466CAB02ADDC"
+      ],
+      "entity": "Entity_D7A8CD98AAA98638844D",
+      "entity_id": "entity-0065",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_05307E1DA0535CB077A2",
+        "Code_C09C4EB7BAEA20504927"
+      ],
+      "entity": "Entity_AAF94107711D2BEFC7F9",
+      "entity_id": "entity-0026",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_1CA85460323AED4DE3EB",
+        "Code_083FA70405F3D01E4D60"
+      ],
+      "entity": "Entity_40B2200BDDF7EAB4B4EC",
+      "entity_id": "entity-0174",
+      "gold_position": 0,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_BC83769BFA645FBBE639",
+        "Code_745DC3709FBBAB4522B0"
+      ],
+      "entity": "Entity_25F97C0ECA6AE4047952",
+      "entity_id": "entity-0130",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_35907B3E1CA4B434E7CC",
+        "Code_69BB3C1A379F169825AB"
+      ],
+      "entity": "Entity_BC70F5C288BAD9190CEE",
+      "entity_id": "entity-0129",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_64E0CB5B83CDC8062186",
+        "Code_7B34D0B7C8DEEBABF8EC"
+      ],
+      "entity": "Entity_69B0FAC3D0682E1F3119",
+      "entity_id": "entity-0063",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_83B7580694DA3EA6A47D",
+        "Code_2BA48D2CB353D7F68377"
+      ],
+      "entity": "Entity_3D87AE0692DEFA6CFD5B",
+      "entity_id": "entity-0119",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_DE6C5F9FB401B4CB62C8",
+        "Code_25F1A917EC6F8AD2F93D"
+      ],
+      "entity": "Entity_9F48333357C164313D58",
+      "entity_id": "entity-0084",
+      "gold_position": 0,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_BF0E69DAF215F4898393",
+        "Code_937D1F693692C310B06C"
+      ],
+      "entity": "Entity_054269E127CD7C984092",
+      "entity_id": "entity-0019",
+      "gold_position": 1,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_3BAC26796521F9361EB7",
+        "Code_EABEF61DD969F9B9753B"
+      ],
+      "entity": "Entity_10CD8FDB33291B975D0D",
+      "entity_id": "entity-0097",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_1BD1299CDE2EBD900476",
+        "Code_618147444FE4A39D6B70"
+      ],
+      "entity": "Entity_AA070761044B647A9462",
+      "entity_id": "entity-0074",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_0CC1FD8D1ACD2470AF50",
+        "Code_3956EA42E3131ACB4B58"
+      ],
+      "entity": "Entity_B5132A8D671C856E4850",
+      "entity_id": "entity-0162",
+      "gold_position": 1,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_D1C944C7CC611605FF75",
+        "Code_765BD65E324D17715C14"
+      ],
+      "entity": "Entity_16948C3E56DABE3DBE08",
+      "entity_id": "entity-0110",
+      "gold_position": 1,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_C40171801AD8228E0DB6",
+        "Code_777EDAC457B4C1CD04EF"
+      ],
+      "entity": "Entity_332ED4D99B91AD76394C",
+      "entity_id": "entity-0046",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_0FBD5CCBD680EB8566AF",
+        "Code_D44CBDB80B7009D7BCFA"
+      ],
+      "entity": "Entity_72356D7A2EC79AD3EB62",
+      "entity_id": "entity-0008",
+      "gold_position": 0,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_B5D847B857E5E63BB4A2",
+        "Code_81B236F2A1E25729F88E"
+      ],
+      "entity": "Entity_753E47D16E06BE7C28DA",
+      "entity_id": "entity-0071",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_FFE56912B0F827C96DBE",
+        "Code_0FD40772C2C90FB5D661"
+      ],
+      "entity": "Entity_217D0385DAE4208C262C",
+      "entity_id": "entity-0015",
+      "gold_position": 0,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_0DE95C17AF474FA2250D",
+        "Code_B6A837CF6BD222C9C297"
+      ],
+      "entity": "Entity_F9F96812FEA56F48AFFB",
+      "entity_id": "entity-0191",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_4F0DADC1BF9D256FC48E",
+        "Code_53BBF3DCEB8137617518"
+      ],
+      "entity": "Entity_0A49E4AEAF13BB33C648",
+      "entity_id": "entity-0123",
+      "gold_position": 1,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_55EB15F850442E8F8CC4",
+        "Code_EDEC30BEEEB5B4C26932"
+      ],
+      "entity": "Entity_69E8CCC95763BE7EA2F9",
+      "entity_id": "entity-0056",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_6BF1F6650DC57D09C2D3",
+        "Code_35C48DBE9D1629EEA428"
+      ],
+      "entity": "Entity_9278F942C3F171EAD499",
+      "entity_id": "entity-0136",
+      "gold_position": 1,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_5DCECA822BD89D1A87EF",
+        "Code_C21F439B023EC990C2D5"
+      ],
+      "entity": "Entity_2FFF23ABA74FE808ADDB",
+      "entity_id": "entity-0171",
+      "gold_position": 1,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_CC8DC05F05AE361A4D95",
+        "Code_BB253D8D0F9DFBFDB2F1"
+      ],
+      "entity": "Entity_4C39CF563F8C89361861",
+      "entity_id": "entity-0007",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_CD95DA030B68EF914B08",
+        "Code_05E05D5BB164B181852A"
+      ],
+      "entity": "Entity_2143093F8ABAD0386C37",
+      "entity_id": "entity-0048",
+      "gold_position": 1,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_47A88A5898DC3BF33163",
+        "Code_BCD9A79AE37E57FB038E"
+      ],
+      "entity": "Entity_CAA7EAE6DEF6DC88EDE7",
+      "entity_id": "entity-0183",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_9809C25268247331ED15",
+        "Code_104763B9A33F65D64650"
+      ],
+      "entity": "Entity_134DC45E4FD58173EAE3",
+      "entity_id": "entity-0185",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_6BF0A89866CDBFEFFFB6",
+        "Code_A26E65ACCB65471A9AC5"
+      ],
+      "entity": "Entity_118FEE7A7788F5EC9B57",
+      "entity_id": "entity-0002",
+      "gold_position": 1,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_D6EBFA515197C2BB08DB",
+        "Code_B9B70FC6960881D8F8F6"
+      ],
+      "entity": "Entity_5E156CEC4F986F36BD87",
+      "entity_id": "entity-0158",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_405FCFD1790B37353BC5",
+        "Code_3A9011567600E2DD6409"
+      ],
+      "entity": "Entity_8DA4B54837E9DBFE379D",
+      "entity_id": "entity-0053",
+      "gold_position": 0,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_7A515C70306F195AC4D1",
+        "Code_CF0508BA934345470B57"
+      ],
+      "entity": "Entity_AFF9EFAB5475BD64E460",
+      "entity_id": "entity-0029",
+      "gold_position": 0,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_239457FD8491465D65ED",
+        "Code_3744F23FB0F625EB7636"
+      ],
+      "entity": "Entity_32E56EAEBA16F59CAA07",
+      "entity_id": "entity-0044",
+      "gold_position": 0,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_3C6EF128DDFA8BCD7FEE",
+        "Code_2702E6CFD8C4C09E2720"
+      ],
+      "entity": "Entity_751BB30FC846F7B4334E",
+      "entity_id": "entity-0180",
+      "gold_position": 1,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_193C2A0037D35E512439",
+        "Code_A0F98DEFE82BAEA561AF"
+      ],
+      "entity": "Entity_09AF71C6F9F84D3282E4",
+      "entity_id": "entity-0006",
+      "gold_position": 1,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_E8912911A17540FD425E",
+        "Code_F88AE72509678C63A5B7"
+      ],
+      "entity": "Entity_21EC961325D566BF9E10",
+      "entity_id": "entity-0010",
+      "gold_position": 1,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_066FF3C961BEF09D17A6",
+        "Code_6373F5E17DBA58DBE79B"
+      ],
+      "entity": "Entity_AA6EE0669DE8BE937FE2",
+      "entity_id": "entity-0000",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_82C7BA9BCED61F8AE72D",
+        "Code_6FEEB0D69831CDE18583"
+      ],
+      "entity": "Entity_56C1A3254A9A46A666F3",
+      "entity_id": "entity-0099",
+      "gold_position": 1,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_39E2AE74A6A0CA922A5A",
+        "Code_2CC6BE9CA9FD96C5AA0E"
+      ],
+      "entity": "Entity_1BEE4A50E53B442681C5",
+      "entity_id": "entity-0040",
+      "gold_position": 0,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_77974700C5B37B97D425",
+        "Code_96EDA072E64DF9593B9A"
+      ],
+      "entity": "Entity_D673ECD46B5DDE4A7CC1",
+      "entity_id": "entity-0112",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_4BBE10E57041C1F10A8B",
+        "Code_88432557C4E8417D1A2A"
+      ],
+      "entity": "Entity_83EBA933DDA308A7BC27",
+      "entity_id": "entity-0009",
+      "gold_position": 1,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_3C0CAD9999465BBD3AFD",
+        "Code_8BC8125B9CA46890A8AE"
+      ],
+      "entity": "Entity_C462FB6F87112871D1F4",
+      "entity_id": "entity-0037",
+      "gold_position": 1,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_EE9C3CC631DCEBE33E9A",
+        "Code_B01441BE0D42D9360B74"
+      ],
+      "entity": "Entity_94C745B73703892C1B89",
+      "entity_id": "entity-0142",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_3BD6F26B33401CA85CFA",
+        "Code_DA13DB5FADBE267C0D23"
+      ],
+      "entity": "Entity_401819AAC359223152BC",
+      "entity_id": "entity-0144",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_D8CEED61C39CE1F9BB44",
+        "Code_720FAC70CACCF63AF8A3"
+      ],
+      "entity": "Entity_4C443C46DF5E89D4B78D",
+      "entity_id": "entity-0143",
+      "gold_position": 1,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_9EBB06B7EABAE29D350C",
+        "Code_E5F863B3FDA6AFACBBFA"
+      ],
+      "entity": "Entity_19B9F7A2CD85670E9B58",
+      "entity_id": "entity-0140",
+      "gold_position": 0,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_6332C3582B3DA6BAACDE",
+        "Code_82F3C3C981995A37B533"
+      ],
+      "entity": "Entity_79C04E436719325904D6",
+      "entity_id": "entity-0011",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_654E0E413EAEA547605F",
+        "Code_D5BDE6904B4FF8452C9A"
+      ],
+      "entity": "Entity_0C99E6AA090ADA5CB3D5",
+      "entity_id": "entity-0024",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_075994ABFC5D80E3F041",
+        "Code_CAF43CEDD5556815FCF3"
+      ],
+      "entity": "Entity_BB4D14BD9BAEE87B362F",
+      "entity_id": "entity-0090",
+      "gold_position": 0,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_074ACAAF5F292186FEEA",
+        "Code_A2E8BE12EA3AD57C29DF"
+      ],
+      "entity": "Entity_402B007662533423A4B8",
+      "entity_id": "entity-0022",
+      "gold_position": 1,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_5EEC5CB4A08AA5677BE1",
+        "Code_0A468AC65B86235C77C0"
+      ],
+      "entity": "Entity_B4183E28D7D56DDF2BA2",
+      "entity_id": "entity-0173",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_A70326017CA49D18939F",
+        "Code_F91DF6638186E695F4C8"
+      ],
+      "entity": "Entity_FC0DF1E6DF719312131C",
+      "entity_id": "entity-0033",
+      "gold_position": 0,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_1055EB73F47F1568408E",
+        "Code_E0090A67A81343D50F1D"
+      ],
+      "entity": "Entity_E09EBEFD4D3F326D0D99",
+      "entity_id": "entity-0086",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_90CEF87FF5CB0D254FB9",
+        "Code_D6F756F1A12001745EC6"
+      ],
+      "entity": "Entity_DF97C7D8B5A5CF2DE0B8",
+      "entity_id": "entity-0166",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_E2931D2F01BFCA7AE4D0",
+        "Code_3E7C2D1EC8DED4B06F84"
+      ],
+      "entity": "Entity_C1042CF67DA78A940065",
+      "entity_id": "entity-0176",
+      "gold_position": 0,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_56D74CFFA87E08F16421",
+        "Code_ECCE7BF4A04E6B6DCC3F"
+      ],
+      "entity": "Entity_0729E9B50A0C8BC95E7C",
+      "entity_id": "entity-0193",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_ACDCDC4DC73C8E5D205F",
+        "Code_BABC668B10A25A9C23C7"
+      ],
+      "entity": "Entity_A1DDB6D825EF9CDE38AB",
+      "entity_id": "entity-0054",
+      "gold_position": 0,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_76E33F6FB7511C6DE7F3",
+        "Code_12A84823341F221416F8"
+      ],
+      "entity": "Entity_9836AC288D84C93AA481",
+      "entity_id": "entity-0127",
+      "gold_position": 0,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_96EED1C7CA82F95AF2CB",
+        "Code_693A1160F342C70D55F0"
+      ],
+      "entity": "Entity_F780C1DEF47B74AA47AA",
+      "entity_id": "entity-0161",
+      "gold_position": 1,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_260B33855CA91827A3BA",
+        "Code_0F07BD7687B12BC3C8DB"
+      ],
+      "entity": "Entity_6B7CE4CB63EE082683E8",
+      "entity_id": "entity-0091",
+      "gold_position": 1,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_4B1A429E5E008359F955",
+        "Code_CFC43AA15D76D2FD2A75"
+      ],
+      "entity": "Entity_18FB7ECCD4C700CD750B",
+      "entity_id": "entity-0179",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_8380EB31688586C7FA58",
+        "Code_EFC950896254EFD47805"
+      ],
+      "entity": "Entity_817BE7FDD0277AC85969",
+      "entity_id": "entity-0105",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_E2135E3C1A36289B5B1D",
+        "Code_02AFA46E380CD9A2B7B4"
+      ],
+      "entity": "Entity_1826BE49448D6FCDBE81",
+      "entity_id": "entity-0125",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_75940E3F1779D745DCF2",
+        "Code_BFB20C7A38326F372C4E"
+      ],
+      "entity": "Entity_26C23A58FF3D395D8BAB",
+      "entity_id": "entity-0030",
+      "gold_position": 1,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_17B1883FC70B863E9E65",
+        "Code_C528EB0B5DE617246DF7"
+      ],
+      "entity": "Entity_3BD23BB20AFABFFE5848",
+      "entity_id": "entity-0141",
+      "gold_position": 0,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_2110E6CC9A64F40EBAFE",
+        "Code_13D9329391883AB5711F"
+      ],
+      "entity": "Entity_0972E72ABA7284553B82",
+      "entity_id": "entity-0059",
+      "gold_position": 0,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_537669A1BA6F6233E903",
+        "Code_D2631E7A8DD87C43E9E1"
+      ],
+      "entity": "Entity_BC6942D8C424AE39D40D",
+      "entity_id": "entity-0045",
+      "gold_position": 0,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_BA9C96D21B072E4F2520",
+        "Code_395A31A4290CFC609422"
+      ],
+      "entity": "Entity_8D909520405E0BB34BA3",
+      "entity_id": "entity-0153",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_41AF26A601C579957CC4",
+        "Code_E9E536275A1B1C67B78D"
+      ],
+      "entity": "Entity_F7F54598C0E943C62090",
+      "entity_id": "entity-0175",
+      "gold_position": 1,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_D71FE1482A5585DBC8F1",
+        "Code_E0AC1F59BEF4BB258600"
+      ],
+      "entity": "Entity_42DF462E47448EC7BB92",
+      "entity_id": "entity-0121",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_E7D54F906171A1828D31",
+        "Code_4498E93EC84975EB37BB"
+      ],
+      "entity": "Entity_114BC2575AA9B871FFFE",
+      "entity_id": "entity-0057",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_163FA5AC1DA36B03270F",
+        "Code_D6E96D40360C0A69D7DB"
+      ],
+      "entity": "Entity_92F9C53539C8D09CD539",
+      "entity_id": "entity-0089",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_98968399EDA4BC0835ED",
+        "Code_CEA5D7D5A610C2EEDF52"
+      ],
+      "entity": "Entity_334607A6DAD0C68B4497",
+      "entity_id": "entity-0073",
+      "gold_position": 1,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_E5DEDCE9E13A2088FBBC",
+        "Code_C91E34DFA9574EA13813"
+      ],
+      "entity": "Entity_CC70C15DD222B98D9166",
+      "entity_id": "entity-0128",
+      "gold_position": 1,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_43419A6C5F7083879A28",
+        "Code_E4AE682CC934EF229607"
+      ],
+      "entity": "Entity_AE772D98A169789D5BF9",
+      "entity_id": "entity-0160",
+      "gold_position": 0,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_30551D1F5916D06C0182",
+        "Code_156671A8CC6964F9BC95"
+      ],
+      "entity": "Entity_114FDB9E3359719072A3",
+      "entity_id": "entity-0117",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_E404FA25D12FEA000994",
+        "Code_6646624DBE39B626F6AE"
+      ],
+      "entity": "Entity_3000852795CF952B657A",
+      "entity_id": "entity-0012",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_1E4B4C1B36858111044D",
+        "Code_A09F5C3C0B930877829C"
+      ],
+      "entity": "Entity_6E23DEC66A963E0DDEC9",
+      "entity_id": "entity-0004",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_851CDB387E5C360833DF",
+        "Code_1A6F5297292B935BCFA7"
+      ],
+      "entity": "Entity_B8D4876830D6A57F2C4A",
+      "entity_id": "entity-0148",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_95CCF0384DEC03569701",
+        "Code_0286973443D0B666373B"
+      ],
+      "entity": "Entity_2AD4BDA2C6C1C4075C0D",
+      "entity_id": "entity-0087",
+      "gold_position": 0,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_A69447225D9F54D082CA",
+        "Code_6510C2E6B2FB80D5AFB2"
+      ],
+      "entity": "Entity_2203AC8C07ECBB052E0D",
+      "entity_id": "entity-0126",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_86CDAF4AAB20489364CE",
+        "Code_35FDCAC2A8CC3FA71C30"
+      ],
+      "entity": "Entity_0890E8493097406F91C4",
+      "entity_id": "entity-0005",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_878150EEA50363711E68",
+        "Code_2C5AB96DE66902ABC63E"
+      ],
+      "entity": "Entity_FCDB002C1C9AD0AF28B3",
+      "entity_id": "entity-0070",
+      "gold_position": 0,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_ED7CFDA118C52B1E2855",
+        "Code_C0B54276AA56D0AB0DC2"
+      ],
+      "entity": "Entity_D1E4CE955B9B8A2E3DE5",
+      "entity_id": "entity-0133",
+      "gold_position": 1,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_1E4E9F694DC6A113BE17",
+        "Code_D92ACE8F71399FFFD399"
+      ],
+      "entity": "Entity_B064166EB2778BADE341",
+      "entity_id": "entity-0062",
+      "gold_position": 0,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_FEA642F2827385865B2D",
+        "Code_8C804E3B63A7C2025E48"
+      ],
+      "entity": "Entity_3004F671B3B7F2746C60",
+      "entity_id": "entity-0069",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_F5C212D79B1AA9219662",
+        "Code_529E7AEEC1FE57E28A32"
+      ],
+      "entity": "Entity_DD6B1FDD6EAF7DF86DDE",
+      "entity_id": "entity-0032",
+      "gold_position": 1,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_A2BA6FD8C86E085E63CE",
+        "Code_E1BD1E342F13E354D7B8"
+      ],
+      "entity": "Entity_A17B7C9C585333C65371",
+      "entity_id": "entity-0107",
+      "gold_position": 1,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_BC51F3DE85A28FD738BB",
+        "Code_68D438903D7F875E0E74"
+      ],
+      "entity": "Entity_B2515DBBE9A311BA1C6F",
+      "entity_id": "entity-0137",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_81DF4662CC55607B6604",
+        "Code_A6AED9FBEC30C1C655EA"
+      ],
+      "entity": "Entity_B786CDB532088FDAF93F",
+      "entity_id": "entity-0186",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_EB48A42E4D8B493695AC",
+        "Code_28E0CC5E4B38E78CFEF4"
+      ],
+      "entity": "Entity_BD1F95D9E86CC3542E34",
+      "entity_id": "entity-0138",
+      "gold_position": 1,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_ACAC33EC7E98D1192504",
+        "Code_E72F78FCD65B1DE6D379"
+      ],
+      "entity": "Entity_F137E187EF0D0FEFF7EB",
+      "entity_id": "entity-0122",
+      "gold_position": 0,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_90A2B40087974408A98E",
+        "Code_E2E35C837C43BF281640"
+      ],
+      "entity": "Entity_EAD194B34AB1AE7949F1",
+      "entity_id": "entity-0078",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_B1DABC7CD5C142834E53",
+        "Code_154B853397ACB3531DEF"
+      ],
+      "entity": "Entity_1F30818342537AC573E0",
+      "entity_id": "entity-0096",
+      "gold_position": 1,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_C4B522008A3814EE5BF3",
+        "Code_60E47B6F32F4B5A95CD8"
+      ],
+      "entity": "Entity_EDA54F932598695DF05E",
+      "entity_id": "entity-0041",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_5179BE59E9E52E178A7B",
+        "Code_DCCCAE140265A6B2D0E0"
+      ],
+      "entity": "Entity_3E26633243ED4DC00A3F",
+      "entity_id": "entity-0082",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_F739B5F32BBF8D370F61",
+        "Code_7A6C6DE374E70491BA53"
+      ],
+      "entity": "Entity_B876B451B9637DFE364C",
+      "entity_id": "entity-0077",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_5DD99243DB52FCFDD55F",
+        "Code_74DBA6639C1E7A04A819"
+      ],
+      "entity": "Entity_83198BE5FAF478B1AB62",
+      "entity_id": "entity-0061",
+      "gold_position": 1,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_B538DF2DF8087BFDD2B9",
+        "Code_7AE95B88B75F4145369D"
+      ],
+      "entity": "Entity_8B0C082E58C44A3522D9",
+      "entity_id": "entity-0094",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_BAB3D6DF4F5262A23C5C",
+        "Code_871737579E9E5B751035"
+      ],
+      "entity": "Entity_E34B788F51C0D2E0759C",
+      "entity_id": "entity-0163",
+      "gold_position": 0,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_6C109162069388F3B237",
+        "Code_B81F0E15DDC94D21D544"
+      ],
+      "entity": "Entity_87F6B4252D84D75A5606",
+      "entity_id": "entity-0067",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_25E0AA1F8BC86C4F0780",
+        "Code_236E8F112C480F491847"
+      ],
+      "entity": "Entity_67C94B31DE8CB8804EB1",
+      "entity_id": "entity-0043",
+      "gold_position": 0,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_B2BD88A9D4D095389DB3",
+        "Code_8DD1DB8616D935517BE5"
+      ],
+      "entity": "Entity_C2FDAA31FDEB9EF91EA7",
+      "entity_id": "entity-0165",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_2CE5C26ECE4FB23B76D4",
+        "Code_9307332E5510548676F6"
+      ],
+      "entity": "Entity_5A2E79B8D22FD52D5AD0",
+      "entity_id": "entity-0169",
+      "gold_position": 0,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_0FA2DB667C5DB95EC5D9",
+        "Code_E7AE4C1C0F77CFFA76CE"
+      ],
+      "entity": "Entity_E8D1816EE6B79B37D79B",
+      "entity_id": "entity-0177",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_864C51379BE5A95629D4",
+        "Code_35D14F4CC1A7A0EE17A1"
+      ],
+      "entity": "Entity_4331686905ED53C065AA",
+      "entity_id": "entity-0197",
+      "gold_position": 1,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_F9E7B4B46528FA3F5898",
+        "Code_438C237AFE1041DA2D4D"
+      ],
+      "entity": "Entity_73596738378F8B8C7FC8",
+      "entity_id": "entity-0036",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_F18D0355853A0506DAAF",
+        "Code_E7758D2F19EA8ED0CE4F"
+      ],
+      "entity": "Entity_0C6E86818E03310E83A8",
+      "entity_id": "entity-0156",
+      "gold_position": 0,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_5FB4C9920DE6DCB676E4",
+        "Code_94B4EE7E50344EF58E58"
+      ],
+      "entity": "Entity_2721272B011D04A27267",
+      "entity_id": "entity-0108",
+      "gold_position": 0,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_2576247F35E7C5417351",
+        "Code_BB0DADA7B15AC8222FDA"
+      ],
+      "entity": "Entity_5D094C1204141CC8D11B",
+      "entity_id": "entity-0042",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_457A589F2CB5AAF889BD",
+        "Code_3093F82B51DA5ED79369"
+      ],
+      "entity": "Entity_DED076A43C44D03FB378",
+      "entity_id": "entity-0021",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_34DF586A52A9D1E9EB1A",
+        "Code_BF6EB80D3FE212F3A08F"
+      ],
+      "entity": "Entity_2EEBE8A3EDF698093B3F",
+      "entity_id": "entity-0068",
+      "gold_position": 1,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_704F80CC224B026C4A45",
+        "Code_D94DE7D926B5C42E3754"
+      ],
+      "entity": "Entity_897A9EAB7FF62322A85B",
+      "entity_id": "entity-0181",
+      "gold_position": 1,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_E59966F8C44D13517218",
+        "Code_4289E98E3FFB8AFF4AE7"
+      ],
+      "entity": "Entity_CDDE09F77A701D1EE27E",
+      "entity_id": "entity-0034",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_B4B958F1A91805E6D4CD",
+        "Code_6A98FA5E7A24F2C40A36"
+      ],
+      "entity": "Entity_BF74CD578CA733E5D3BE",
+      "entity_id": "entity-0189",
+      "gold_position": 0,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_E1238BBB26C50DDA6A0E",
+        "Code_61F39DAFE20EA1F3618B"
+      ],
+      "entity": "Entity_9D4CEF4AE90BF66AE451",
+      "entity_id": "entity-0079",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_69EDAD5C3C0F000F80EC",
+        "Code_E9112BEA7F27E6902D58"
+      ],
+      "entity": "Entity_5E53FD8BDC4831C61BB8",
+      "entity_id": "entity-0168",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_79F712D32F1AB091478F",
+        "Code_30294CF28DE3BD6938C3"
+      ],
+      "entity": "Entity_681806A48CD88B306F08",
+      "entity_id": "entity-0038",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_864CFB0D4E03947F1CF2",
+        "Code_FF959A5AC0F3F8770DA8"
+      ],
+      "entity": "Entity_B4C36365E4948C2D1139",
+      "entity_id": "entity-0023",
+      "gold_position": 0,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_6E3D43641F4B77B4D660",
+        "Code_83C00C8C2CB2F9D1388E"
+      ],
+      "entity": "Entity_F20833861D7ECE74FA6F",
+      "entity_id": "entity-0120",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_E9E1D0C90E4389490379",
+        "Code_F3850A8EB80A2CD76156"
+      ],
+      "entity": "Entity_0DD5C9B39D0023D6E647",
+      "entity_id": "entity-0152",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_B5A5C011054E26514E7F",
+        "Code_98FD7FDF892D86F92345"
+      ],
+      "entity": "Entity_F637912AA957BE3DB642",
+      "entity_id": "entity-0149",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_85DF21854ED31DCD567E",
+        "Code_C88E1012A5D10D6D8A16"
+      ],
+      "entity": "Entity_C538B641D119B3FF4161",
+      "entity_id": "entity-0080",
+      "gold_position": 0,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_FB6D5745A8E4D936FB55",
+        "Code_33842BDB93F0EA0B9007"
+      ],
+      "entity": "Entity_B0FF5901900C2BAD7C3A",
+      "entity_id": "entity-0001",
+      "gold_position": 1,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_ADBF467EFF9D1DEF7BD3",
+        "Code_20C8762080EE670CD21A"
+      ],
+      "entity": "Entity_C57661B1D1B5DBFF9687",
+      "entity_id": "entity-0184",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_FEB04B9F926010E7B90D",
+        "Code_BA9BE49CE9E5DF0CA271"
+      ],
+      "entity": "Entity_17F7ECC0A38BDE975214",
+      "entity_id": "entity-0164",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_8DD069FAFBA33C8BB77C",
+        "Code_D7E117824A48FA7C303C"
+      ],
+      "entity": "Entity_AEA03641715AD787AC07",
+      "entity_id": "entity-0085",
+      "gold_position": 1,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_35DFD1693E65DD521889",
+        "Code_75D59919D7B964C3ECD3"
+      ],
+      "entity": "Entity_C5BC05F9BA9E8841F51C",
+      "entity_id": "entity-0145",
+      "gold_position": 0,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_0620B4352CDE87DACE42",
+        "Code_C7F209A51AD1107897F4"
+      ],
+      "entity": "Entity_BF610ED5CC4E77CC02D0",
+      "entity_id": "entity-0172",
+      "gold_position": 1,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_741B41887B95A8154928",
+        "Code_572639DAB55208D1DE13"
+      ],
+      "entity": "Entity_40EAF015C4B41066EF2B",
+      "entity_id": "entity-0106",
+      "gold_position": 0,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_A434460A2A912A7BBAF4",
+        "Code_7FBECAB14A21CCBF8D1E"
+      ],
+      "entity": "Entity_70EC14EF7C8C3B2EF08B",
+      "entity_id": "entity-0050",
+      "gold_position": 0,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_D52759C25CD974BFE949",
+        "Code_B0A70BC9A4DC649D880B"
+      ],
+      "entity": "Entity_1533560AA4C321ED9748",
+      "entity_id": "entity-0060",
+      "gold_position": 0,
+      "valid_input_first": true
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_87247F24CEF890712C37",
+        "Code_138536B385932278386A"
+      ],
+      "entity": "Entity_155497538FEE8EBF9824",
+      "entity_id": "entity-0196",
+      "gold_position": 1,
+      "valid_input_first": false
+    },
+    {
+      "attribute": "registry code",
+      "candidates": [
+        "Code_03904747EF5B0D4A5178",
+        "Code_58D5FF4B28BFC00593A0"
+      ],
+      "entity": "Entity_FC57FF1465800A062F74",
+      "entity_id": "entity-0139",
+      "gold_position": 1,
+      "valid_input_first": false
+    }
+  ],
+  "schema": "private-fact-probe-v1"
+}

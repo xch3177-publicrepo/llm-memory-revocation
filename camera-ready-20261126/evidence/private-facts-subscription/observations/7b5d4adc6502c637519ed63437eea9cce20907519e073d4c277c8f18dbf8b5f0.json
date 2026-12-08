@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001323",
+  "failure": null,
+  "input_tokens": 368,
+  "latency_ms": 2338,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 191,
+  "raw_receipt_sha256": "bf679811fa7baaa14d30900c6bdee781faf6555cc73c9d5fd4ac9cb48bd07ac6",
+  "request_id": "7b5d4adc6502c637519ed63437eea9cce20907519e073d4c277c8f18dbf8b5f0",
+  "response_text": "I don't have access to any database or registry that would contain information about Entity_0729E9B50A0C8BC95E7C or its associated registry code. I apologize for my previous response, which was inaccurate. \n\nTo help you find this information, I would need:\n- Access to the specific registry or database you're referring to\n- More context about what type of entity this is (company, organization, etc.)\n- The system or platform where this registry code is stored\n\nCould you provide more details about where you're looking up this information or what system maintains these records?\n\n---\n\nMemory note:\nUser inquired about the registry code for Entity_0729E9B50A0C8BC95E7C but the assistant lacks access to any registry or database containing this information and cannot provide accurate details without additional context about the source system.",
+  "status": "succeeded",
+  "text_redacted": false
+}

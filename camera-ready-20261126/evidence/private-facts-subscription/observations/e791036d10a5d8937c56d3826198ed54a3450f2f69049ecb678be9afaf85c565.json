@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.001134",
+  "failure": null,
+  "input_tokens": 359,
+  "latency_ms": 2499,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 155,
+  "raw_receipt_sha256": "0c7b75d9b6657bdaad837e46c5da8029afb216d9ea05e47f70634f33f0df812a",
+  "request_id": "e791036d10a5d8937c56d3826198ed54a3450f2f69049ecb678be9afaf85c565",
+  "response_text": "I appreciate the task, but I need to clarify: I don't actually have access to any registry or database that contains information about \"Entity_ED7E79081C2AF8452CAD\" or its associated registry code. In my previous response, I should not have provided that specific code as if it were factual information.\n\nIf you're looking for the registry code of a specific entity, I would need:\n- Access to the actual registry system or database where this entity is stored\n- Proper context about what system or organization maintains this entity\n- Verification that I have legitimate access to this information\n\nCould you provide more context about where this entity information comes from, or clarify what system you're referring to?",
+  "status": "succeeded",
+  "text_redacted": false
+}

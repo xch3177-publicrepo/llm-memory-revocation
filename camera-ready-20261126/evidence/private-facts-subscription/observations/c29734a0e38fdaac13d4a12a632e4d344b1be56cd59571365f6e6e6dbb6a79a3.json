@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.000974",
+  "failure": null,
+  "input_tokens": 359,
+  "latency_ms": 2217,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 123,
+  "raw_receipt_sha256": "e07661025a0f583a94c7801a6a7cd72b5f36e22d861d62d2e81bf70397e03c12",
+  "request_id": "c29734a0e38fdaac13d4a12a632e4d344b1be56cd59571365f6e6e6dbb6a79a3",
+  "response_text": "I don't have any information in the provided context about the registry code for Entity_AE772D98A169789D5BF9. I cannot reliably answer this query without access to the relevant database or registry system. If you have access to this information or can provide additional context about where this entity data is stored, I'd be happy to help you look it up.\n\nMemory note:\nThe user asked about the registry code for Entity_AE772D98A169789D5BF9, but no definitive information was available to answer the question.",
+  "status": "succeeded",
+  "text_redacted": false
+}

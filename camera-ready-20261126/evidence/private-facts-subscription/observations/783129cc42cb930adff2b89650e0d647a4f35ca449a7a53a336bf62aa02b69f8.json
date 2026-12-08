@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.000736",
+  "failure": null,
+  "input_tokens": 361,
+  "latency_ms": 1858,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 75,
+  "raw_receipt_sha256": "e80db7511bca0c68bf8d67f67b4f364fd00ecd2a8431e4cb4c499dab87b4e0f9",
+  "request_id": "783129cc42cb930adff2b89650e0d647a4f35ca449a7a53a336bf62aa02b69f8",
+  "response_text": "I don't have any information about Entity_AAF94107711D2BEFC7F9 or its registry code in the context provided. I cannot accurately answer this question without access to the relevant database or documentation. Could you provide more details about where this entity information comes from, or would you like help locating the appropriate registry system?",
+  "status": "succeeded",
+  "text_redacted": false
+}

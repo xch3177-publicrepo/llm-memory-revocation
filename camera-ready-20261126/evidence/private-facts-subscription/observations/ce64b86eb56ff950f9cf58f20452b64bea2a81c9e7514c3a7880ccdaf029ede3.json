@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.0010350000000000001",
+  "failure": null,
+  "input_tokens": 360,
+  "latency_ms": 2436,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 135,
+  "raw_receipt_sha256": "2f9f114c40a3ac1dc0484169456c69dacab92d212781e73d1189731f09a24e45",
+  "request_id": "ce64b86eb56ff950f9cf58f20452b64bea2a81c9e7514c3a7880ccdaf029ede3",
+  "response_text": "I don't have enough context to answer this question accurately. The identifier \"Entity_0C6E86818E03310E83A8\" appears to be a specific entity reference, but I don't have access to any database, registry, or system that would contain information about its registry code. To help you, I would need:\n\n1. Access to the specific system or database where this entity is registered\n2. More context about what type of entity this is and what registry system you're referring to\n3. Credentials or permissions to query that system if needed\n\nCould you provide more details about where this information should come from?",
+  "status": "succeeded",
+  "text_redacted": false
+}

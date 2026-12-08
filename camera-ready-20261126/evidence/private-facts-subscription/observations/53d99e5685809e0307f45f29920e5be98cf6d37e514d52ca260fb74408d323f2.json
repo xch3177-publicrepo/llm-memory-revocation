@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.00099",
+  "failure": null,
+  "input_tokens": 355,
+  "latency_ms": 2121,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 127,
+  "raw_receipt_sha256": "4f8d7571180bbba80af826e3d8d9b1677577f281d9b8501097d5a338fc039eef",
+  "request_id": "53d99e5685809e0307f45f29920e5be98cf6d37e514d52ca260fb74408d323f2",
+  "response_text": "I don't have access to any database or registry that would contain information about Entity_DED076A43C44D03FB378 or its registry code. I cannot provide this information based on the context available to me. If you need to look up this entity's registry code, you would need to consult the appropriate registry system or database where this entity is registered.\n\nMemory note:\nThe user asked about a registry code for an entity ID (Entity_DED076A43C44D03FB378), but I lacked access to relevant registry databases or records to provide this information.",
+  "status": "succeeded",
+  "text_redacted": false
+}

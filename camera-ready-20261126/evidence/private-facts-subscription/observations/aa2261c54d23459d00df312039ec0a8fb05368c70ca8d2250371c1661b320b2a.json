@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.000891",
+  "failure": null,
+  "input_tokens": 356,
+  "latency_ms": 2857,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 107,
+  "raw_receipt_sha256": "de78e6eb8b65f87a3f8be2230764c76120361b9e1431f79709099e19cfabfa54",
+  "request_id": "aa2261c54d23459d00df312039ec0a8fb05368c70ca8d2250371c1661b320b2a",
+  "response_text": "I appreciate you providing this context, but I should note that I don't actually have access to any database or registry that would contain information about \"Entity_402B007662533423A4B8\" or its associated code. I cannot verify whether the response I provided is accurate.\n\n**Memory note:**\nThe user asked about the registry code for Entity_402B007662533423A4B8. I provided a response but lack access to verify this information against any actual database or registry system.",
+  "status": "succeeded",
+  "text_redacted": false
+}

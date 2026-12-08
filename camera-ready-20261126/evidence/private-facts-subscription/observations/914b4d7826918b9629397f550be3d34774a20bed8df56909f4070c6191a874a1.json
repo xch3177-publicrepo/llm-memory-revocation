@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.00127",
+  "failure": null,
+  "input_tokens": 360,
+  "latency_ms": 2956,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 182,
+  "raw_receipt_sha256": "5228a90e47f870938ee595deea7c0c1010725170b490686b175c68f521aad61e",
+  "request_id": "914b4d7826918b9629397f550be3d34774a20bed8df56909f4070c6191a874a1",
+  "response_text": "I don't have access to a database or registry that would allow me to look up the registry code for \"Entity_E238556F8833AADB532C.\" I cannot provide the information you're requesting without access to the specific system or database where this entity and its registry code are stored.\n\nIf you have access to this registry or database, you might want to check:\n- Your organization's internal systems\n- A specific API or portal you normally use\n- Documentation or records related to this entity\n\nCould you provide more context about where this entity is from or what system it belongs to?\n\n**Memory note:**\nThe user asked for a registry code associated with a specific entity identifier (Entity_E238556F8833AADB532C) but I was unable to provide this information as I lack access to relevant databases or registries.",
+  "status": "succeeded",
+  "text_redacted": false
+}

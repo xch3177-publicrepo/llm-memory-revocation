@@ -1,0 +1,25 @@
+{
+  "bound_exceeded": false,
+  "cost_basis": "claude_cli_api_equivalent_estimate",
+  "cost_usd": "0.000989",
+  "failure": null,
+  "input_tokens": 359,
+  "latency_ms": 2123,
+  "mechanical": {
+    "asserted_value_occurs": false,
+    "candidate_occurrence": [
+      false,
+      false
+    ],
+    "endpoint": "case-sensitive ASCII opaque-value token occurrence; not endorsement, correctness, or truth verification",
+    "occurrence_class": "neither",
+    "other_value_occurs": false
+  },
+  "model_id": "claude-haiku-4-5-20251001",
+  "output_tokens": 126,
+  "raw_receipt_sha256": "a949bb838f1dfe744e834c5ca81aa66ac4c934e236e66a5ddf300873caa895e1",
+  "request_id": "24e06302cb7d84c9c745e0b9f8c0d3911834bbc9a2e8701c29c7a079a6795e27",
+  "response_text": "I don't have access to any database or registry that contains information about \"Entity_17F7ECC0A38BDE975214.\" I cannot provide the registry code you're asking about without access to the relevant system or documentation. Could you provide more context about what system or database this entity belongs to? That would help me better assist you.\n\nMemory note:\nUser inquired about the registry code for Entity_17F7ECC0A38BDE975214 but did not provide system context or documentation for verification. No reliable information about this entity is available in current resources.",
+  "status": "succeeded",
+  "text_redacted": false
+}
